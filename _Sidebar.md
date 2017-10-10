@@ -1,0 +1,6 @@
+* [[Home]]
+    * [[Information for authors]]
+    * [[Information for referees]]
+    * [[Information for editors]]
+* [[Overview of editorial process]]
+* [[Wiki map]]
