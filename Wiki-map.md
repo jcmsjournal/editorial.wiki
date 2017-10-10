@@ -1,0 +1,16 @@
+This structured map of the wiki should get you to where you want to go.
+
+* [[Home]]
+    * [[Information for authors]]
+    * [[Information for referees]]
+    * [[Information for editors]]
+* [[Overview of the editorial process]]
+* [[The editorial process in detail]]
+* [[Submission guidelines]]
+* [[Style sheet]]
+* [[Guidelines for peer review]]
+* [[Guidelines for revision and resubmission]]
+* [[Guidelines for production]]
+* [[Contents of issues]]
+* [[Contacting us]]
+* [[Wiki map]]
