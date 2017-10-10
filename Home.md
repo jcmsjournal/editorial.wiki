@@ -11,6 +11,3 @@ If you're looking for specific information, you should consult:
 
 ### Coming into Force
 The guidelines and documentation included here goes into effect on November 1, 2017, as a new editor (Caetlin Benson-Allott) and masthead take control of the journal.
-
-### Further information
-This wiki is primarily maintained by Scott Richmond, Production Editor. He can be reached at s(dot)richmond(at)utoronto(dot)ca.
