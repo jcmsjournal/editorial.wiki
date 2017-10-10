@@ -1,13 +1,15 @@
-# The _Cinema Journal_ Editorial Wiki
-This wiki contains submission guidelines and process documentation for authors and referees, as well as documentation detailing editorial procedures for _Cinema Journal_.
+### Welcome to the _Cinema Journal_ editorial wiki
+This wiki contains submission guidelines and process documentation for authors and referees, as well as documentation detailing editorial procedures for _Cinema Journal_. It is intended for the use of all our constituencies: authors, referees, and editors. Here you will find documentation for all aspects of the editorial process, from preparing a manuscript for submission to final proofing and everything in between.
 
 ### Where to start
 For general information, you should consult the general [[Overview of the editorial process]].
 
-If you're looking for specific information, you should consult:
+If you're looking for information relevant to you, please consult:
 * [[Information for authors]]
 * [[Information for referees]]
 * [[Information for editors]]
 
+The [[Wiki map]] contains a (lightly) structured map of all pages in the wiki.
+
 ### Coming into Force
-The guidelines and documentation included here goes into effect on November 1, 2017, as a new editor (Caetlin Benson-Allott) and masthead take control of the journal.
+The guidelines and documentation included here come into effect on November 1, 2017, as a new editor (Caetlin Benson-Allott) and masthead take control of the journal.
