@@ -1,0 +1,1 @@
+Stub for overview of the editorial process.
