@@ -1,4 +1,4 @@
-### Welcome to the _Cinema Journal_ editorial wiki
+# Welcome to the _Cinema Journal_ editorial wiki.
 This wiki contains submission guidelines and process documentation for authors and referees, as well as documentation detailing editorial procedures for _Cinema Journal_. It is intended for the use of all our constituencies: authors, referees, and editors. Here you will find documentation for all aspects of the editorial process, from preparing a manuscript for submission to final proofing and everything in between.
 
 ### Where to start
