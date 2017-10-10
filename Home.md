@@ -12,4 +12,4 @@ If you're looking for information relevant to you, please consult:
 The [[Wiki map]] contains a (lightly) structured map of all pages in the wiki.
 
 ### Coming into Force
-The guidelines and documentation included here come into effect on November 1, 2017, as a new editor (Caetlin Benson-Allott) and masthead take control of the journal.
+The guidelines and documentation included here come into effect on November 1, 2017, as a new editor (Caetlin Benson-Allott) and masthead take control of the journal. The masthead will review the editorial procedures on an ongoing basis and at regular intervals thereafter, according to the process outlined in [[Reviewing the editorial process]].
