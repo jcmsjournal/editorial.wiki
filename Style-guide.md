@@ -4,7 +4,7 @@ Please conform the manuscript to the _Chicago Manual of Style_, 17th ed. All exa
 
 At the beginning of your essay, below the title, provide a 50–100 word abstract of your essay.
 
-We generally run submissions that are 7,500–12,000 words long, including notes. In Focus essays are generally 2,500-3,000 words long, including notes, depending on the number of contributors to the dossier. Please check with your In Focus editor for your specific word limit.
+We generally run submissions that are 8,000–12,000 words long, including notes. In Focus essays are generally 2,500-3,000 words long, including notes, depending on the number of contributors to the dossier. Please check with your In Focus editor for your specific word limit.
 
 Although subheadings are common in our feature essays, they are less common within shorter In Focus essays. We can include them if you feel you can’t do without them, but we generally prefer not to use them.
 
