@@ -15,8 +15,8 @@ The first thing you should do is change your password. Do it now!
 ### Next: Decide how you want to use your email address
 There are three options for using your @cinemajournal.org email address.
 1. Use Zoho webmail. Login when you want to look at it! Easy as pie. You're all set.
-2. Forward your email to an email address you own. Instructions [here](#Forward%20your%email).
-3. Set up your favorite email client to use IMAP. Instructions [here](#Use%20IMAP).
+2. Forward your email to an email address you own. Instructions [here](#forward-your-email).
+3. Set up your favorite email client to use IMAP. Instructions [here](#use-imap).
 
 ### Forward your email
 1. Login to Zoho webmail.
