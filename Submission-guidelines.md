@@ -1,4 +1,3 @@
-# Submission Guidelines
 * Only current members of the Society for Cinema and Media Studies may publish essays in _Cinema Journal_. [Join/renew your membership now.](http://www.cmstudies.org/general/register_member_type.asp?)
 
 * To be considered for review, manuscripts should be at least 8,000 words long and no longer than 12,000 words. Word count includes endnotes.
@@ -11,4 +10,9 @@
 
 * Frame enlargements or other illustrative materials must be supplied by authors, who are responsible for obtaining permission to publish them in cases where [Fair Use](http://www.cmstudies.org/?page=positions_policies) does not apply. Illustrations should be a minimum of 1,500 pixels wide or tall (or at least 3-4 inches when saved at 300 dpi) and have a minimum resolution of 250-300 dpi. Uncompressed TIFF files are best, but other common formats are also acceptable. Do not save your images with compression.
 
-* _Cinema Journal_ only accepts electronic submissions. If for some reason you cannot submit electronically, please contact the [editor directly](editors@cinemajournal.org). Please note that _Cinema Journal_ does not accept manuscripts in PDF format. 
+* _Cinema Journal_ only accepts electronic submissions through Submittable. If for some reason you cannot submit electronically, please contact the [editor directly](editors@cinemajournal.org). Please note that _Cinema Journal_ does not accept manuscripts in PDF format. 
+
+                            <!-- Link to the Cinema Journal submission manager. --->
+<a target = _blank href="https://cinemajournal.submittable.com/submit"><img src="//manager.submittable.com/Public/Images/submittable-submit-button.png" alt="submit" border="0" /></a>
+<!-- End link to submission manager -->
+                        
