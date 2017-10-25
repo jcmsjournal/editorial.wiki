@@ -8,9 +8,10 @@ The first thing you should do is change your password. Do it now!
 
 1. Go to Zoho mail: https://mail.zoho.com. Click on the Login link at the top right.
 2. Enter your email address [name]@cinemajournal.org and your temporary password.
-3. Go to your account information. At the top right there's a light gray and white silhouetted generic profile picture. Click that, and in the dialogue that pops up, click "My Account."
-4. This takes you to your account page. To change your password, click on Security in the top center. This will let you change your password. You should do so immediately.
-5. Zoho also allows two-factor authentication, which you can set up here. We recommend that you set it up. It *does* make setting up Zoho mail in your favorite email program a bit more difficult, as you'll have to generate separate passwords to use for each mail client. (Security is always added overhead.)
+3. Zoho may prompt you to change your password immediately. If it does, follow the prompts.
+4. If it does not prompt you to change your password, you should do it manually. To do so, go to your account information. At the top right there's a light gray and white silhouetted generic profile picture. Click that, and in the dialogue that pops up, click "My Account."
+5. This takes you to your account page. To change your password, click on Security in the top center. This will let you change your password. You should do so immediately.
+6. Zoho also allows two-factor authentication, which you can set up here. We recommend that you set it up. It *does* make setting up Zoho mail in your favorite email program a bit more difficult, as you'll have to generate separate passwords to use for each mail client. (Security is always added overhead.)
 
 ### Next: Decide how you want to use your email address
 There are three options for using your @cinemajournal.org email address.
