@@ -1,8 +1,10 @@
+Pay careful attention to the below guidelines. Those submissions that do not follow these procedures will not be considered for acceptance.  
+
 * Only current members of the Society for Cinema and Media Studies may publish essays in _Cinema Journal_. [Join/renew your membership now.](http://www.cmstudies.org/general/register_member_type.asp?)
 
 * To be considered for review, manuscripts should be at least 8,000 words long and no longer than 12,000 words. Word count includes endnotes.
 
-* Submissions must include an abstract of approximately 100 words and approximately six key words or terms (such as African Cinema, audience, Adorno) that will help us to ensure they are reviewed by an expert in the appropriate area.
+* Submissions must include an abstract of approximately 100 words and approximately six keywords or terms (such as African Cinema, audience, Adorno) that will help us to ensure they are reviewed by an expert in the appropriate area.
 
 * Submissions should follow the format specified by the [_Chicago Manual of Style_ (17th Edition)](http://www.chicagomanualofstyle.org/home.html). All bibliographic information should be in endnotes, and submissions should not include an additional bibliography. See the [_Cinema Journal_ Style Guide](https://github.com/cinemajournal/editorial/wiki/Style-guide) for more specific guidelines.
 
