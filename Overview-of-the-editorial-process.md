@@ -4,10 +4,10 @@ When a new project is submitted to Submittable, an automated email will be sent 
 * there is no identifying information within the metadata or text of the document, 
 * the author is an SCMS member,
 * the article is between 8,000 and 12,000 words (including notes), and
-* the work of the paper is with the field of film and media studies, broadly defined.
+* the work of the paper is with the field of cinema and media studies, broadly defined.
 If there is metadata attached to the manuscript, the assistant editor should download the file, wipe the metadata, and re-upload the file to Submittable. When the article is screened, the Assistant Editor should then attach the "SCREENED" label to the submission and re-assign the article to the Editor and Associate Editor. 
 
-If the article is not within the field of study or does not meet the word count requirements, the Assistant Editor should decline the project. If the submitter is not a member of SCMS, the Assistant Editor should email the author and give them one week to join SCMS; if the author does not join SCMS, the project should be declined.
+If the article is not within the field of study or does not meet the word count requirements, the Assistant Editor should decline the project. If the submitter is not a member of SCMS (to be confirmed in the [membership directory](http://cmstudies.site-ym.com/search/search.asp?bst=&cdlGroupID=&txt_state=&txt_country=)), the Assistant Editor should email the author and give them one week to join SCMS; if the author does not join SCMS, the project should be declined.
 
 # Soliciting Peer Review
 
