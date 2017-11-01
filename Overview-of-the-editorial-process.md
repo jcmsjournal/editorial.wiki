@@ -3,7 +3,7 @@ This overview provides a specification of the various processes and procedures o
 # Submission
 After authoring an article and deciding that _Cinema Journal_ is a potential home for their article, the author should
 * become a member of SCMS, if they are not already a member;
-* format the manuscript according to the [_Cinema Journal_ Style Guide](https://github.com/cinemajournal/editorial/wiki/Style-guide);
+* format the manuscript according to the [[Style guide]];
 * submit the manuscript through a submission form on [Submittable](cinemajournal.submittable.com); and
 * receive an automated email confirming submission.
 
@@ -32,21 +32,21 @@ Once the submission has been accepted for peer review and the list of reviewers 
 
 Once a Reviewer accepts the charge, they receive the following from the Journal:
 * a blind copy of the article, including title and abstract, but no identifying details of the author
-* detailed [guidelines](https://github.com/cinemajournal/editorial/wiki/Guidelines-for-peer-review) on assessing submissions and submitting review
+* detailed [[Guidelines for peer review]] on assessing submissions and submitting review
 * firm guidance on deadlines
 
 Two reviews will be conducted simultaneously. In addition to detailed feedback according to the distributed guidelines, the reviewers will be asked to assess a submission, assigning one of three categories: Accept (with revisions), Revise and Resubmit, Reject:
-1. *Accept*: I recommend publication. I offer some suggestions for revision, but adoption of these should be left to the discretion of the author. I do not need to review the revised manuscript.
-2. *Revise and Resubmit*: I recommend publication only if the revisions suggested in my report are satisfactorily made. I am willing provisionally willing to review the revised manuscript, unless I note otherwise.
-3. *Reject*: I do not recommend publication.
+1. **Accept**: I recommend publication. I offer some suggestions for revision, but adoption of these should be left to the discretion of the author. I do not need to review the revised manuscript.
+2. **Revise and Resubmit**: I recommend publication only if the revisions suggested in my report are satisfactorily made. I am willing provisionally willing to review the revised manuscript, unless I note otherwise.
+3. **Reject**: I do not recommend publication.
 
 Once the Reviewer accepts the charge, the Assistant Manuscript Editor communicates regularly with the reviewer regarding the due date for the review, and with the Author should there be any delays. Once the reviews are rendered and submitted, the submission moves into Decision.
 
 # Decision
 With the reviews in hand, the Editor and Associate Editor, in consultation with the Masthead Team, render a decision. In many cases the decision will be automatic; in some cases, editorial judgment comes into play. The Journal can render one of three decisions:
-1. *Accept*: The Journal commits to publishing a version of the submission. There may be required revisions before it can be passed into the publication queue.
-2. *Revise and Resubmit*: The Journal agrees to consider a revision of the submission, and advice on how to revise. (More on the revision process below.)
-3. *Reject*: The Journal will not publish the submission but offers feedback.
+1. **Accept**: The Journal commits to publishing a version of the submission. There may be required revisions before it can be passed into the publication queue.
+2. **Revise and Resubmit**: The Journal agrees to consider a revision of the submission, and advice on how to revise. (More on the revision process below.)
+3. **Reject**: The Journal will not publish the submission but offers feedback.
 
 If the reviewers agree in their assessment, the submission will be accepted (possibly with required revisions), rejected, or sent back for revision.
 
@@ -79,7 +79,7 @@ The Associate Editor will communicate next steps for those articles that receive
 
 This should normally be submitted within two weeks of receipt of the readers' reports. When the plan is agreed upon, the Associate Editor will provide a link to a specific Submittable form for Revise and Resubmit. At the time of resubmission, we'll ask for an updated outline of revisions made to the manuscript based on this plan. Note that these manuscripts should not be submitted in the traditional portal. If no revision plan can be agreed upon, the Author may withdraw or the Associate Editor may decline the article for publication.
 
-When a Revise and Resubmit submission comes into the cue, it will follow the above [Pre-review process](https://github.com/cinemajournal/editorial/wiki/Overview-of-the-editorial-process#pre-review). When it comes to Editorial Review, however, the procedure will deviate slightly. First and foremost, **the Editorial Review of Revise and Resubmit manuscripts is not blind**, seeing as how the Associate Editor and Author have had conversations prior to this point about a plan for revision. 
+When a Revise and Resubmit submission comes into the cue, it will follow the above [Pre-review process](https://github.com/cinemajournal/editorial/wiki/Overview-of-the-editorial-process#pre-review-process). When it comes to Editorial Review, however, the procedure will deviate slightly. First and foremost, **the Editorial Review of Revise and Resubmit manuscripts is not blind**, seeing as how the Associate Editor and Author have had conversations prior to this point about a plan for revision. 
 
 Second, there will normally not be a need to create a list of potential reviewers as every effort will be made to send the manuscript back to the original Peer Reviewer(s) who recommended the revisions. If an original Peer Reviewer is unavailable, the Editor and Associate Editor may create a list of potential new readers. This second round of **Peer Review remains double blind**. All second-round Peer Reviewers will receive, along with the anonymous submission materials, the first-round readers' reports and the author's summary of revisions.
 
