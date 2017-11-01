@@ -85,7 +85,7 @@ Second, there will normally not be a need to create a list of potential reviewer
 
 # Publication queue
 When a final manuscript is received, the Associate Editor will review the material for its preparedness for publication.
-* If there are major stylistic issues (e.g. citation format is incorrect), the Journal sends the manuscript back to the author for these to be fixed. At this stage, authors should pay very close attention to the [[Style-guide]].
+* If there are major stylistic issues (e.g. citation format is incorrect), the Journal sends the manuscript back to the author for these to be fixed. At this stage, authors should pay very close attention to the [[Style guide]].
 * If there are no stylistic or other logistical issues with the submission, the manuscript is accepted for publication.
 * Once a manuscript is accepted for publication, it is slotted for a particular issue of the journal. At this point, no further substantive revisions may be made.
 * Based on the production schedule for the issue in which the article will appear, the manuscript will enter copyediting, will be typeset, proofed, and had the proofs corrected. Copyediting will begin approximately nine months before the issue appears in print.
