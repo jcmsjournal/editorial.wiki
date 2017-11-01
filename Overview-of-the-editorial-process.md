@@ -36,17 +36,17 @@ Once a Reviewer accepts the charge, they receive the following from the Journal:
 * firm guidance on deadlines
 
 Two reviews will be conducted simultaneously. In addition to detailed feedback according to the distributed guidelines, the reviewers will be asked to assess a submission, assigning one of three categories: Accept (with revisions), Revise and Resubmit, Reject:
-* Reject: I do not recommend publication.
-* Revise and Resubmit: I recommend publication only if the revisions suggested in my report are satisfactorily made. I am willing provisionally willing to review the revised manuscript, unless I note otherwise.
-* Accept: I recommend publication. I offer some suggestions for revision, but adoption of these should be left to the discretion of the author. I do not need to review the revised manuscript.
+1. *Accept*: I recommend publication. I offer some suggestions for revision, but adoption of these should be left to the discretion of the author. I do not need to review the revised manuscript.
+2. *Revise and Resubmit*: I recommend publication only if the revisions suggested in my report are satisfactorily made. I am willing provisionally willing to review the revised manuscript, unless I note otherwise.
+3. *Reject*: I do not recommend publication.
 
-Once the Reviewer accepts the charge, the Assistant Manuscript Editor communicates regularly with the reviewer regarding the due date for the review, and with the Author should there be any delays. Once the reviews are rendered and submitted, the submission moves into decision.
+Once the Reviewer accepts the charge, the Assistant Manuscript Editor communicates regularly with the reviewer regarding the due date for the review, and with the Author should there be any delays. Once the reviews are rendered and submitted, the submission moves into Decision.
 
 # Decision
 With the reviews in hand, the Editor and Associate Editor, in consultation with the Masthead Team, render a decision. In many cases the decision will be automatic; in some cases, editorial judgment comes into play. The Journal can render one of three decisions:
-1. Accept: The Journal commits to publishing a version of the submission. There may be required revisions before it can be passed into the publication queue.
-2. Revise and Resubmit: The Journal agrees to consider a revision of the submission, and advice on how to revise. (More on the revision process below.)
-3. Reject: The Journal will not publish the submission but offers feedback.
+1. *Accept*: The Journal commits to publishing a version of the submission. There may be required revisions before it can be passed into the publication queue.
+2. *Revise and Resubmit*: The Journal agrees to consider a revision of the submission, and advice on how to revise. (More on the revision process below.)
+3. *Reject*: The Journal will not publish the submission but offers feedback.
 
 If the reviewers agree in their assessment, the submission will be accepted (possibly with required revisions), rejected, or sent back for revision.
 
