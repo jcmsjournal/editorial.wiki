@@ -14,7 +14,7 @@ If the submission **does not** meet these standards, it is declined. If the subm
 
 Pre-review should normally take no more than two weeks.
 
-# Editorial Review
+# Editorial review
 The submission is reviewed by the Editor and Associate Editor for two purposes:
 1. Another round of check to assess if the article is viable for peer review. This is an assessment of whether the submission meets the minimum generic requirements. 
 2. The editors also read to draw up a list of peer reviewers. 
@@ -72,14 +72,16 @@ After the Author executes the revisions (required or not) to their satisfaction,
 * If it does not (this will be rare), they work with the Author to clarify the necessary revisions and extend the due date by a month from the communication of the clarification.
 * If it does, the submission moves into the publication queue.
 
-## Revise and resubmit
+## Revise and Resubmit
 The Associate Editor will communicate next steps for those articles that receive a Revise and Resubmit recommendation. 
 * Upon receipt of the readers' reports, the Author will write a short (no more than one page) response to the reviews with a plan for revision. 
 * This plan should address any concerns the readers and how the revised manuscript will address them. If there are suggested revisions that the author disagrees with, the response should explain this. 
 
 This should normally be submitted within two weeks of receipt of the readers' reports. When the plan is agreed upon, the Associate Editor will provide a link to a specific Submittable form for Revise and Resubmit. At the time of resubmission, we'll ask for an updated outline of revisions made to the manuscript based on this plan. Note that these manuscripts should not be submitted in the traditional portal. If no revision plan can be agreed upon, the Author may withdraw or the Associate Editor may decline the article for publication.
 
-When a Revise and Resubmit submission comes into the cue, it will follow the above [Pre-review process](https://github.com/cinemajournal/editorial/wiki/Overview-of-the-editorial-process#pre-review). When it comes to Editorial Review, however, the procedure will deviate slightly. First and foremost, **the Editorial Review of Revise and Resubmit manuscripts is not blind**, seeing as how the Associate Editor and Author have had conversations prior to this point about a plan for revision. Second, there will normally not be a need to create a list of potential reviewers as every effort will be made to send the manuscript back to the original Peer Reviewer(s) who recommended the revisions. If an original Peer Reviewer is unavailable, the Editor and Associate Editor may create a list of potential new readers. This second round of **Peer Review remains double blind**. All second-round Peer Reviewers will receive, along with the anonymous submission materials, the first-round readers' reports and the author's summary of revisions.
+When a Revise and Resubmit submission comes into the cue, it will follow the above [Pre-review process](https://github.com/cinemajournal/editorial/wiki/Overview-of-the-editorial-process#pre-review). When it comes to Editorial Review, however, the procedure will deviate slightly. First and foremost, **the Editorial Review of Revise and Resubmit manuscripts is not blind**, seeing as how the Associate Editor and Author have had conversations prior to this point about a plan for revision. 
+
+Second, there will normally not be a need to create a list of potential reviewers as every effort will be made to send the manuscript back to the original Peer Reviewer(s) who recommended the revisions. If an original Peer Reviewer is unavailable, the Editor and Associate Editor may create a list of potential new readers. This second round of **Peer Review remains double blind**. All second-round Peer Reviewers will receive, along with the anonymous submission materials, the first-round readers' reports and the author's summary of revisions.
 
 # Publication queue
 When a final manuscript is received, the Associate Editor will review the material for its preparedness for publication.
