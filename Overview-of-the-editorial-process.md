@@ -58,7 +58,7 @@ Once a decision has been made (after ordinary or further review), the submission
 
 If the submission is **Rejected,** the Journal declines the submission and notifies the author. 
 
-If the submission is [**Accepted**](https://github.com/cinemajournal/editorial/wiki/Overview-of-the-editorial-process##accept-with-revision) with recommended revision or if the Peer Reviewers recommend that the author [**Revise and Resubmit**](https://github.com/cinemajournal/editorial/wiki/Overview-of-the-editorial-process##revise-and-resubmit], the submission moves into Revision.
+If the submission is [**Accepted**](https://github.com/cinemajournal/editorial/wiki/Overview-of-the-editorial-process#accept-with-revision) with recommended revision or if the Peer Reviewers recommend that the author [**Revise and Resubmit**](https://github.com/cinemajournal/editorial/wiki/Overview-of-the-editorial-process#revise-and-resubmit], the submission moves into Revision.
 
 # Revision
 
