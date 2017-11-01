@@ -44,10 +44,10 @@ Once the Reviewer accepts the charge, the Assistant Manuscript Editor communicat
 
 # Decision
 With the reviews in hand, the Editor and Associate Editor, in consultation with the Masthead Team, render a decision. In many cases the decision will be automatic; in some cases, editorial judgment comes into play. The Journal can render one of three decisions:
-1. ACCEPT: The Journal commits to publishing a version of the submission. There may be required revisions before it can be passed into the publication queue.
-2. REVISE AND RESUBMIT: The Journal agrees to consider a revision of the submission, and advice on how to revise. (More on the revision process below.)
-3. REJECT: The Journal will not publish the submission but offers feedback.
-If the reviewers agree in their assessment, the submission will be ACCEPTED (possibly with required revisions), REJECTED, or sent back for REVISION.
+1. Accept: The Journal commits to publishing a version of the submission. There may be required revisions before it can be passed into the publication queue.
+2. Revise and Resubmit: The Journal agrees to consider a revision of the submission, and advice on how to revise. (More on the revision process below.)
+3. Reject: The Journal will not publish the submission but offers feedback.
+If the reviewers agree in their assessment, the submission will be accepted (possibly with required revisions), REJECTED, or sent back for REVISION.
 
 If the reviewers disagree, several things can happen. These entail differing amounts of editorial judgment:
 * If the reviewers disagree starkly (e.g. one accepts, one rejects), the submission is sent out to a third reviewer. This reviewer may be drawn from the original list of reviewers or may be nominated specifically by the Editor or Associate Editor to perform the third review.
@@ -75,9 +75,10 @@ After the Author executes the revisions (required or not) to their satisfaction,
 The Associate Editor will communicate next steps for those articles that receive a Revise and Resubmit recommendation. 
 * Upon receipt of the readers' reports, the Author will write a short (no more than one page) response to the reviews with a plan for revision. 
 * This plan should address any concerns the readers and how the revised manuscript will address them. If there are suggested revisions that the author disagrees with, the response should explain this. 
+
 This should normally be submitted within two weeks of receipt of the readers' reports. When the plan is agreed upon, the Associate Editor will provide a link to a specific Submittable form for Revise and Resubmit. At the time of resubmission, we'll ask for an updated outline of revisions made to the manuscript based on this plan. Note that these manuscripts should not be submitted in the traditional portal. If no revision plan can be agreed upon, the Author may withdraw or the Associate Editor may decline the article for publication.
 
-When a Revise and Resubmit submission comes into the cue, it will follow the above Pre-review process. When it comes to Editorial Review, however, the procedure will deviate. Every effort will be made to send the manuscript back to the original Peer Reviewer(s) who recommended the revisions. If an original Peer Reviewer is unavailable, the Editor and Associate Editor may create a list of potential new readers. A new reader will receive, along with the anonymous submission materials, the previous readers' reports and the author's summary of revisions.
+When a Revise and Resubmit submission comes into the cue, it will follow the above [Pre-review process](https://github.com/cinemajournal/editorial/wiki/Overview-of-the-editorial-process#pre-review). When it comes to Editorial Review, however, the procedure will deviate slightly. First and foremost, **the Editorial Review of Revise and Resubmit manuscripts is not blind**, seeing as how the Associate Editor and Author have had conversations prior to this point about a plan for revision. Second, there will normally not be a need to create a list of potential reviewers as every effort will be made to send the manuscript back to the original Peer Reviewer(s) who recommended the revisions. If an original Peer Reviewer is unavailable, the Editor and Associate Editor may create a list of potential new readers. This second round of **Peer Review remains double blind**. All second-round Peer Reviewers will receive, along with the anonymous submission materials, the first-round readers' reports and the author's summary of revisions.
 
 # Publication queue
 When a final manuscript is received, the Associate Editor will review the material for its preparedness for publication.
