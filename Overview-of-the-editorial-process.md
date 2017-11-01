@@ -28,7 +28,7 @@ Editorial review will not normally take more than a month from the time of submi
 
 
 # Peer review
-Once the submission has been accepted for peer review and the list of reviewers has been settled, the two preferred Peer Reviewers are contacted by the Editor. The Reviewers will receive the submission’s title and abstract. **Peer review is blind.** If one or both of the preferred reviewers decline, alternates are contacted. If the list of reviewers is exhausted, the Editor and Associate Editor (again, with the help of the Masthead Team and Editorial Board) nominate additional reviewers, until two reviewers accept the charge.
+Once the submission has been accepted for peer review and the list of reviewers has been settled, the two preferred Peer Reviewers are contacted by the Editor. The Reviewers will receive the submission’s title and abstract. **Peer review is double-blind**, meaning that neither the Peer Reviewer or Author will know one another's identity. If one or both of the preferred reviewers decline, alternates are contacted. If the list of reviewers is exhausted, the Editor and Associate Editor (again, with the help of the Masthead Team and Editorial Board) nominate additional reviewers, until two reviewers accept the charge.
 
 Once a Reviewer accepts the charge, they receive the following from the Journal:
 * a blind copy of the article, including title and abstract, but no identifying details of the author
@@ -47,7 +47,8 @@ With the reviews in hand, the Editor and Associate Editor, in consultation with 
 1. Accept: The Journal commits to publishing a version of the submission. There may be required revisions before it can be passed into the publication queue.
 2. Revise and Resubmit: The Journal agrees to consider a revision of the submission, and advice on how to revise. (More on the revision process below.)
 3. Reject: The Journal will not publish the submission but offers feedback.
-If the reviewers agree in their assessment, the submission will be accepted (possibly with required revisions), REJECTED, or sent back for REVISION.
+
+If the reviewers agree in their assessment, the submission will be accepted (possibly with required revisions), rejected, or sent back for revision.
 
 If the reviewers disagree, several things can happen. These entail differing amounts of editorial judgment:
 * If the reviewers disagree starkly (e.g. one accepts, one rejects), the submission is sent out to a third reviewer. This reviewer may be drawn from the original list of reviewers or may be nominated specifically by the Editor or Associate Editor to perform the third review.
@@ -55,9 +56,9 @@ If the reviewers disagree, several things can happen. These entail differing amo
 
 Once a decision has been made (after ordinary or further review), the submission is unblinded to the Editor and Associate Editor; the remainder of the editorial process will no longer be anonymous. (Reviewers, however, only learn the identity of the author if and when the submission is published.) The Author will be contacted by the Editor or Associate Editor, with a summary of the decision, any editorial remarks, and blind copies of the reader reports.
 
-If the submission is REJECTED, the Journal takes no further action.
+If the submission is **Rejected,** the Journal declines the submission and notifies the author. 
 
-If the submission is ACCEPTED with revision or sent to REVISION, it moves into revision
+If the submission is [**Accepted**](https://github.com/cinemajournal/editorial/wiki/Overview-of-the-editorial-process##accept-with-revision) with recommended revision or if the Peer Reviewers recommend that the author [**Revise and Resubmit**](https://github.com/cinemajournal/editorial/wiki/Overview-of-the-editorial-process##revise-and-resubmit], the submission moves into Revision.
 
 # Revision
 
