@@ -1,5 +1,4 @@
-# Overview
-This memo provides a specification of the various processes and procedures of the _Cinema Journal_ editorial process.
+This overview provides a specification of the various processes and procedures of the _Cinema Journal_ editorial process. This document is a working draft.
 
 # Submission
 After authoring an article and deciding that _Cinema Journal_ is a potential home for their article, the author should
@@ -13,7 +12,7 @@ Upon submission, a new manuscript is assigned to the Assistant Editors, one of w
 
 If the submission **does not** meet these standards, it is declined. If the submission **does** meet these standards, the Assistant Editors (anonymously) send it to the Editor and Associate Editor for review.
 
-Pre-review should normally take not more than two weeks.
+Pre-review should normally take no more than two weeks.
 
 # Editorial Review
 The submission is reviewed by the Editor and Associate Editor for two purposes:
@@ -23,13 +22,13 @@ The submission is reviewed by the Editor and Associate Editor for two purposes:
 
 Peer reviewers may be drawn from the Editorial Board but may also include any scholars in the field of cinema and media studies (often, but not necessarily, members of SCMS). If the Editor and Associate Editor desire or require assistance locating appropriate peer reviewers for the submission, they may consult members of the Masthead Team and members of the Editorial Board. Members of the Masthead Team may see the entirety of a submission at this stage (blinded) to aid in nominating peer reviewers; members of the Editorial Board will typically see only the title and abstract.
 
-The list of potential peer reviewers will normally consist of two top choices and no fewer than two alternates. The list of peer reviewers selected by the Editor and Associate Editor will go to the Assistant Manuscript Editor to determine if there are potential institutional or other objective conflicts of interest. If there are, these names will be struck from the list. If more than one name is struck at this point, the Editor and Associate Editor (possibly in consultation with the Masthead Team and the Editorial Board) may nominate an additional reviewer.
+The list of potential peer reviewers will normally consist of two top choices and no fewer than two alternates. The list of peer reviewers selected by the Editor and Associate Editor will go to the Assistant Manuscript Editor to determine if there are potential institutional or other objective conflicts of interest. If there are, these names will be struck off the list. If more than one name is struck at this point, the Editor and Associate Editor (possibly in consultation with the Masthead Team and the Editorial Board) may nominate an additional reviewer.
 
-Editorial review will not normally take more than a month from time of submission.
+Editorial review will not normally take more than a month from the time of submission.
 
 
 # Peer review
-Once the submission has been accepted for peer review and the list of reviewers has been settled, the two preferred Peer Reviewers are contacted by the Editor. The Reviewers will receive the submission’s title and abstract. **Peer review is blind.** If one or both of the preferred reviewers declines, alternates are contacted. If the list of reviewers is exhausted, the Editor and Associate Editor (again, with the help of the Masthead Team and Editorial Board) nominate additional reviewers, until two reviewers accept the charge.
+Once the submission has been accepted for peer review and the list of reviewers has been settled, the two preferred Peer Reviewers are contacted by the Editor. The Reviewers will receive the submission’s title and abstract. **Peer review is blind.** If one or both of the preferred reviewers decline, alternates are contacted. If the list of reviewers is exhausted, the Editor and Associate Editor (again, with the help of the Masthead Team and Editorial Board) nominate additional reviewers, until two reviewers accept the charge.
 
 Once a Reviewer accepts the charge, they receive the following from the Journal:
 * a blind copy of the article, including title and abstract, but no identifying details of the author
@@ -47,7 +46,7 @@ Once the Reviewer accepts the charge, the Assistant Manuscript Editor communicat
 With the reviews in hand, the Editor and Associate Editor, in consultation with the Masthead Team, render a decision. In many cases the decision will be automatic; in some cases, editorial judgment comes into play. The Journal can render one of three decisions:
 1. ACCEPT: The Journal commits to publishing a version of the submission. There may be required revisions before it can be passed into the publication queue.
 2. REVISE AND RESUBMIT: The Journal agrees to consider a revision of the submission, and advice on how to revise. (More on the revision process below.)
-3. REJECT: The Journal will not publish the submission, but offers feedback.
+3. REJECT: The Journal will not publish the submission but offers feedback.
 If the reviewers agree in their assessment, the submission will be ACCEPTED (possibly with required revisions), REJECTED, or sent back for REVISION.
 
 If the reviewers disagree, several things can happen. These entail differing amounts of editorial judgment:
