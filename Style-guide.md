@@ -6,7 +6,9 @@ At the beginning of your essay, below the title, provide a 50–100 word abstrac
 
 We generally run submissions that are 8,000–12,000 words long, including notes. In Focus essays are generally 2,500-3,000 words long, including notes, depending on the number of contributors to the dossier. Please check with your In Focus editor for your specific word limit.
 
-Although subheadings are common in our feature essays, they are less common within shorter In Focus essays. We can include them if you feel you can’t do without them, but we generally prefer not to use them.
+Subheadings are common in our feature essays. Please format them as run-in headings; that is, leave a space between the paragraph and the paragraph under the new heading. They should be bold and at the beginning of the line:
+
+> **Heading A**. Subheadings are less common within shorter In Focus essays. We can include them if you feel you can’t do without them, but we generally prefer not to use them.
 
 When films are initially cited, provide the director’s first and last name, as well as the release date, in parentheses. For videogames, cite the company that created the game and the original release year.  For television or radio series, provide the original channel/network and run dates. Sometimes this can be tricky—when syndication is an issue, for example, or when a show has different release dates in different countries. If you have questions, get in touch with us via email at editors@cinemajournal.org, and we’ll try to resolve them.
 
@@ -106,9 +108,9 @@ We encourage authors to seek help from tech staff at their home institution as n
 
 If your image doesn’t have enough resolution, don’t add it manually in Photoshop; this will only complicate matters and muddy the image. TIFF files are best, but other common formats are also acceptable. If you change the file format of your images, do so by opening and resaving, rather than by simply altering the extension.
 
-Image files should be submitted separately, never embedded in a Word file. Include callouts in between paragraphs in your manuscript to indicate where figures should be placed, e.g. “Place Figure 1 about here.” Place the caption in the line below the callout. For example:
+Image files should be submitted separately, never embedded in a Word file. Include callouts in between paragraphs in your manuscript to indicate where figures should be placed and surround the callout with curly brackets. Place the caption in the line below the callout. For example:
 
-> [Place Figure 1 about here]
+> {Place Figure 1 about here}
 
 > Figure 1. Miss World (Carole Laure) performs for the camera at a commercial shoot in Sweet Movie (Maran Films, 1974).
 
