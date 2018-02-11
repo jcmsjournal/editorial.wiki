@@ -36,9 +36,14 @@ Longer foreign passages do not require italics. The English translation should f
 
 > À vrai dire, Abélard n’avoue pas un tel rationalisme: “je ne veux pas être si philosophe, écrit-il, que je résiste à Paul, ni si aristotélicien que je me sépare du Christ.” (As a matter of fact, Abelard admits no such rationalism. “I do not wish to be so much of a philosopher,” he writes, “that I resist Paul, nor so much of an Aristotelian that I separate myself from Christ.”)
 
-For translated titles in the body of the essay, please provide the English translation first, and then the foreign translation in parentheses. Note the shift from headline-style capitalization to sentence-style capitalization:
+Actual English titles of films, as released by English-speaking companies, should use headline-style capitalization and italic font:
 
-> A Chinese textbook, _Elementary Learning_ (_Xiao xue_), has gained a wide following.
+> _Les quatre cents coups_ (_The 400 Blows_, Francois Truffaut, 1959)
+
+Translations of foreign titles, which do not currently exist as English titles, should use headline-style capitalization and Roman font:
+
+> _Ithu Kathirvelan Kadhal_ (This is Kathirvelan’s Love, S. R. Prabharkaran, 2014) 
+
 
 If an English translation of a title is needed in endnote citations, please place it after the original title and enclose it in brackets:
 
@@ -49,14 +54,6 @@ Foreign proper nouns do not require italics, nor do foreign words that are likel
 > A history of the Comédie-Française has just appeared.
 
 > Mexico City’s Ángel de la Independencia is known familiarly as “El Ángel.” in vitro, a priori, etc.
-
-Actual English titles of films, as released by English-speaking companies, should use headline-style capitalization and italic font:
-
-> _Les quatre cents coups_ (_The 400 Blows_, Francois Truffaut, 1959)
-
-Translations of foreign titles, which do not currently exist as English titles, should use headline-style capitalization and Roman font:
-
-> _Ithu Kathirvelan Kadhal_ (This is Kathirvelan’s Love, S. R. Prabharkaran, 2014) 
 
 # Documentation
 
