@@ -40,9 +40,9 @@ Actual English titles of films, as released by English-speaking companies, shoul
 
 > _Les quatre cents coups_ (_The 400 Blows_, Francois Truffaut, 1959)
 
-Translations of foreign titles, which do not currently exist as English titles, should use headline-style capitalization and Roman font:
+Translations of foreign titles, which do not currently exist as English titles, should _not_ use headline-style capitalization and Roman font:
 
-> _Ithu Kathirvelan Kadhal_ (This is Kathirvelan’s Love, S. R. Prabharkaran, 2014) 
+> _Ithu Kathirvelan Kadhal_ (This is Kathirvelan’s love, S. R. Prabharkaran, 2014) 
 
 
 If an English translation of a title is needed in endnote citations, please place it after the original title and enclose it in brackets:
