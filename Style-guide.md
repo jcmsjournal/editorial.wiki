@@ -8,7 +8,7 @@ Authors: Please conform all references in your manuscript to the _Chicago Manual
 The entire manuscript should be double-spaced including notes and captions. Use size 12, Times New Roman font and avoid special formatting. All text should be flush left (like this page) and not “justified” to the right margin. Block quotations should be indented. For an em dash—one that indicates a break in a sentence like this—use the em dash character, not hyphens (leave no space on either side of the dash). All notes should be formatted as endnotes.
 
 ### Title and Author Info
-For initial submissions, remove all biographical information from your document. Within the final manuscript, at the top of the first page include the article title, your byline (by Firstname Lastname), your biography (25–40 words), and abstract (50–100 words), in that order with line breaks between this information. Any author acknowledgements should be gathered at the end of the article, not included in your endnotes. 
+For initial submissions, remove all biographical information from your document. Within the final manuscript, at the top of the first page include the article title, your byline (by Firstname Lastname), your biography (25–40 words), and abstract (50–100 words), in that order with line breaks between this information. Any author acknowledgments should be gathered at the end of the article, not included in your endnotes. 
 
 ### Length
 Articles should be 8,000–12,000 words long, including notes and captions. In Focus essays are generally 2,500–3,000 words long, depending on the number of contributors to the dossier. Please check with your In Focus editor for your specific word limit.
