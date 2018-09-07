@@ -1,6 +1,6 @@
 # House Style Guide
 
-Authors: Please conform all references in your manuscript to the _Chicago Manual of Style, 17th edition_ ([http://www.chicagomanualofstyle.org](http://www.chicagomanualofstyle.org)). Below are specific, additional instructions for _JCMS: Journal of Cinema and Media Studies_ (formerly _Cinema Journal_). 
+Authors: Please conform all references in your manuscript to the _Chicago Manual of Style, 17th edition_ ([http://www.chicagomanualofstyle.org](http://www.chicagomanualofstyle.org)). Below are specific, additional instructions for _JCMS_ (formerly _Cinema Journal_). 
 
 ## Manuscript Preparation
 
