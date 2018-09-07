@@ -1,7 +1,7 @@
-This overview provides a specification of the various processes and procedures of the _Cinema Journal_ editorial process. This document is a working draft.
+This overview provides a specification of the various processes and procedures of the _JCMS_ (formerly _Cinema Journal_) editorial process. This document is a working draft.
 
 # Submission
-After authoring an article and deciding that _Cinema Journal_ is a potential home for their article, the author should
+After authoring an article and deciding that _JCMS_ is a potential home for their article, the author should
 * become a member of SCMS, if they are not already a member;
 * format the manuscript according to the [[Style guide]];
 * submit the manuscript through a submission form on [Submittable](cinemajournal.submittable.com); and
