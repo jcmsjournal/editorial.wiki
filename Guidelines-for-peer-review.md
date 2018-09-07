@@ -4,7 +4,7 @@ The below letter accompanies all manuscripts when they're sent out to readers. T
 
 To Our Readers:
 
-_Cinema Journal_ editors rely on the comments made by expert reviewers in deciding for or against publication. In many cases, readers are also able to provide suggestions that significantly improve a work’s quality or usefulness. We encourage you to respond to the manuscript in whatever way you find most appropriate but you may find the following questions helpful to consider:
+_JCMS: Journal of Cinema and Media Studies_ (formerly _Cinema Journal_) editors rely on the comments made by expert reviewers in deciding for or against publication. In many cases, readers are also able to provide suggestions that significantly improve a work’s quality or usefulness. We encourage you to respond to the manuscript in whatever way you find most appropriate but you may find the following questions helpful to consider:
 
 * _Purpose:_ What are the author’s goals?  Are they achieved?
 
