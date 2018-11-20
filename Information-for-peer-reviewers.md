@@ -8,7 +8,7 @@ readers to think of themselves as friendly advisors helping the authors to advan
 even when they do not recommend publication. 
 
 # A note on timeliness
-We rely on volunteer peer reviewers, and understand that you have numerous committments in addition to the manuscript you are reviewing for _JCMS_. Additionally, we aim to provide a publication decision to authors within two to three months of manuscript submission. Please keep this in mind as you accept a deadline for completing your peer review, which in general is between four to six weeks. Should for some reason you become delayed, please communicate this as soon as you are able to the editorial team.
+We understand that you have numerous commitments in addition to the manuscript that you have volunteered to review for _JCMS_. Additionally, we aim to provide a publication decision to authors within two to three months of manuscript submission. Please keep this in mind as you accept a deadline for completing your peer review, which in general is between four to six weeks. Should for some reason you become delayed, please communicate this as soon as you are able to the editorial team.
 
 # Instructions for completing a review
 We encourage you to respond to the manuscript in whatever way you find most appropriate but you may find the following questions helpful to consider:
