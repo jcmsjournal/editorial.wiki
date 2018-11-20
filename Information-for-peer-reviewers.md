@@ -16,8 +16,8 @@ We encourage you to respond to the manuscript in whatever way you find most appr
 * **Purpose:** What are the author’s goals? What else do they need to do to achieve them?
 * **Originality and Value:** How does the article fit into contemporary debates in the field? What is the historiographic, critical, or theoretical significance of the article? Which readers—specialists, cinema and media scholars in general, students—will find this work most useful or rewarding?
 * **Scholarship:** Is the article well argued? Are claims well supported by evidence? Is the author’s methodology sound? What steps might the author take to improve their argumentation?
-• **Audience:** Who do you see as the primary audience for this article? How does the article address itself to interdisciplinary audiences? What fields does it contribute to? How might the author expand its impact?
-• **Style and Organization:** Is the presentation effective in terms of length, organization, and style? Is the writing clear and free of jargon? Would this article be improved by greater concision or expansion at certain points? (_JCMS_ aims to publish articles between 8,000-12,000 words, including notes.)
+* **Audience:** Who do you see as the primary audience for this article? How does the article address itself to interdisciplinary audiences? What fields does it contribute to? How might the author expand its impact?
+* **Style and Organization:** Is the presentation effective in terms of length, organization, and style? Is the writing clear and free of jargon? Would this article be improved by greater concision or expansion at certain points? (_JCMS_ aims to publish articles between 8,000-12,000 words, including notes.)
 
 Please summarize your overall recommendation by including an appropriate statement at the end of your report along the following lines:
 * **Reject:** I do not recommend publication.
