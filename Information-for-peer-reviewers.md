@@ -1,4 +1,4 @@
-# Purpose of peer review
+## Purpose of peer review
 _JCMS_ editors rely on the comments made by expert reviewers in deciding for or
 against publication. In many cases, readers are also able to provide suggestions that significantly
 improve a work’s quality or usefulness.
@@ -7,10 +7,10 @@ For this reason, we regard peer review as a collaborative process, regardless of
 readers to think of themselves as friendly advisors helping the authors to advance their argument
 even when they do not recommend publication. 
 
-# A note on timeliness
+## A note on timeliness
 We understand that you have numerous commitments in addition to the manuscript that you have volunteered to review for _JCMS_. Additionally, we aim to provide a publication decision to authors within two to three months of manuscript submission. Please keep this in mind as you accept a deadline for completing your peer review, which in general is between four to six weeks. Should for some reason you become delayed, please communicate this as soon as you are able to the editorial team.
 
-# Instructions for completing a review
+## Instructions for completing a review
 We encourage you to respond to the manuscript in whatever way you find most appropriate but you may find the following questions helpful to consider:
 
 * **Purpose:** What are the author’s goals? What else do they need to do to achieve them?
