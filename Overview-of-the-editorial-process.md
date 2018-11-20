@@ -2,9 +2,8 @@ This overview provides a specification of the various processes and procedures o
 
 # Submission
 After authoring an article and deciding that _JCMS_ is a potential home for their article, the author should
-* become a member of SCMS, if they are not already a member;
 * format the manuscript according to the [[Style guide]];
-* submit the manuscript through a submission form on [Submittable](cinemajournal.submittable.com); and
+* submit the manuscript through a submission form on [Submittable](jcmsjournal.org/submit); and
 * receive an automated email confirming submission.
 
 # Pre-review
@@ -26,13 +25,12 @@ The list of potential peer reviewers will normally consist of two top choices an
 
 Editorial review will not normally take more than a month from the time of submission.
 
-
 # Peer review
 Once the submission has been accepted for peer review and the list of reviewers has been settled, the two preferred Peer Reviewers are contacted by the Editor. The Reviewers will receive the submission’s title and abstract. **Peer review is double-blind**, meaning that neither the Peer Reviewer or Author will know one another's identity. If one or both of the preferred reviewers decline, alternates are contacted. If the list of reviewers is exhausted, the Editor and Associate Editor (again, with the help of the Masthead Team and Editorial Board) nominate additional reviewers, until two reviewers accept the charge.
 
 Once a Reviewer accepts the charge, they receive the following from the Journal:
 * a blind copy of the article, including title and abstract, but no identifying details of the author
-* detailed [[Guidelines for peer review]] on assessing submissions and submitting review
+* detailed [[Information for peer reviewers]] on assessing submissions and submitting review
 * firm guidance on deadlines
 
 Two reviews will be conducted simultaneously. In addition to detailed feedback according to the distributed guidelines, the reviewers will be asked to assess a submission, assigning one of three categories: Accept (with revisions), Revise and Resubmit, Reject:
