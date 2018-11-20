@@ -46,7 +46,7 @@ In the first sentence that analyzes or mentions the figure contents, be sure to 
 
 In addition to a descriptive caption, each image should be provided a credit line, indicating the company that owns the image and the year in which the image was released. Thus, a title referenced in the text would appear as _Reservoir Dogs_ (Quentin Tarantino, 1992) but an illustration would be credited as _Reservoir Dogs_ (Miramax, 1992). Cite the company “closest” to the image (i.e., Miramax, not Disney). If you’re using an image that required permission, the credit line should follow instructions you received from the rights holder.
  
-Screen grabs are a popular choice for article figures, but resolution can be a concern. Your easiest, most basic choice for capturing a screen grab may not provide enough resolution. Using a Blu-ray disc will help (versus DVD), as will using a larger screen when capturing the image. If you have additional questions about how to capture high-resolution images, please email editors@cinemajournal.org.
+Screen grabs are a popular choice for article figures, but resolution can be a concern. Your easiest, most basic choice for capturing a screen grab may not provide enough resolution. Using a Blu-ray disc will help (versus DVD), as will using a larger screen when capturing the image. If you have additional questions about how to capture high-resolution images, please email editors@jcmsjournal.org.
 
 At the time of publication, you must submit all necessary permission paperwork to the editorial team. For information on permissions, please see the SCMS Report, "[Fair Usage Publication of Film Stills](http://c.ymcdn.com/sites/www.cmstudies.org/resource/resmgr/docs/fairusefilmstills.pdf)" by Kristin Thompson. 
  
