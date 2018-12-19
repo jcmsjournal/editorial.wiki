@@ -6,7 +6,7 @@ For general information, you should consult the general [[Overview of the editor
 
 If you're looking for information relevant to you, please consult:
 * [[Information for authors]]
-* [[Information for referees]]
+* [[Information for peer reviewers]]
 * [[Information for editors]]
 
 The [[Wiki map]] contains a (lightly) structured map of all pages in the wiki.
