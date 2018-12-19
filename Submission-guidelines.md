@@ -1,4 +1,4 @@
-Pay careful attention to the below guidelines. Those submissions that do not follow these procedures will not be considered for acceptance. Once you're sure that you've adequately prepared your manuscript, [**submit your paper via _JCMS_'s Submittable Portal**](jcmsjournal.org/submit).
+Pay careful attention to the below guidelines. Those submissions that do not follow these procedures will not be considered for acceptance. Once you're sure that you've adequately prepared your manuscript, [**submit your paper via _JCMS_'s Submittable Portal**](https://jcmsjournal.org/submit).
 
 * Only current members of the Society for Cinema and Media Studies may publish essays in _JCMS_. If you are not currently a member, upon acceptance we will ask you to become a member. [Join/renew your membership now.](http://www.cmstudies.org/general/register_member_type.asp?)
 
