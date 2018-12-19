@@ -11,14 +11,16 @@ The entire manuscript should be double-spaced including notes and captions. Use 
 For initial submissions, remove all biographical information from your document. Within the final manuscript, at the top of the first page include the article title, your byline (by Firstname Lastname), your biography (25–40 words), and abstract (50–100 words), in that order with line breaks between this information. Any author acknowledgments should be gathered at the end of the article, not included in your endnotes. 
 
 ### Length
-Articles should be 8,000–12,000 words long, including notes and captions. In Focus essays are generally 2,500–3,000 words long, depending on the number of contributors to the dossier. Please check with your In Focus editor for your specific word limit.
+Feature articles should be 8,000–12,000 words long, including notes and captions. In Focus and Book Review essays are generally 2,500–3,000 words long.
+
+### In Focus
+The In Focus dossier as a whole, as well as individual essays within the dossier, should be titled. This includes the editors' introduction, which may be titled simply, "Introduction." In Focus essays are generally 2,500–3,000 words long, depending on the number of contributors to the dossier. Please check with your In Focus editor for your specific word limit. We usually do not include subheads in InFocus articles. 
 
 ### Subheadings
 If you choose to use subheads, please format them as run-in ones. That is, one paragraph will end, then you’ll return for an additional blank line, and then a new paragraph starts beginning with the bolded heading. Subheads should not include subtitles (e.g., “Subheadings Are Themselves Clarificatory: Further Clarification Becomes Unwieldy.”) We usually do not include subheads in InFocus or Book Review articles. 
 
 ### Cinema and Media Titles
 When films are initially cited, provide the director’s first and last name, as well as the release year, in parentheses: e.g, _Superman Returns_ (Brian Singer, 2006). For television or radio series, provide the original channel/network and run dates: e.g, _Terminator: The Sarah Connor Chronicles_ (Fox, 2008–2009). Ongoing comic book series should be cited in-text like TV series: e.g., _Sandman_ (Vertigo, 1989–1996). For video games, cite the company that created the game and the original release year: e.g, _Animal Crossing_ (Nintendo, 2001). Album titles should be followed by the artist and release year: e.g, _Reality_ (David Bowie, 2003).
-
 
 ### Translations
 For film and media titles, the original language of the title should always come first (transliterated if necessary), followed by the title translated into English. If the film has been released in English, the translated title should be italicized and in title case: e.g., _Les quatre cents coups_ (_The 400 Blows_, Francois Truffaut, 1959). If the film has not been released in English, the translated title should not be italicized and it should be formatted in sentence case: e.g., _Ithu Kathirvelan Kadhal_ (This is Kathirvelan’s love, S. R. Prabharkaran, 2014). Thereafter, refer to the film by its original title. 
