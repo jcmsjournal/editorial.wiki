@@ -3,7 +3,7 @@ This overview provides a specification of the various processes and procedures o
 # Submission
 After authoring an article and deciding that _JCMS_ is a potential home for their article, the author should
 * format the manuscript according to the [[Style guide]];
-* submit the manuscript through a submission form on [Submittable](jcmsjournal.org/submit); and
+* submit the manuscript through a submission form on [Submittable](https://jcmsjournal.org/submit); and
 * receive an automated email confirming submission.
 
 # Pre-review
