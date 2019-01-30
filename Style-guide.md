@@ -38,8 +38,10 @@ Biased language distracts many readers and makes the work less credible to them.
 We are able to run three to six images per feature article but do not typically run images with In Focus articles.  In order to make the process go smoothly, please ensure that you’ve formatted your files correctly.
 * Images should be a minimum of 1500 pixels wide or tall (or at least 3–4 inches when saved at 300 dpi). 
 * Save images as TIFF files. 
-* _For initial review_, please embed the images in the Word Document for readers’ easy reference. For the final manuscript, remove all images from the Word Document.
-* _For initial review_, name the image file with the figure number only: Figure 01. If submitting images with the final manuscript, name each image file with your last name and the figure number: Lastname Figure 01.
+* Name each image file with your last name and the figure number: Lastname Figure 01.
+* _For initial review_, please embed the images in the Word Document for readers’ easy reference. 
+* _For the final manuscript_, remove all images from the Word Document.
+
 
 In the first sentence that analyzes or mentions the figure contents, be sure to include the figure number in parentheses at the end of the sentence: e.g., (see Figure 1). When removing embedded images from your submission draft for your final manuscript, include curly-bracketed all-caps callouts in between paragraphs in your manuscript to indicate where figures should be placed. Place a brief caption (less than 50 words) in the line below the callout. For example:
 
