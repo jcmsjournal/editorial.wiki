@@ -63,6 +63,7 @@ Films and media should be cited parenthetically in the text (see “Cinema and M
 * Add endnotes at the end of the sentence in which the work is cited, never in the middle. 
 * In keeping with the new _Chicago Manual of Style_ guidelines, use shortened citations instead of ibid. To avoid repetition, the title of a work just cited may be omitted. 
 * Minimize your notes so that they mostly provide documentation, not information and elaboration: heavy notes can be visually distracting for readers. 
+* If you are italicizing a portion of the quoted material, please include (emphasis mine) in a parenthetical at the end of the citation. See _Chicago Manual of Style_, 13.62, for additional information. 
 * Ensure that page number and date ranges are linked by en dashes (–), not hyphens.
 * Do not include footnotes or a works cited list.
 * When possible, we recommend using a Digital Object Identifier (DOI) when citing digital articles. See _Chicago Manual of Style_, 14.8, for additional information. 
