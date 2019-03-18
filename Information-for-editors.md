@@ -1,1 +1,89 @@
-Stub for information.
+# Manuscript Prep for Transmittal to Press
+
+## Article Formatting
+
+**The order of article elements is as follows:**
+
+1.	Article Title: Article Subtitle (no line breaks between title and subtitle)
+2.	Author byline (by Author Name)
+3.	Author bio (25–40 words) 
+4.	Abstract (50–100 words)
+5.	Epigraphs (if applicable) should be clearly indicated and should have an attribution (an em dash followed by the name of the person being quoted).
+6.	Article text (8,000–12,000 words)
+7.	Acknowledgments, if any
+8.	Endnotes, embedded using Microsoft Word’s reference tools with all reference numbers at the end of the sentence
+
+**For each word file:**
+
+* 	Set the entire text (including endnotes, captions, and block quotes) in size 12, Times New Roman, double-spaced, left aligned.
+*	Check document for nonbreaking spaces, hard returns, and extra spaces after periods and use Microsoft Office’s replace function to eliminate.
+*	Check that subheads run-in to text and are set in bold font. 
+*	Delete all header and footer information from documents, including page numbers.
+*	Ensure that there are no tracked changes from earlier edits.
+*	Ensure that paragraphs all start with indents, except when they begin with run-in subheads.
+
+**For each image (no more than 6 per document):**
+
+*	Illustrations should be saved as a separate TIFF of JPG file, not embedded in the word document
+*	In the first sentence that analyzes or mentions the figure contents, be sure to include the figure number in parentheses at the end of the sentence. For example, (see Figure 1).
+*	After the paragraph that discusses the image, include a callout and caption, with a paragraph break between the main text and the image information. The callout should me formatted exactly as it is below. 
+> {PLACE FIGURE 1 ABOUT HERE} 
+
+> Figure 1. Miss World (Carole Laure) performs for the camera at a commercial shoot in Sweet Movie (Maran Films, 1974).
+
+*	Tables, like images, should have captions and callouts. They should be saved in their own separate Word file. 
+
+## In Focus Essays and Book Reviews
+
+**In Focus dossiers should:**
+*	Include the same elements as main articles in the same order, but do not need an abstract and all In Focus author bios should be collected in a single, separate document. 
+*	The first In Focus essay (usually an intro) should include the section heading IN FOCUS:, followed by the section title, followed in turn by the title of the introduction itself and then the byline: “by Editor Name, editor”.
+
+**Book Reviews should:**
+*	Include the following at the top of each document, in the below style: 
+> _Book Title_
+
+>by Book Author Name. Press Name. “Series Title if Applicable” Series.
+
+>Year. $Price hardcover. $Price paper; also available in e-book. # pages
+
+>reviewed by Review Author Name
+
+*	The first Book Review essay should include the section heading, BOOK REVIEWS:.
+
+## Peculiarities of _Chicago Manual of Style_
+*	Cinema and media titles should be followed by publication information in parentheses, rather than in endnote form. See the JCMS Style Guide for more details.
+*	The gender-neutral pronoun “they” is preferred to “he or she.”
+*	For film and media titles, the original language of the title should always come first (transliterated if necessary), followed by the title translated into English.
+*	Page ranges should employ en dashes, rather than hyphens.
+*	Citations should not abbreviate University or Press. For example, “University of Texas Press,” not “U of Texas P.” 
+*	Short form citations should be used rather than ibid.
+*	Page ranges should truncate the first digit of a three-digit number. For example, 212–14.
+
+## Guidelines for Formatting Submission Files for Uploading to Box
+
+In addition to the article files, the following should be submitted as separate Word files:
+*	A single author contact list for all main article authors as well as book review and In Focus contributors, with mailing addresses and emails. 
+*	Table of contents.
+*	Forthcoming page.
+*	Mote: Frontmatter “fine print” such as submission guidelines, editorial board listings, etc. don't need to be submitted with each issue. In general it’s easiest if you check these at page proofs and make alterations then.
+
+Article files should be organized via the following conventions:
+
+*	Each article, In Focus essay, and book review is saved as an individual Word file. 
+*	Main article files are numbered to show the order in which they will appear, with any sort of introduction or editor’s note coming first. Start with “01_ Author Last Name,” then proceed from there.
+*	In Focus essays and book reviews are numbered and named in the same way, with the contributor bios numbered so that they come last. 
+
+Image files should be organized via the following conventions:
+
+*	Article files are named “Author Last Name_ Fig 01,” then proceed from there. 
+*	Article images should be a minimum of 1500 pixels wide or tall (or at least 3–4 inches when saved at 300 dpi).
+*	Image files for each book cover in the review section should also be included, named by Book Title.
+*	Ideally images are saved as TIFF files, but jpgs are also acceptable.
+
+Permissions:
+*	Screengrabs from a film are considered fair use, when discussed in the text.
+*	If an author uses an epigraph, quotes a whole piece of writing (like a poem), or quotes a large portion of a piece of writing, then that may not be considered fair use. If it is not, then we will need permission from the author/rightsholder to reprint. 
+*	Signed interview releases are needed from anyone being interviewed for an article, or some other equivalent form of permission. The only likely exception might be very short quotes. 
+
+Alert UTP in advance if an article includes math, music, or non-Roman alphabet characters.
