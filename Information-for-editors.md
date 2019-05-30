@@ -45,7 +45,7 @@
 
 >by Book Author Name. Press Name. “Series Title if Applicable” Series.
 
->Year. $Price hardcover; $Price paper; also available in e-book. # pages
+>Year. $Price hardcover; $Price paper; e-book available. # pages
 
 >reviewed by Review Author Name
 
