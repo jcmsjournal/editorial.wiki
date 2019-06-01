@@ -62,7 +62,7 @@ If the submission is [**Accepted**](https://github.com/cinemajournal/editorial/w
 
 ## Accept with revision
 * If the accept comes with no required revisions (this may be rare), the Editor or Associate Editor communicate this to the Author along with the reader reports, offering the chance for additional revision before the submission moves into the publication queue. Normally the deadline for any revision will be one month from the communication of the decision.
-* If the accept comes with required revisions (many will), the Editor or Associate Editor communicate the requirements for these revisions to the Author. The Editor or Associate Editor and Author come to an agreement regarding the due date for these revisions. Normally, it will not be longer than three months after the communication of the Journal’s decision.
+* If the accept comes with required revisions (many will), the Editor or Associate Editor communicate the requirements for these revisions to the Author. The Editor or Associate Editor and Author come to an agreement regarding the due date for these revisions. Normally, it will not be longer than three months after the communication of the Journal’s decision. If the author does not revise their manuscript in a way that the Editor and Associate Editor feel is in line with earlier conversations, they can request further revisions.  
 
 After the Author executes the revisions (required or not) to their satisfaction, they send the revisions back to the Journal.
 * If there are required revisions, the Author must include a cover letter detailing the revisions they made.
