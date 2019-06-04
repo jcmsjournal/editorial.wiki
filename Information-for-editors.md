@@ -60,6 +60,30 @@
 *	Short form citations should be used rather than ibid.
 *	Page ranges should truncate the first digit of a three-digit number. For example, 212–14.
 
+## Sending Articles to Authors
+
+The Assistant Manuscript Editor will review and lock all files after they have been reviewed by both the Associate Editor and Editor. They will send all articles to the Book Reviews Editor and In Focus Editor for distribution to authors, and the main article files directly to the authors.
+
+The cover letter that accompanies article files might read as follows, with more specific advice for each article included ad hoc:
+
+> Dear AUTHOR,
+
+> Attached you will find your manuscript file with some queries and edits from our masthead team. Please review this file and make the necessary changes by DUE DATE. 
+
+> Tracked changes are locked in the file, but this should not prevent you from adding or deleting text and adding comments. If this doesn't seem to work as you think it should, please let me know. As you review the file, please adhere carefully to the JCMS Style Guide: https://github.com/jcmsjournal/editorial/wiki/Style-guide. 
+
+> Let me know if you have any questions or concerns. This is your last opportunity to make substantive changes before we transmit the file to University of Texas Press for copyediting, layout, and proofreading.
+
+> When you return your file, please also let me know your mailing address where you'd like the complimentary copy of the issue sent. 
+
+> From, 
+
+> ASSISTANT MANUSCRIPT EDITOR
+
+Once all main article files and In Focus files have been received back from authors, the Assistant Manuscript Editor will unlock the files, and review and accept all changes, returning queries to authors as need be. They will double check that all citations adhere to _Chicago Manual of Style_. (Nonsubstantive changes to citation style do not need to be redlined or run by authors.) When the file is clean, it should be uploaded to the Drive. 
+
+Once all files are uploaded to the Drive, the Assistant Manuscript Editor should let the Associate Editor know so that they can upload files to Box for UTP.
+
 ## Guidelines for Formatting Submission Files for Uploading to Box
 
 In addition to the article files, the following should be submitted as separate Word files:
@@ -87,3 +111,4 @@ Permissions:
 *	Signed interview releases are needed from anyone being interviewed for an article, or some other equivalent form of permission. The only likely exception might be very short quotes. 
 
 Alert UTP in advance if an article includes math, music, or non-Roman alphabet characters.
+
