@@ -62,9 +62,9 @@
 
 ## Sending Articles to Authors
 
-The Assistant Manuscript Editor will review and lock all files after they have been reviewed by both the Associate Editor and Editor. They will send all articles to the Book Reviews Editor and In Focus Editor for distribution to authors, and the main article files directly to the authors.
+The Assistant Manuscript Editor will review and lock all files after they have been reviewed by both the Associate Editor and Editor. They will send all articles to the Book Reviews Editor and In Focus Editor for distribution to authors, and the main article files directly to the authors via Submittable.
 
-The cover letter that accompanies article files might read as follows, with more specific advice for each article included ad hoc:
+The cover letter that accompanies article files might read as follows, with more specific advice for each article included ad hoc. This is the Response Template titled "Manuscript for Press" in Submittable:
 
 > Dear AUTHOR,
 
