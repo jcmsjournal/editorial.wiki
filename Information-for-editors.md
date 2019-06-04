@@ -76,7 +76,7 @@ The cover letter that accompanies article files might read as follows, with more
 
 > When you return your file, please also let me know your mailing address where you'd like the complimentary copy of the issue sent. 
 
-> From, 
+> Best, 
 
 > ASSISTANT MANUSCRIPT EDITOR
 
