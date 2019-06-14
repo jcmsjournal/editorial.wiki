@@ -7,7 +7,7 @@ After authoring an article and deciding that _JCMS_ is a potential home for thei
 * receive an automated email confirming submission.
 
 # Pre-review
-Upon submission, a new manuscript is assigned to the Assistant Editors, one of whom will do a basic check to see if the article meets minimum standards: is it in cinema and media studies, broadly construed; is it a humanities research article; is it in English; does it meet minimum and maximum word count limits; is the author an SCMS member. **Note that this review is not blind.**
+Upon submission, a new manuscript is assigned to the Assistant Editors, one of whom will do a basic check to see if the article meets minimum standards: is it in cinema and media studies, broadly construed; is it a humanities research article engaged with current field conversations; is it in English; does it meet minimum and maximum word count limits. **Note that this review is not blind.**
 
 If the submission **does not** meet these standards, it is declined. If the submission **does** meet these standards, the Assistant Editors (anonymously) send it to the Editor and Associate Editor for review.
 
