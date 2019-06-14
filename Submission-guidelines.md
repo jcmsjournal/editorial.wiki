@@ -1,7 +1,5 @@
 Pay careful attention to the below guidelines. Those submissions that do not follow these procedures will not be considered for acceptance. Once you're sure that you've adequately prepared your manuscript, [**submit your paper via _JCMS_'s Submittable Portal**](https://jcmsjournal.org/submit).
 
-* Only current members of the Society for Cinema and Media Studies may publish essays in _JCMS_. If you are not currently a member, upon acceptance we will ask you to become a member. [Join/renew your membership now.](http://www.cmstudies.org/general/register_member_type.asp?)
-
 * To be considered for review, manuscripts should be at least 8,000 words long and no longer than 12,000 words. Word count includes endnotes.
 
 * Submissions must include an abstract of approximately 100 words and approximately six keywords or terms (such as African Cinema, audience, Adorno) that will help us to ensure they are reviewed by an expert in the appropriate area.
