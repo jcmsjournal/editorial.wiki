@@ -26,7 +26,7 @@
 
 *	Illustrations should be saved as a separate TIFF of JPG file, not embedded in the word document
 *	In the first sentence that analyzes or mentions the figure contents, be sure to include the figure number in parentheses at the end of the sentence. For example, (see Figure 1).
-*	After the paragraph that discusses the image, include a callout and caption, with a paragraph break between the main text and the image information. The callout should me formatted exactly as it is below. 
+*	After the paragraph that discusses the image, include a callout and caption, with a paragraph break between the main text and the image information. The callout should be formatted exactly as it is below. 
 > {PLACE FIGURE 1 ABOUT HERE} 
 
 > Figure 1. Miss World (Carole Laure) performs for the camera at a commercial shoot in Sweet Movie (Maran Films, 1974).
@@ -46,7 +46,7 @@
 >by Book Author Name. Press Name. “Series Title if Applicable” Series.
 
 >Year. $Price hardcover; $Price paper; e-book available. # pages
-
+  
 >reviewed by Review Author Name
 
 *	The first Book Review essay should include the section heading, BOOK REVIEWS:.
@@ -72,7 +72,7 @@ The cover letter that accompanies article files might read as follows, with more
 
 > Tracked changes are locked in the file, but this should not prevent you from adding or deleting text and adding comments. If this doesn't seem to work as you think it should, please let me know. As you review the file, please adhere carefully to the JCMS Style Guide: https://github.com/jcmsjournal/editorial/wiki/Style-guide. 
 
-> Let me know if you have any questions or concerns. This is your last opportunity to make substantive changes before we transmit the file to University of Texas Press for copyediting, layout, and proofreading.
+> Let me know if you have any questions or concerns. This is your last opportunity to make substantive changes before we transmit the file to the University of Texas Press for copyediting, layout, and proofreading.
 
 > When you return your file, please also let me know your mailing address where you'd like the complimentary copy of the issue sent. 
 
@@ -80,7 +80,7 @@ The cover letter that accompanies article files might read as follows, with more
 
 > ASSISTANT MANUSCRIPT EDITOR
 
-Once all main article files and In Focus files have been received back from authors, the Assistant Manuscript Editor will unlock the files, and review and accept all changes, returning queries to authors as need be. They will double check that all citations adhere to _Chicago Manual of Style_. (Nonsubstantive changes to citation style do not need to be redlined or run by authors.) When the file is clean, it should be uploaded to the Drive. 
+Once all main article files and In Focus files have been received back from authors, the Assistant Manuscript Editor will unlock the files, and review and accept all changes, returning queries to authors as need be. They will double-check that all citations adhere to _Chicago Manual of Style_. (Nonsubstantive changes to citation style do not need to be redlined or run by authors.) When the file is clean, it should be uploaded to the Drive. 
 
 Once all files are uploaded to the Drive, the Assistant Manuscript Editor should let the Associate Editor know so that they can upload files to Box for UTP.
 
