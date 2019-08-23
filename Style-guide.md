@@ -39,7 +39,7 @@ Biased language distracts many readers and makes the work less credible to them.
  
 ## Illustrations
 
-We are able to run three to six illustrations (including images and figures, such as tables or charts) per feature article but do not typically run illustrations with In Focus articles.  In order to make the process go smoothly, please ensure that you’ve formatted your files correctly.
+We are able to run three to six illustrations per feature article but do not typically run illustrations with In Focus articles.  In order to make the process go smoothly, please ensure that you’ve formatted your files correctly.
 * Images should be a minimum of 1500 pixels wide or tall (or at least 3–4 inches when saved at 300 dpi). 
 * Save images as TIFF files. 
 * Please communicate with editorial staff in advance if you have a chart, graph, or table. 
@@ -57,7 +57,11 @@ In addition to a descriptive caption, each image should be provided a credit lin
  
 Screen grabs are a popular choice for article figures, but resolution can be a concern. Your easiest, most basic choice for capturing a screen grab may not provide enough resolution. Using a Blu-ray disc will help (versus DVD), as will using a larger screen when capturing the image. If you have additional questions about how to capture high-resolution images, please email editors@jcmsjournal.org.
 
-At the time of publication, you must submit all necessary permission paperwork to the editorial team. For information on permissions, please see the SCMS Report, "[Fair Usage Publication of Film Stills](http://c.ymcdn.com/sites/www.cmstudies.org/resource/resmgr/docs/fairusefilmstills.pdf)" by Kristin Thompson. 
+At the time of publication, you must submit all necessary permission paperwork to the editorial team. For information on permissions, please see the SCMS Report, "[Fair Usage Publication of Film Stills](http://c.ymcdn.com/sites/www.cmstudies.org/resource/resmgr/docs/fairusefilmstills.pdf)" by Kristin Thompson.
+
+### Tables
+
+Tables should be formatted as tables in Word. They should be saved as separate Word documents and submitted with the article. Table have their own notes, which are never the same as the article's notes, and source line. Like images, tables require callouts and references in text. Please confer with editorial staff if you are planning on submitting a table.
  
 ## Documentation
 
