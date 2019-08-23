@@ -39,9 +39,10 @@ Biased language distracts many readers and makes the work less credible to them.
  
 ## Illustrations
 
-We are able to run three to six images per feature article but do not typically run images with In Focus articles.  In order to make the process go smoothly, please ensure that you’ve formatted your files correctly.
+We are able to run three to six illustrations (including images and figures, such as tables or charts) per feature article but do not typically run illustrations with In Focus articles.  In order to make the process go smoothly, please ensure that you’ve formatted your files correctly.
 * Images should be a minimum of 1500 pixels wide or tall (or at least 3–4 inches when saved at 300 dpi). 
 * Save images as TIFF files. 
+* Please communicate with editorial staff in advance if you have a chart, graph, or table. 
 * Name each image file with your last name and the figure number: Lastname Figure 01.
 * _For initial review_, please embed the images in the Word Document for readers’ easy reference. 
 * _For the final manuscript_, remove all images from the Word Document.
