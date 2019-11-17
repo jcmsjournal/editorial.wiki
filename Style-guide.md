@@ -143,13 +143,15 @@ Here is an example with an initial citation (with DOI-based URL) and a subsequen
 > 1. Charlotte E. Howell, “Symbolic Capital and the Production Discourse of _The American Music Show_: A Microhistory of Atlanta Cable Access,” _Cinema Journal_ 57, no. 1, (Fall 2017): 1–24, https://doi.org/10.1353.cj.2017.0053.
 > 2. Howell, 17.
 
+## Frequent Note Questions
+
 Endnotes with multiple citations and commentary should include the commentary before the source the commentary is related to:
 
-> 3. For example, journalist Rosie DiManno described the attacks as “pointless, fanatical, and cowardly” and as the consequence of “the whims of madmen.” Quoted in Elaine Tyler May, “Echoes of the Cold War: The Aftermath of September 11 at Home,” in _September 11 in History: A Watershed Moment?_ ed. Mary L. Dudziak (Durham, NC: Duke University Press, 2003), 36–37.
+> 1. For example, journalist Rosie DiManno described the attacks as “pointless, fanatical, and cowardly” and as the consequence of “the whims of madmen.” Quoted in Elaine Tyler May, “Echoes of the Cold War: The Aftermath of September 11 at Home,” in _September 11 in History: A Watershed Moment?_ ed. Mary L. Dudziak (Durham, NC: Duke University Press, 2003), 36–37.
 
 Multiple citations in a note should not be lumped together at the end (as this makes it difficult to determine what the commentary is referring to):
 
-> 4. For example, Will Brooker argues that in his promotion of _Batman Begins_, Christopher Nolan brought Joel Schumacher’s two films into view in order to disavow them. See Brooker, _Hunting the Dark Knight_ (London: I. B. Tauris, 2012), 92. For further discussion of Joel Schumacher’s Batman films, see Brooker, _Batman Unmasked_ (London: Continuum, 2000), 171. 
+> 2. For example, Will Brooker argues that in his promotion of _Batman Begins_, Christopher Nolan brought Joel Schumacher’s two films into view in order to disavow them. See Brooker, _Hunting the Dark Knight_ (London: I. B. Tauris, 2012), 92. For further discussion of Joel Schumacher’s Batman films, see Brooker, _Batman Unmasked_ (London: Continuum, 2000), 171. 
 
 ## Checklist for Initial Submissions
 
