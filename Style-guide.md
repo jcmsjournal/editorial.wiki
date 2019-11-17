@@ -123,7 +123,7 @@ Include the version number and information about the necessary device and operat
 > 13. Super Mario Kart, SNES Ed., (Nintendo 1992).
 
 ### Interview
-> 14.  Reese Witherspoon, "'From Book To Script To Screen,' Reese Witherspoon Is Making Roles For Women," interview by Terry Gross, Fresh Air, NPR, November 14, 2019.
+> 14.  Reese Witherspoon, "'From Book To Script To Screen,' Reese Witherspoon Is Making Roles For Women," interview by Terry Gross, Fresh Air, NPR, November 14, 2019, https://www.npr.org/2019/11/14/778863995/from-book-to-script-to-screen-reese-witherspoon-is-making-roles-for-women.
 
 ### Social media content
 > 15. Marie Cronqvist (@atommarie), "This is so great. 400 Danish silent films 1897-1928 are being restored, digitized and made available on this website. #filmheritage #filmstudies #mediahistory," Twitter, November 13, 2019, 2:50 p.m., https://twitter.com/atommarie/status/1194704102191747077.
