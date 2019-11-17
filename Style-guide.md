@@ -65,7 +65,7 @@ Tables should be formatted as tables in Word. They should be saved as separate W
  
 ## Documentation
 
-Films and media should be cited parenthetically in the text (see “Cinema and Media Titles” above). Cite all other secondary sources—epigraphs, journal issues, books, DVD commentaries and extras, etc.—in endnotes.  
+Films and media should be cited parenthetically in the text (see “Cinema and Media Titles” above). Cite all other secondary sources—epigraphs, journal issues, books, DVD commentaries and extras, etc.—in endnotes. 
 
 * Check all of your notes against _Chicago Manual of Style, 17th edition_.
 * Use Word’s citation function for endnotes (rather than manually entering them).
@@ -75,7 +75,68 @@ Films and media should be cited parenthetically in the text (see “Cinema and M
 * If you are italicizing a portion of the quoted material, please include (emphasis mine) in a parenthetical at the end of the citation. See _Chicago Manual of Style_, 13.62, for additional information. 
 * Ensure that page number and date ranges are linked by en dashes (–), not hyphens.
 * Do not include footnotes or a works cited list.
-* When possible, we recommend using a Digital Object Identifier (DOI) when citing digital articles. See _Chicago Manual of Style_, 14.8, for additional information. 
+* When possible, we recommend using a Digital Object Identifier (DOI) when citing digital articles. See _Chicago Manual of Style_, 14.8, for additional information.
+
+## Endnote citations 
+
+The following are examples of note citations. For instructions and context for shortened notes, please scroll to the bottom. See _Chicago Manual of Style_, 14 for additional information.
+
+### Book
+> 1. John David Rhodes, Spectacle of Property: The House in American Film (Minneapolis: University of Minnesota Press, 2017). 
+
+### Book Chapter
+> 2. Wendy Haslem, "Hallucinatory Framing and Kaleidoscopic Vision" in From Méliès to New Media: Spectral Projections (Chicago: Intellect, 2019).
+
+### Book with editor or translator
+> 3. Braudy, Leo and Marshall Cohen, eds. Film Theory and Criticism. 8th ed. (New York: Oxford University Press 2016).
+
+### E-book
+> 4. Mattias Frey and Cecilia Sayad, eds. Film Criticism int he Digital Age. (New Brunswick, NJ: Rutgers University Press, 2015), ProQuest Ebook Central.
+
+### Journal article
+> 5. Dawn Dietrich, “For America to Rise It’s a Matter of Black Lives / And We Gonna Free Them, So We Can Free Us”: 13th and Social Justice Documentaries in the Age of “Fake News,” Pacific Coast Philology 54, no. 2 (2019): 220-251, https://doi.org/10.5325/pacicoasphil.54.2.0220.
+
+### Newspaper or magazine article
+> 6. Anne Bilson, "Fists of fear: severed hands in films – ranked!" The Guardian, November 14, 2019, https://www.theguardian.com/film/2019/nov/14/fists-of-fear-severed-hands-in-films-ranked. 
+
+### Webpage
+> 7. "Far-Flung Correspondents," Roger Ebert.com, Accessed November 16, 2019, https://www.rogerebert.com/far-flung-correspondents. 
+
+### Film
+> 8. William Wyler, Roman Holiday (1953; Hollywood, CA: Paramount Home Entertainment, 2008), DVD. 
+
+### Film review
+> 9. A.O. Scott, "'It’s a Gas," review of Ford v Ferrari, directed by James Mangold, November 14, 2019.
+
+### TV episode
+> 10. The West Wing, season 1, episode 1, "Pilot", directed by Thomas Schlamme, written by Aaron Sorkin, aired September 22, 1999.
+
+### Radio Broadcast
+> 11. Martin Luther King, Jr., “I Have a Dream” (speech), August 28, 1963, The March on Washington for Jobs and Freedom, Washington, DC, Pacifica Radio Archive, WBAI, radio broadcast, https://www.pacificaradioarchives.org/recording/bb0640.
+
+### Pop song
+In notes, the citation may begin with the song title. Include the date of recording and release if available and the streaming service or the file format of the song.
+>12. "25 Or 6 To 4," Chicago, recorded August 1969, track 8 on Chicago, Columbia KGP 24, 1970, 33⅓ rpm. 
+
+### Video Games
+Include the version number and information about the necessary device and operating system as relevant.
+> 13. Super Mario Kart, SNES Ed., (Nintendo 1992).
+
+### Interview
+> 14.  Reese Witherspoon, "'From Book To Script To Screen,' Reese Witherspoon Is Making Roles For Women," interview by Terry Gross, Fresh Air, NPR, November 14, 2019.
+
+### Social media content
+> 15. Marie Cronqvist (@atommarie), "This is so great. 400 Danish silent films 1897-1928 are being restored, digitized and made available on this website. #filmheritage #filmstudies #mediahistory," Twitter, November 13, 2019, 2:50 p.m., https://twitter.com/atommarie/status/1194704102191747077.
+
+### Conference presentation or speech
+The title is followed by the sponsorship, location, and date of the meeting at which a speech, paper, or presentation was given. 
+> 16. Dennis Lo, “Beyond the Tourist Gaze: Film Authorship and Rural Location Shooting in the New Chinese Cinemas” (presentation, SCMS Conference 2018, Toronto, ON, March 14, 2018).
+
+### Source from a special collection or archive 
+> 17. Margaret Mead's calendar for May 1976, Margaret Mead Collection, Manuscript Division, Library of Congress, 309, Washington, DC.
+
+## Short citations
+Short citations are used on subsequent citations of sources already provided in full. Shortened citations replace ibid. 
 
 Here is an example with an initial citation (with DOI-based URL) and a subsequent short citation:
 
