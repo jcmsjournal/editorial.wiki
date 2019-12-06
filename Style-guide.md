@@ -82,19 +82,19 @@ Films and media should be cited parenthetically in the text (see “Cinema and M
 The following are examples of note citations. For instructions and context for shortened notes, please scroll to the bottom. See _Chicago Manual of Style_, 14 for additional information.
 
 ### Book
-> 1. John David Rhodes, Spectacle of Property: The House in American Film (Minneapolis: University of Minnesota Press, 2017). 
+> 1. John David Rhodes, _Spectacle of Property: The House in American Film_ (Minneapolis: University of Minnesota Press, 2017). 
 
 ### Book Chapter
-> 2. Wendy Haslem, "Hallucinatory Framing and Kaleidoscopic Vision" in From Méliès to New Media: Spectral Projections (Chicago: Intellect, 2019).
+> 2. Wendy Haslem, "Hallucinatory Framing and Kaleidoscopic Vision" in _From Méliès to New Media: Spectral Projections_ (Chicago: Intellect, 2019).
 
 ### Book with editor or translator
-> 3. Braudy, Leo and Marshall Cohen, eds. Film Theory and Criticism. 8th ed. (New York: Oxford University Press 2016).
+> 3. Braudy, Leo and Marshall Cohen, eds. _Film Theory and Criticism_. 8th ed. (New York: Oxford University Press 2016).
 
 ### E-book
-> 4. Mattias Frey and Cecilia Sayad, eds. Film Criticism int he Digital Age. (New Brunswick, NJ: Rutgers University Press, 2015), ProQuest Ebook Central.
+> 4. Mattias Frey and Cecilia Sayad, eds. _Film Criticism in the Digital Age_. (New Brunswick, NJ: Rutgers University Press, 2015), ProQuest Ebook Central.
 
 ### Journal article
-> 5. Dawn Dietrich, “For America to Rise It’s a Matter of Black Lives / And We Gonna Free Them, So We Can Free Us”: 13th and Social Justice Documentaries in the Age of “Fake News,” Pacific Coast Philology 54, no. 2 (2019): 220-251, https://doi.org/10.5325/pacicoasphil.54.2.0220.
+> 5. Dawn Dietrich, “'For America to Rise It’s a Matter of Black Lives / And We Gonna Free Them, So We Can Free Us'”: 13th and Social Justice Documentaries in the Age of 'Fake News',” Pacific Coast Philology 54, no. 2 (2019): 220-251, https://doi.org/10.5325/pacicoasphil.54.2.0220.
 
 ### Newspaper or magazine article
 > 6. Anne Bilson, "Fists of fear: severed hands in films – ranked!" The Guardian, November 14, 2019, https://www.theguardian.com/film/2019/nov/14/fists-of-fear-severed-hands-in-films-ranked. 
@@ -103,13 +103,13 @@ The following are examples of note citations. For instructions and context for s
 > 7. "Far-Flung Correspondents," Roger Ebert.com, Accessed November 16, 2019, https://www.rogerebert.com/far-flung-correspondents. 
 
 ### Film
-> 8. William Wyler, Roman Holiday (1953; Hollywood, CA: Paramount Home Entertainment, 2008), DVD. 
+> 8. William Wyler, _Roman Holiday_ (1953; Hollywood, CA: Paramount Home Entertainment, 2008), DVD. 
 
 ### Film review
-> 9. A.O. Scott, "'It’s a Gas," review of Ford v Ferrari, directed by James Mangold, November 14, 2019.
+> 9. A.O. Scott, "'It’s a Gas," review of _Ford v Ferrari_, directed by James Mangold, November 14, 2019.
 
 ### TV episode
-> 10. The West Wing, season 1, episode 1, "Pilot", directed by Thomas Schlamme, written by Aaron Sorkin, aired September 22, 1999.
+> 10. _The West Wing_, season 1, episode 1, "Pilot", directed by Thomas Schlamme, written by Aaron Sorkin, aired September 22, 1999.
 
 ### Radio Broadcast
 > 11. Martin Luther King, Jr., “I Have a Dream” (speech), August 28, 1963, The March on Washington for Jobs and Freedom, Washington, DC, Pacifica Radio Archive, WBAI, radio broadcast, https://www.pacificaradioarchives.org/recording/bb0640.
@@ -120,7 +120,7 @@ In notes, the citation may begin with the song title. Include the date of record
 
 ### Video Games
 Include the version number and information about the necessary device and operating system as relevant.
-> 13. Super Mario Kart, SNES Ed., (Nintendo 1992).
+> 13. _Super Mario Kart_, SNES Ed., (Nintendo 1992).
 
 ### Interview
 > 14.  Reese Witherspoon, "'From Book To Script To Screen,' Reese Witherspoon Is Making Roles For Women," interview by Terry Gross, Fresh Air, NPR, November 14, 2019, https://www.npr.org/2019/11/14/778863995/from-book-to-script-to-screen-reese-witherspoon-is-making-roles-for-women.
@@ -136,12 +136,12 @@ The title is followed by the sponsorship, location, and date of the meeting at w
 > 17. Margaret Mead's calendar for May 1976, Margaret Mead Collection, Manuscript Division, Library of Congress, 309, Washington, DC.
 
 ## Short citations
-Short citations are used on subsequent citations of sources already provided in full. Shortened citations replace ibid. 
+Short citations are used on subsequent citations of sources already provided in full. Shortened citations replace ibid. See The Chicago Manual of Style **14.33** for more information on formatting.
 
 Here is an example with an initial citation (with DOI-based URL) and a subsequent short citation:
 
 > 1. Charlotte E. Howell, “Symbolic Capital and the Production Discourse of _The American Music Show_: A Microhistory of Atlanta Cable Access,” _Cinema Journal_ 57, no. 1, (Fall 2017): 1–24, https://doi.org/10.1353.cj.2017.0053.
-> 2. Howell, 17.
+> 2. Howell,_Symbolic Capital_, 17.
 
 ## Frequent Note Questions
 
