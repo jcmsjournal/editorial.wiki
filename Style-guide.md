@@ -163,8 +163,6 @@ Multiple citations in a note should not be lumped together at the end (as this m
 
 * Illustrations are embedded in the Word Document. 
 
-* You have renewed your SCMS membership for the calendar year. (If you are renewing at the time of submission, please wait at least 48 hours for your payment to process.) 
-
 
 ## Checklist for Final Manuscripts
 
