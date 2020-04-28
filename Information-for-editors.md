@@ -56,7 +56,7 @@
 *	The gender-neutral pronoun “they” is preferred to “he or she.”
 *	For film and media titles, the original language of the title should always come first (transliterated if necessary), followed by the title translated into English.
 *	Page ranges should employ en dashes, rather than hyphens.
-*	Citations should not abbreviate University or Press. For example, “University of Texas Press,” not “U of Texas P.” 
+*	Citations should not abbreviate University or Press. For example, “University of Michigan Press,” not “U of Michigan P.” 
 *	Short form citations should be used rather than ibid.
 *	Page ranges should truncate the first digit of a three-digit number. For example, 212–14.
 
@@ -72,7 +72,7 @@ The cover letter that accompanies article files might read as follows, with more
 
 > Tracked changes are locked in the file, but this should not prevent you from adding or deleting text and adding comments. If this doesn't seem to work as you think it should, please let me know. As you review the file, please adhere carefully to the JCMS Style Guide: https://github.com/jcmsjournal/editorial/wiki/Style-guide. 
 
-> Let me know if you have any questions or concerns. This is your last opportunity to make substantive changes before we transmit the file to the University of Texas Press for copyediting, layout, and proofreading.
+> Let me know if you have any questions or concerns. This is your last opportunity to make substantive changes before we transmit the file to the University of Michigan Press for copyediting, layout, and proofreading.
 
 > When you return your file, please also let me know your mailing address where you'd like the complimentary copy of the issue sent. 
 
@@ -87,7 +87,7 @@ Once all files are uploaded to the Drive, the Assistant Manuscript Editor should
 ## Guidelines for Formatting Submission Files for Uploading to Box
 
 In addition to the article files, the following should be submitted as separate Word files:
-*	A single author contact list for all main article authors as well as book review and In Focus contributors, with mailing addresses and emails. 
+*	A single author contact list for all main article authors and Spotlight interviewees as well as book review and In Focus contributors, with mailing addresses and emails. 
 *	Table of contents.
 *	Forthcoming page.
 *	Mote: Frontmatter “fine print” such as submission guidelines, editorial board listings, etc. don't need to be submitted with each issue. In general it’s easiest if you check these at page proofs and make alterations then.
