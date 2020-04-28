@@ -65,9 +65,9 @@ Tables should be formatted as tables in Word. They should be saved as separate W
 
 At the time of publication, you must submit all necessary permission paperwork to the editorial team. 
 
-To determine whether or not a particular work is copyrighted, please search the database "[ Public Catalog ] (https://cocatalog.loc.gov/cgi-bin/Pwebrecon.cgi?DB=local&PAGE=First)" by the United States Copyright Office.
+To determine whether or not a particular work is copyrighted, please search the database "[Public Catalog] (https://cocatalog.loc.gov/cgi-bin/Pwebrecon.cgi?DB=local&PAGE=First)" by the United States Copyright Office.
 
-To analyze whether or not a use of a copyrighted work meets Fair Use, please see the web page "[Fair Use]"(https://copyright.columbia.edu/basics/fair-use.html) by Columbia University Libraries Copyright Advisory Services.
+To analyze whether or not a use of a copyrighted work meets Fair Use, please see the web page "[Fair Use](https://copyright.columbia.edu/basics/fair-use.html)" by Columbia University Libraries Copyright Advisory Services.
 
 For information on film stills, please see the SCMS Report, "[Fair Usage Publication of Film Stills](http://chnm.gmu.edu/digitalhistory/links/cached/chapter7/link7.59b.fairusageandfilmstills.html)" by Kristin Thompson.
 
