@@ -57,11 +57,23 @@ In addition to a descriptive caption, each image should be provided a credit lin
  
 Screen grabs are a popular choice for article figures, but resolution can be a concern. Your easiest, most basic choice for capturing a screen grab may not provide enough resolution. Using a Blu-ray disc will help (versus DVD), as will using a larger screen when capturing the image. If you have additional questions about how to capture high-resolution images, please email editors@jcmsjournal.org.
 
-At the time of publication, you must submit all necessary permission paperwork to the editorial team. For information on permissions, please see the SCMS Report, "[Fair Usage Publication of Film Stills](http://c.ymcdn.com/sites/www.cmstudies.org/resource/resmgr/docs/fairusefilmstills.pdf)" by Kristin Thompson.
-
 ### Tables
 
 Tables should be formatted as tables in Word. They should be saved as separate Word documents and submitted with the article. Table have their own notes, which are never the same as the article's notes, and source line. Like images, tables require callouts and references in text. Please confer with editorial staff if you are planning on submitting a table.
+
+## Attribution
+
+At the time of publication, you must submit all necessary permission paperwork to the editorial team. 
+
+To determine whether or not a particular work is copyrighted, please search the database "[Public Catalog] (https://cocatalog.loc.gov/cgi-bin/Pwebrecon.cgi?DB=local&PAGE=First)" by the United States Copyright Office.
+
+To analyze whether or not a use of a copyrighted work meets Fair Use, please see the web page "[Fair Use] (https://copyright.columbia.edu/basics/fair-use.html)" by Columbia University Libraries Copyright Advisory Services.
+
+For information on film stills, please see the SCMS Report, "[Fair Usage Publication of Film Stills](http://chnm.gmu.edu/digitalhistory/links/cached/chapter7/link7.59b.fairusageandfilmstills.html)" by Kristin Thompson.
+
+For information on newspaper articles, please see the blog post, "[Copyright & the newspaper article] (https://www.legalgenealogist.com/2012/03/19/copyright-the-newspaper-article/)" by Judy G. Russell.
+
+Should you have further questions, we advise you to consult the copyright specialist at your university library. 
  
 ## Documentation
 
