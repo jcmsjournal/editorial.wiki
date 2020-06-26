@@ -56,7 +56,7 @@
 *	The gender-neutral pronoun “they” is preferred to “he or she.”
 *	For film and media titles, the original language of the title should always come first (transliterated if necessary), followed by the title translated into English.
 *	Page ranges should employ en dashes, rather than hyphens.
-*	Citations should not abbreviate University or Press. For example, “University of Michigan Press,” not “U of Michigan P.” 
+*	Citations should not abbreviate University or Press. For example, “University of Michigan Press,” not “U of M P.” 
 *	Short form citations should be used rather than ibid.
 *	Page ranges should truncate the first digit of a three-digit number. For example, 212–14.
 
