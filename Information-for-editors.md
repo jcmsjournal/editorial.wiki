@@ -68,11 +68,11 @@ The cover letter that accompanies article files might read as follows, with more
 
 > Dear AUTHOR,
 
-> Attached you will find your manuscript file with some queries and edits from our masthead team. These developmental edits are offered in the spirit of collaboration and in the hopes of making the argument as accessible as possible to the journal’s diverse international readership. You are not required to engage all of our recommendations, but we hope that you’ll consider them during this final round of revision. Please review this file and make the necessary changes by DUE DATE. 
+> Attached you will find your manuscript file with some queries and edits from our masthead team. These developmental edits are offered in the spirit of collaboration and in the hopes of making the argument as accessible as possible to the journal’s diverse international readership. You are not required to engage all of our queries and recommendations, but we hope that you’ll consider them during this final opportunity for revision. Please review this file and make the necessary changes by DUE DATE. 
 
-> Tracked changes are locked in the file, but this should not prevent you from adding or deleting text and adding comments. If this doesn't seem to work as you think it should, please let me know. As you review the file, please adhere carefully to the JCMS Style Guide: https://github.com/jcmsjournal/editorial/wiki/Style-guide. 
+> Tracked changes are locked in the file, but this should not prevent you from adding or deleting text and adding comments. (It will, however, temporarily affect the numbering of notes; don’t worry about that, it’s an easy fix on our end.) If the file doesn't seem to work as you think it should, though, please let me know. As you review the file, please adhere carefully to the JCMS Style Guide: https://github.com/jcmsjournal/editorial/wiki/Style-guide. 
 
-> Let me know if you have any questions or concerns. This is your last opportunity to make substantive changes before we transmit the file to Michigan Publishing for copyediting, layout, and proofreading.
+> Let me know if you have any questions or concerns, and thank you again for choosing JCMS as a home for your work. This is your last opportunity to make substantive changes before we transmit the file to Michigan Publishing for copyediting, typesetting, and proofreading.
 
 > When you return your file, please also let me know your mailing address where you'd like the complimentary copy of the issue sent. 
 
