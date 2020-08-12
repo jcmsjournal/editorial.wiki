@@ -109,7 +109,7 @@ The following are examples of note citations. For instructions and context for s
 > 5. Dawn Dietrich, “'For America to Rise It’s a Matter of Black Lives / And We Gonna Free Them, So We Can Free Us'”: 13th and Social Justice Documentaries in the Age of 'Fake News',” Pacific Coast Philology 54, no. 2 (2019): 220-251, https://doi.org/10.5325/pacicoasphil.54.2.0220.
 
 ### Newspaper or magazine article
-> 6. Anne Bilson, "Fists of fear: severed hands in films – ranked!" The Guardian, November 14, 2019, https://www.theguardian.com/film/2019/nov/14/fists-of-fear-severed-hands-in-films-ranked. 
+> 6. Anne Bilson, "Fists of fear: severed hands in films – ranked!" _Guardian_, November 14, 2019, https://www.theguardian.com/film/2019/nov/14/fists-of-fear-severed-hands-in-films-ranked. 
 
 ### Webpage
 > 7. "Far-Flung Correspondents," Roger Ebert.com, Accessed November 16, 2019, https://www.rogerebert.com/far-flung-correspondents. 
