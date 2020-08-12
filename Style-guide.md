@@ -97,31 +97,31 @@ The following are examples of note citations. For instructions and context for s
 > 1. John David Rhodes, _Spectacle of Property: The House in American Film_ (Minneapolis: University of Minnesota Press, 2017). 
 
 ### Book Chapter
-> 2. Wendy Haslem, "Hallucinatory Framing and Kaleidoscopic Vision" in _From Méliès to New Media: Spectral Projections_ (Chicago: Intellect, 2019).
+> 2. Wendy Haslem, "Hallucinatory Framing and Kaleidoscopic Vision," in _From Méliès to New Media: Spectral Projections_ (Chicago: Intellect, 2019).
 
 ### Book with editor or translator
-> 3. Braudy, Leo and Marshall Cohen, eds. _Film Theory and Criticism_. 8th ed. (New York: Oxford University Press 2016).
+> 3. Leo Braudy and Marshall Cohen, eds., _Film Theory and Criticism_, 8th ed. (New York: Oxford University Press 2016).
 
 ### E-book
 > 4. Mattias Frey and Cecilia Sayad, eds. _Film Criticism in the Digital Age_. (New Brunswick, NJ: Rutgers University Press, 2015), ProQuest Ebook Central.
 
 ### Journal article
-> 5. Dawn Dietrich, “'For America to Rise It’s a Matter of Black Lives / And We Gonna Free Them, So We Can Free Us'”: 13th and Social Justice Documentaries in the Age of 'Fake News',” Pacific Coast Philology 54, no. 2 (2019): 220-251, https://doi.org/10.5325/pacicoasphil.54.2.0220.
+> 5. Dawn Dietrich, “'For America to Rise It’s a Matter of Black Lives / And We Gonna Free Them, So We Can Free Us': 13th and Social Justice Documentaries in the Age of 'Fake News',” Pacific Coast Philology 54, no. 2 (2019): 220-251, https://doi.org/10.5325/pacicoasphil.54.2.0220.
 
 ### Newspaper or magazine article
 > 6. Anne Bilson, "Fists of fear: severed hands in films – ranked!" _Guardian_, November 14, 2019, https://www.theguardian.com/film/2019/nov/14/fists-of-fear-severed-hands-in-films-ranked. 
 
 ### Webpage
-> 7. "Far-Flung Correspondents," Roger Ebert.com, Accessed November 16, 2019, https://www.rogerebert.com/far-flung-correspondents. 
+> 7. "Far-Flung Correspondents," Roger Ebert.com, accessed November 16, 2019, https://www.rogerebert.com/far-flung-correspondents. 
 
 ### Film
 > 8. William Wyler, _Roman Holiday_ (1953; Hollywood, CA: Paramount Home Entertainment, 2008), DVD. 
 
 ### Film review
-> 9. A.O. Scott, "'It’s a Gas," review of _Ford v Ferrari_, directed by James Mangold, November 14, 2019.
+> 9. A.O. Scott, "'It’s a Gas," review of _Ford v Ferrari_, directed by James Mangold, _New York Times_, November 14, 2019.
 
 ### TV episode
-> 10. _The West Wing_, season 1, episode 1, "Pilot", directed by Thomas Schlamme, written by Aaron Sorkin, aired September 22, 1999.
+> 10. _The West Wing_, season 1, episode 1, "Pilot", directed by Thomas Schlamme, written by Aaron Sorkin, aired September 22, 1999, on NBC.
 
 ### Radio Broadcast
 > 11. Martin Luther King, Jr., “I Have a Dream” (speech), August 28, 1963, The March on Washington for Jobs and Freedom, Washington, DC, Pacifica Radio Archive, WBAI, radio broadcast, https://www.pacificaradioarchives.org/recording/bb0640.
