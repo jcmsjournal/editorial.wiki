@@ -41,7 +41,8 @@ Biased language distracts many readers and makes the work less credible to them.
 ## Illustrations
 
 We are able to run three to six illustrations per feature article but do not typically run illustrations with In Focus articles.  In order to make the process go smoothly, please ensure that you’ve formatted your files correctly.
-* Images should be a minimum of 1500 pixels wide or tall (or at least 3–4 inches when saved at 300 dpi). 
+* Images should be a minimum of 1500 pixels wide or tall (or at least 3–4 inches when saved at 300 dpi).
+* Illustrations should be placed only between paragraph breaks, not within a paragraph.
 * Save images as TIFF files. 
 * Please communicate with editorial staff in advance if you have a chart, graph, or table. 
 * Name each image file with your last name and the figure number: Lastname Figure 01.
