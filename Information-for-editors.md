@@ -110,5 +110,5 @@ Permissions:
 *	If an author uses an epigraph, quotes a whole piece of writing (like a poem), or quotes a large portion of a piece of writing, then that may not be considered fair use. If it is not, then we will need permission from the author/rightsholder to reprint. 
 *	Signed interview releases are needed from anyone being interviewed for an article, or some other equivalent form of permission. The only likely exception might be very short quotes. 
 
-Alert UTP in advance if an article includes math, music, or non-Roman alphabet characters.
+Alert Michigan in advance if an article includes math, music, or non-Roman alphabet characters.
 
