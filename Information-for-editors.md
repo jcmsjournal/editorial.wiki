@@ -82,7 +82,7 @@ The cover letter that accompanies article files might read as follows, with more
 
 Once all main article files and In Focus files have been received back from authors, the Assistant Manuscript Editor will unlock the files, and review and accept all changes, returning queries to authors as need be. They will double-check that all citations adhere to _Chicago Manual of Style_. (Nonsubstantive changes to citation style do not need to be redlined or run by authors.) When the file is clean, it should be uploaded to the Drive. 
 
-Once all files are uploaded to the Drive, the Assistant Manuscript Editor should let the Associate Editor know so that they can upload files to Box for UTP.
+Once all files are uploaded to the Drive, the Assistant Manuscript Editor should let the Associate Editor know so that they can upload files to Box for Michigan.
 
 ## Guidelines for Formatting Submission Files for Uploading to Box
 
