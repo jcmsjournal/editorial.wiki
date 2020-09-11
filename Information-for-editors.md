@@ -17,7 +17,7 @@
 
 * 	Set the entire text (including endnotes, captions, and block quotes) in size 12, Times New Roman, double-spaced, left aligned.
 *	Check document for nonbreaking spaces, hard returns, and extra spaces after periods and use Microsoft Office’s replace function to eliminate.
-*	Check that subheads run-in to text and are set in bold font, with a period at the end. 
+*	Check that subheads are set in bold font, with a period at the end, and that there is a single hard return before the first line of text.
 *	Delete all header and footer information from documents, including page numbers.
 *	Ensure that there are no tracked changes from earlier edits.
 *	Ensure that paragraphs all start with indents, except when they begin with run-in subheads.
