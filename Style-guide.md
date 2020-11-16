@@ -93,7 +93,7 @@ Films and media should be cited parenthetically in the text (see “Cinema and M
 
 ## Endnote citations 
 
-The following are examples of note citations. For instructions and context for shortened notes, please scroll to the bottom. See _Chicago Manual of Style_, 14 for additional information.
+The following are examples of note citations. For instructions and context for shortened notes, please scroll to the bottom. See _Chicago Manual of Style_, 17th edition, Chapter 14 for additional information.
 
 ### Book
 > 1. John David Rhodes, _Spectacle of Property: The House in American Film_ (Minneapolis: University of Minnesota Press, 2017). 
