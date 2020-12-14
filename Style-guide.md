@@ -38,7 +38,7 @@ While your article will be professionally edited, please consider ways to make y
 ### Bias-Free Language 
 Biased language distracts many readers and makes the work less credible to them. Therefore we ask that submissions use gender-neutral language in reference to unspecified or generic persons. This often involves rewording your prose, such as substituting the plural they and their for the singular he or she. 
 
-JCMS asks authors to make every effort to avoid derogatory language. When writing about uses of derogatory language by others, please use dashes after the first letter of the offensive term (e.g., b---- in lieu of the derogatory word used to describe women). In instances where a derogatory term has been reclaimed by a particular community but may still be offensive to some readers, please be aware that the editors may ask for evidence of widespread community use or may ask that a sigil still be used in place of the term itself.
+JCMS asks authors to make every effort to avoid derogatory language. When writing about uses of derogatory language by others, please use dashes after the first letter of the offensive term (e.g., b---- in lieu of the derogatory word used to describe women), and include a footnote to indicate usage throughout the manuscript. In instances where a derogatory term has been reclaimed by a particular community but may still be offensive to some readers, please be aware that the editors may ask for evidence of widespread community use or may ask that a sigil still be used in place of the term itself. 
  
 ## Illustrations
 
