@@ -156,8 +156,8 @@ Short citations are used on subsequent citations of sources already provided in 
 
 Here is an example with an initial citation (with DOI-based URL) and a subsequent short citation:
 
-> 1. Charlotte E. Howell, “Symbolic Capital and the Production Discourse of _The American Music Show_: A Microhistory of Atlanta Cable Access,” _Cinema Journal_ 57, no. 1, (Fall 2017): 1–24, https://doi.org/10.1353.cj.2017.0053.
-> 2. Howell,_Symbolic Capital_, 17.
+> 1. Charlotte E. Howell, “Symbolic Capital and the Production Discourse of _The American Music Show_: A Microhistory of Atlanta Cable Access,” _Cinema Journal_ 57, no. 1 (Fall 2017): 1–24, https://doi.org/10.1353.cj.2017.0053.
+> 2. Howell, _Symbolic Capital_, 17.
 
 ## Frequent Note Questions
 
