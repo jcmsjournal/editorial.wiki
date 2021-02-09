@@ -1,5 +1,4 @@
-# Frequently Asked Questions
-## Publishing Open Access with _JCMS_
+# Frequently Asked Questions: Publishing Open Access with _JCMS_
 
 ### Q: What is the Fifth Issue?
 **A:** The Fifth Issue is an open-access, online-only (OAOO) issue of _JCMS_, hosted on our new website, [jcmsjournal.org](https://jcmsjournal.org). It publishes ten research articles on a rolling basis over the course of each volume year, beginning with 60.5 in January 2021. The goal of the Fifth Issue is two-pronged: 1) to speed up the publication process for authors and 2) to further prioritize work around diversity and inclusion. The Fifth Issue operates identically to _JCMS_’s other four issues. All Fifth Issue articles were accepted through our double-blind peer review process and underwent the same meticulous editing process; they reflect the same commitment to engaged debate and rigorous thinking among humanities scholars of film, television, digital media, and other audiovisual technologies. We believe that open-access publishing is vital to the sustainability of film and media studies, and we hope that you will join us in continuing to support the Fifth Issue!
