@@ -10,6 +10,7 @@ This structured map of the wiki should get you to where you want to go.
     * [[Style guide]]
     * [[Guidelines for revision and resubmission]]
     * [[Guidelines for production]]
+    * [[Fifth Issue FAQ]]
 * Detailed information
     * [[The editorial process in detail]]
     * [[Contents of issues]]
