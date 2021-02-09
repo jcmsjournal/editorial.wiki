@@ -21,7 +21,7 @@
 ### Q: What are the advantages of publishing in the Fifth Issue?
 **A:** It varies! For many of our authors, particularly those with institutional affiliations outside the US, open access is incentivized or required for research grants, tenure files, or publishing quotas. As we work toward a more inclusive and equitable world of academic publishing, we also hope to reduce barriers to accessing high quality scholarship for readers without institutional affiliation or library resources. The Fifth Issue is available without a paywall, and each article can be shared freely. 
 
-Additionally, as we expand the infrastructure of our new website and digital-forward publishing model, the Fifth Issue may enable authors to publish more dynamic content in their scholarly articles, including color images, embedded video or sound, and software extensions. We also invite suggestions and ideas for future collaborations via the Fifth Issue. Please consider enquiring with the [editors](editors@jcmsjournal.org) in advance if your article incorporates a multimedia component.
+Additionally, as we expand the infrastructure of our new website and digital-forward publishing model, the Fifth Issue may enable authors to publish more dynamic content in their scholarly articles, including color images, embedded video or sound, and software extensions. We also invite suggestions and ideas for future collaborations via the Fifth Issue. Please consider enquiring with the editors (editors@jcmsjournal.org) in advance if your article incorporates a multimedia component.
 
 _Please note that depending on interest, we may not be able to accommodate all authors interested in publishing in the Fifth Issue._
 
