@@ -1,5 +1,14 @@
 # Frequently Asked Questions: Publishing Open Access with _JCMS_
 
+* [What is the Fifth Issue?](#q-what-is-the-fifth-issue)
+* [How does the Fifth Issue work?](#q-how-does-the-fifth-issue-work)
+* [Can I submit directly to the Fifth Issue?](#q-can-i-submit-directly-to-the-fifth-issue)
+* [Is the Fifth Issue a separate publication?](#q-is-the-fifth-issue-a-separate-publication)
+* [Will the Fifth Issue also be available in print?](#q-will-the-fifth-issue-also-be-available-in-print)
+* [When will my article be published?](#q-when-will-my-article-be-published)
+* [What are the advantages of publishing in the Fifth Issue?](#q-what-are-the-advantages-of-publishing-in-the-fifth-issue)
+* [What are the potential drawbacks of publishing in the Fifth Issue?](#q-what-are-the-potential-drawbacks-of-publishing-in-the-fifth-issue)
+
 ### Q: What is the Fifth Issue?
 **A:** The [Fifth Issue](https://quod.lib.umich.edu/j/jcms/oa-issue) is an open-access, online-only (OAOO) issue of _JCMS_, hosted on our new website, [jcmsjournal.org](https://jcmsjournal.org). It publishes ten research articles on a rolling basis over the course of each volume year, beginning with 60.5 in January 2021. The goal of the Fifth Issue is two-pronged: 1) to speed up the publication process for authors and 2) to further prioritize work around diversity and inclusion. The Fifth Issue operates identically to _JCMS_’s other four issues. All Fifth Issue articles were accepted through our double-blind peer review process and underwent the same meticulous editing process; they reflect the same commitment to engaged debate and rigorous thinking among humanities scholars of film, television, digital media, and other audiovisual technologies. We believe that open-access publishing is vital to the sustainability of film and media studies, and we hope that you will join us in continuing to support the Fifth Issue!
 
