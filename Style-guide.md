@@ -182,7 +182,7 @@ Multiple citations in a note should not be lumped together at the end (as this m
 
 ## Checklist for Final Manuscripts
 
-* Everything is double-spaced, size 12, Times New Roman, and left aligned. Block quotations are indented. Subheadings run-in with the text. (See “Manuscript Preparation,” especially “Formatting.”)
+* Everything is double-spaced, size 12, Times New Roman, and left aligned. Block quotations are indented. Subheadings are in bold. (See “Manuscript Preparation,” especially “Formatting.”)
 
 * The title and byline appear exactly as you’d like to see them in print. Your bio is about 40 words and your abstract is about 100.  (See “Title and author info.”)
  
