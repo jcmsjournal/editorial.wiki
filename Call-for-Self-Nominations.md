@@ -1,6 +1,4 @@
-# Call for Self-Nominations
- 
-## Editor or Co-Editors, JCMS: Journal of Cinema and Media Studies
+# Editor or Co-Editors, JCMS: Journal of Cinema and Media Studies
  
 The Society for Cinema and Media Studies (SCMS) seeks a new Editor or Co-Editors and a new institutional home, commensurate with the 5-year term of the Editor(s), for its scholarly publication, _JCMS_. 
 
