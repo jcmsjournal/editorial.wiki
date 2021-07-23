@@ -2,7 +2,7 @@
  
 The Society for Cinema and Media Studies (SCMS) seeks a new Editor or Co-Editors and a new institutional home, commensurate with the 5-year term of the Editor(s), for its scholarly publication, _JCMS_. 
 
-**Application deadline: September 24, 2021.** 
+## Application deadline: September 24, 2021. 
 
 ### Background and History.
 
