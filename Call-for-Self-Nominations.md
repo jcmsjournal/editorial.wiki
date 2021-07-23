@@ -54,7 +54,7 @@ SCMS recognizes that not all institutions are able to support potential Editor(s
  
 ### Application and Timeline 
 
-Please submit the following documents to the SCMS Board of Directors by **September 24, 2021**: 
+Please submit the following documents to the [SCMS Board of Directors](office@cmstudies.org) by **September 24, 2021**: 
 * Current curriculum vitae for the Editor(s), highlighting past editorial and mentorship experience
 * A two-page Statement of Qualifications, detailing (in order of priority):
      1. Prior editing experience,
@@ -70,5 +70,5 @@ The SCMS Board of Directors will make its selection of a new Editor(s) by early 
 
 **Please direct any questions to:**
 
-* Caetlin Benson-Allott, Editor, JCMS, caetlin[at]jcmsjournal[dot]org
-* Priscilla Peña Ovalle, President, SCMS, ovallescms[at]gmail[dot]com
+* [Caetlin Benson-Allott](caetlin@jcmsjournal.org), Editor, _JCMS_
+* [Priscilla Peña Ovalle](ovallescms@gmail.com), President, SCMS, ovallescms[at]gmail[dot]com
