@@ -71,4 +71,4 @@ The SCMS Board of Directors will make its selection of a new Editor(s) by early 
 **Please direct any questions to:**
 
 * [Caetlin Benson-Allott](caetlin@jcmsjournal.org), Editor, _JCMS_
-* [Priscilla Peña Ovalle](ovallescms@gmail.com), President, SCMS, ovallescms[at]gmail[dot]com
+* [Priscilla Peña Ovalle](ovallescms@gmail.com), President, SCMS
