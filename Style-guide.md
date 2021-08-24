@@ -8,10 +8,10 @@ Authors: Please conform all references in your manuscript to the _Chicago Manual
 The entire manuscript should be double-spaced including notes and captions. Use size 12, Times New Roman font and avoid special formatting. All text should be flush left (like this page) and not “justified” to the right margin. Block quotations should be indented. For an em dash—one that indicates a break in a sentence like this—use the em dash character, not hyphens (leave no space on either side of the dash). All notes should be formatted as endnotes.
 
 ### Title and Author Info
-For initial submissions, remove all biographical information from your document. Within the final manuscript, at the top of the first page include the article title, your byline (by Firstname Lastname), your biography (25–40 words), and abstract (50–100 words), in that order with line breaks between this information. Any author acknowledgments should be gathered at the end of the article, not included in your endnotes. 
+For initial submissions, remove all biographical information from your document. For the final manuscript, at the top of the first page, include the article title, your byline (by Firstname Lastname), your biography (25–40 words), and an abstract (50–100 words), in that order, with line breaks between this information. Any author acknowledgments should be gathered at the end of the article, not included in your endnotes. 
 
 ### Length
-Feature articles should be 8,000–12,000 words long, including notes and captions. In Focus and Book Review essays are generally 2,500–3,000 words long.
+Feature articles should be 8,000–12,000 words long, including endnotes and captions. In Focus and Book Review essays are generally 2,500–3,000 words long.
 
 ### In Focus
 The In Focus dossier as a whole, as well as individual essays within the dossier, should be titled. This includes the editors' introduction, which may be titled simply, "Introduction." In Focus essays are generally 2,500–3,000 words long, depending on the number of contributors to the dossier. Please check with your In Focus editor for your specific word limit. We usually do not include subheads in InFocus articles. 
@@ -25,15 +25,15 @@ If you choose to use subheads, please format them as a separate line, in bold, w
 Subheads should not include subtitles (e.g., “Subheadings Are Themselves Clarificatory: Further Clarification Becomes Unwieldy.”) We usually do not include subheads in In Focus or Book Review articles. 
 
 ### Cinema and Media Titles
-When films are initially cited, provide the director’s first and last name, as well as the release year, in parentheses: e.g, _2 Fast 2 Furious_ (John Singleton, 2003). For television or radio series, provide the original channel/network and run dates: e.g, _Terminator: The Sarah Connor Chronicles_ (Fox, 2008–2009). Ongoing comic book series should be cited in-text like TV series: e.g., _Sandman_ (Vertigo, 1989–1996). For video games, cite the company that created the game and the original release year: e.g, _Animal Crossing_ (Nintendo, 2001). Album titles should be followed by the artist and release year: e.g, _Reality_ (David Bowie, 2003).
+When films are initially cited, provide the director’s first and last name, as well as the release year, in parentheses: e.g, _2 Fast 2 Furious_ (John Singleton, 2003). If the director is unknown, the studio or company name may be substituted. For television or radio series, provide the original channel/network and run dates: e.g, _Terminator: The Sarah Connor Chronicles_ (Fox, 2008–2009). Ongoing comic book series should be cited in-text like TV series: e.g., _Sandman_ (Vertigo, 1989–1996). For video games, cite the company that created the game and the original release year: e.g, _Animal Crossing_ (Nintendo, 2001). Album titles should be followed by the artist and release year: e.g, _Reality_ (David Bowie, 2003).
 
 ### Translations
 For film and media titles, the original language of the title should always come first (transliterated if necessary), followed by the title translated into English. If the film has been released in English, the translated title should be italicized and in title case: e.g., _Les quatre cents coups_ (_The 400 Blows_, Francois Truffaut, 1959). If the film has not been released in English, the translated title should not be italicized and it should be formatted in sentence case: e.g., _Ithu Kathirvelan Kadhal_ (This is Kathirvelan’s love, S. R. Prabharkaran, 2014). Thereafter, refer to the film by its original title. 
 
-For other instances, italics are used for isolated words and phrases from another language, especially if they are not listed in a standard English-language dictionary such as _Merriam-Webster_’s or are likely to be unfamiliar to readers. Please italicize original language words that would not be familiar to the reader, and place the translation in parentheses or quotation marks: e.g., The word she wanted was _pécher_ (to sin), not _pêcher_ (to fish). Longer foreign passages do not require italics. The English translation should follow in parentheses: e.g., A line from Goethe, “Wer nie sein Brot mit Tränen aß” (Who never ate his bread with tears), comes to mind. For commonly used phrases, such as mise en scène, there is no need for italics. See _Chicago Manual of Style_, Chapter 11 for further guidance.
+For other instances, italics are used for isolated words and phrases from another language, especially if they are not listed in a standard English-language dictionary such as _Merriam-Webster_ or are likely to be unfamiliar to readers. Please italicize original language words that would not be familiar to the reader, and place the translation in parentheses or quotation marks: e.g., The word she wanted was _pécher_ (to sin), not _pêcher_ (to fish). Longer foreign passages do not require italics. The English translation should follow in parentheses: e.g., A line from Goethe, “Wer nie sein Brot mit Tränen aß” (Who never ate his bread with tears), comes to mind. For commonly used phrases, such as mise en scène, there is no need for italics. See _Chicago Manual of Style_, Chapter 11 for further guidance.
 
 ### Grammar and Syntax
-While your article will be professionally edited, please consider ways to make your prose as reader-friendly as possible. This includes avoiding passive construction unless necessary, ensuring that all pronouns have antecedents, and eliminating dangling modifiers, run-on sentences, and comma splices. Paragraphs should have smooth transitions that indicate where your argument is heading; as much as you’re able to do so, cut down on metadiscourse to this effect. As a general rule, avoid slang and informal language. For spelling, refer to _Merriam-Webster_.
+While your article will be professionally copyedited, please consider ways to make your prose as reader-friendly as possible. This includes avoiding passive construction unless necessary, ensuring that all pronouns have antecedents, and eliminating dangling modifiers, run-on sentences, and comma splices. Paragraphs should have smooth transitions that indicate where your argument is heading; as much as you’re able to do so, cut down on metadiscourse to this effect. As a general rule, avoid slang and informal language. For spelling, refer to _Merriam-Webster_.
 
 ### Bias-Free Language 
 Biased language distracts many readers and makes the work less credible to them. Therefore we ask that submissions use gender-neutral language in reference to unspecified or generic persons. This often involves rewording your prose, such as substituting the plural they and their for the singular he or she. 
@@ -47,9 +47,9 @@ We are able to run three to six illustrations per feature article but do not typ
 * Illustrations should be placed only between paragraph breaks, not within a paragraph.
 * Save images as TIFF files. 
 * Please communicate with editorial staff in advance if you have a chart, graph, or table. 
-* Name each image file with your last name and the figure number: Lastname Figure 01.
+* Name each image file with your last name and the figure number: Lastname_Figure01.
 * _For initial review_, please embed the images in the Word Document for readers’ easy reference. 
-* _For the final manuscript_, remove all images from the Word Document.
+* _For the final manuscript_, remove all images from the Word Document and send separately, using a Drive, Box, or Dropbox link.
 
 
 In the first sentence that analyzes or mentions the figure contents, be sure to include the figure number in parentheses at the end of the sentence: e.g., (see Figure 1). When removing embedded images from your submission draft for your final manuscript, include curly-bracketed all-caps callouts in between paragraphs in your manuscript to indicate where figures should be placed. Place a brief caption (less than 50 words) in the line below the callout. For example:
@@ -63,7 +63,7 @@ Screen grabs are a popular choice for article figures, but resolution can be a c
 
 ### Tables
 
-Tables should be formatted as tables in Word. They should be saved as separate Word documents and submitted with the article. Table have their own notes, which are never the same as the article's notes, and source line. Like images, tables require callouts and references in text. Please confer with editorial staff if you are planning on submitting a table.
+Tables should be formatted as tables in Word. They should be saved as separate Word documents and submitted with the article. Tables have their own notes, which are never the same as the article's notes, and source line. Like images, tables require callouts and references in text. Please confer with editorial staff if you are planning on submitting a table.
 
 ## Attribution
 
@@ -84,8 +84,8 @@ Should you have further questions, we advise you to consult the copyright specia
 Films and media should be cited parenthetically in the text (see “Cinema and Media Titles” above). Cite all other secondary sources—epigraphs, journal issues, books, DVD commentaries and extras, etc.—in endnotes. 
 
 * Check all of your notes against _Chicago Manual of Style, 17th edition_.
-* Use Word’s citation function for endnotes (rather than manually entering them).
-* Add endnotes at the end of the sentence in which the work is cited, never in the middle. 
+* Use Word’s endnote function, rather than manually entering them.
+* Add endnotes at the end of the sentence in which the work is cited, never in the middle. If a sentence contains multiple references, combine them into a single endnote (or break up the sentence).
 * In keeping with the new _Chicago Manual of Style_ guidelines, use shortened citations instead of ibid. To avoid repetition, the title of a work just cited may be omitted. 
 * Minimize your notes so that they mostly provide documentation, not information and elaboration: heavy notes can be visually distracting for readers. 
 * If you are italicizing a portion of the quoted material, please include (emphasis mine) in a parenthetical at the end of the citation. See _Chicago Manual of Style_, 13.62, for additional information. 
