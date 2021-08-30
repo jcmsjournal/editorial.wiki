@@ -54,7 +54,7 @@ SCMS recognizes that not all institutions are able to support potential Editor(s
  
 ### Application and Timeline 
 
-Please submit the following documents to the [SCMS Board of Directors](office@cmstudies.org) by **September 24, 2021**: 
+Please submit the following documents to the SCMS Board of Directors (office@cmstudies.org) by **September 24, 2021**: 
 * Current curriculum vitae for the Editor(s), highlighting past editorial and mentorship experience
 * A two-page Statement of Qualifications, detailing (in order of priority):
      1. Prior editing experience,
