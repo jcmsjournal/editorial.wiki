@@ -13,6 +13,3 @@ The [[Wiki map]] contains a (lightly) structured map of all pages in the wiki.
 
 ### Coming into Force
 The guidelines and documentation included here came into effect on November 1, 2017, as a new editor (Caetlin Benson-Allott) and masthead take control of the journal. The masthead team regularly reviews the editorial procedures, according to the process outlined in [[Reviewing the editorial process]].
-
-### Call for Self Nominations, _JCMS_ Editor or Co-Editors
-As of July 2021, the Society for Cinema and Media Studies (SCMS) is seeking a new Editor or co-Editors and a new institutional home, commensurate with the 5-year term of the Editor(s), for its scholarly publication, _JCMS_. For more information, view the [[Call for Self Nominations]] or click [here](https://drive.google.com/file/d/1qkqkcpFHgxyvAXmnAlwz8yzoOqG6GddS/view?usp=sharing).
