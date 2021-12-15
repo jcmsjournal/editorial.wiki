@@ -95,7 +95,7 @@ Films and media should be cited parenthetically in the text (see “Cinema and M
 
 ## Endnote citations 
 
-The following are examples of note citations. For instructions and context for shortened notes, please scroll to the bottom. See _Chicago Manual of Style_, 17th edition, Chapter 14 for additional information.
+The following are examples of note citations. For instructions and context for shortened notes, please scroll to the bottom. See _Chicago Manual of Style_, 17th edition, Chapter 14 for additional information. 
 
 ### Book
 > 1. John David Rhodes, _Spectacle of Property: The House in American Film_ (Minneapolis: University of Minnesota Press, 2017). 
@@ -193,6 +193,8 @@ Multiple citations in a note should not be lumped together at the end (as this m
 * All necessary permissions are attached with the manuscript and image files.
 
 * All notes are formatted as endnotes, note numbers come at the end of the sentence, and citations follow _Chicago Manual of Style, 17th edition_. (See “Documentation.”)
+
+* If you use a citation management add-in for Word, such as Zotero, make sure to clear field codes in your manuscript's endnotes by selecting-all and hitting ctrl + shift + F9 (command + shift + fn + F9 on Mac).
 
 * The first mention of a primary source includes bibliographic information as appropriate for the medium. (See “Cinema and Media Titles.”)
 
