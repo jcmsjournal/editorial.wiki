@@ -169,6 +169,12 @@ Multiple citations in a note should not be lumped together at the end (as this m
 
 > 2. For example, Will Brooker argues that in his promotion of _Batman Begins_, Christopher Nolan brought Joel Schumacher’s two films into view in order to disavow them. See Brooker, _Hunting the Dark Knight_ (London: I. B. Tauris, 2012), 92. For further discussion of Joel Schumacher’s Batman films, see Brooker, _Batman Unmasked_ (London: Continuum, 2000), 171. 
 
+If two or more contributions to the same multiauthor book (chapters of an edited collection) are cited, details of the book may be given the first time it is mentioned, with subsequent references in shortened form:
+
+> 3. Kristen J. Warner, "ABC's _Scandal_ and Black Women's Fandom," in _Cupcakes, Pinterest, and Ladyporn: Feminized Popular Culture in the Early Twenty-First Century_, ed. Elana Levine (Urbana: University of Illinois Press, 2015), 35–40.
+
+> 4. Jillian Báez, "Television for _All_ Women? Watching Lifetime's _Devious Maids_," in Levine, _Cupcakes, Pinterest, and Ladyporn_, 51–53.
+
 ## Checklist for Initial Submissions
 
 * Any identifying information has been redacted from your submission, including a byline, biography, acknowledgments, and file names.
