@@ -36,11 +36,12 @@
 ## In Focus Essays and Book Reviews
 
 **In Focus dossiers should:**
-*       Be 2,500 to 3,000 words per essay
+*	Be no more than 2,500–3,000 words per essay, including endnotes, or 10,000-15,000 words total
 *	Include the same elements as main articles in the same order, but do not need an abstract and all In Focus author bios should be collected in a single, separate document. 
 *	The first In Focus essay (usually an intro) should include the section heading IN FOCUS:, followed by the section title, followed in turn by the title of the introduction itself and then the byline: “by Editor Name, editor”.
 
 **Book Reviews should:**
+*	Be 2,500-3,000 words each
 *	Include the following at the top of each document, in the below style: 
 > _Book Title_
 
