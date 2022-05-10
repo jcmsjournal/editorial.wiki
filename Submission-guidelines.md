@@ -12,6 +12,6 @@ Pay careful attention to the below guidelines. Those submissions that do not fol
 
 * Frame enlargements or other illustrative materials must be supplied by authors, who are responsible for obtaining permission to publish them in cases where [Fair Use](http://www.cmstudies.org/?page=positions_policies) does not apply. Illustrations should be a minimum of 1,500 pixels wide or tall (or at least 3-4 inches when saved at 300 dpi) and have a minimum resolution of 250-300 dpi. Uncompressed TIFF files are best, but other common formats are also acceptable. Do not save your images with compression.
 
-* _JCMS_ only accepts electronic submissions [through Submittable](jcmsjournal.org/submit). If for some reason you cannot submit electronically, please contact the [editor directly](editors@jcmsjournal.org). Please note that _JCMS_ does not accept manuscripts in PDF format. 
+* _JCMS_ only accepts electronic submissions [through our Submissions portal](https://jcmsjournal.org/submit). If for some reason you cannot submit electronically, please contact the [editor directly](editors@jcmsjournal.org). Please note that _JCMS_ does not accept manuscripts in PDF format. 
 
                         
