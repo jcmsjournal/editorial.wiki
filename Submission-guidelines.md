@@ -1,4 +1,4 @@
-Pay careful attention to the below guidelines. Those submissions that do not follow these procedures will not be considered for acceptance. Once you're sure that you've adequately prepared your manuscript, [**submit your paper via _JCMS_'s Submittable Portal**](https://jcmsjournal.org/submit).
+Pay careful attention to the below guidelines. Those submissions that do not follow these procedures will not be considered for acceptance. Once you're sure that you've adequately prepared your manuscript, [**submit your paper via _JCMS_'s submissions portal**](https://jcmsjournal.org/submit).
 
 * To be considered for review, manuscripts should be at least 8,000 words long and no longer than 12,000 words. Word count includes endnotes.
 
