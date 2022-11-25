@@ -4,7 +4,7 @@ Pay careful attention to the below guidelines. Those submissions that do not fol
 
 * Submissions must include **an abstract of approximately 100 words and approximately six keywords or terms** (such as African Cinema, audience, Adorno) that will help us to ensure they are reviewed by an expert in the appropriate area.
 
-* Submissions should follow the **format specified by the **[**_Chicago Manual of Style_ (17th Edition)**](http://www.chicagomanualofstyle.org/home.html). **All bibliographic information should be in endnotes, and submissions should not include an additional bibliography**. See the [_JCMS_ Style Guide](https://github.com/cinemajournal/editorial/wiki/Style-guide) for more specific guidelines.
+* Submissions should follow the **format specified by the [_Chicago Manual of Style_ (17th Edition)](http://www.chicagomanualofstyle.org/home.html)**. **All bibliographic information should be in endnotes, and submissions should not include an additional bibliography**. See the [_JCMS_ Style Guide](https://github.com/cinemajournal/editorial/wiki/Style-guide) for more specific guidelines.
 
 * As _JCMS_ seeks to publish critical inquiry into the global, national, and local circulation of a wide variety of media, we look for articles that **foreground original interventions in current conversations within film and media studies**. Articles that focus on the formal or textual analysis of a single or small number of case studies should clearly articulate what larger questions they ask and answer.
 
