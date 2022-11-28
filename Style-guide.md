@@ -19,7 +19,7 @@ The In Focus dossier as a whole, as well as individual essays within the dossier
 ### Subheadings
 If you choose to use subheads, please format them using headline style capitalization, in bold, and on a separate line. That is, one paragraph will end, then you’ll return for an additional blank line, and then the bolded subheading, flush left, and an additional hard return to begin the next paragraph.
 
-> **Subhead goes here**   
+> **Subhead Goes Here**   
 > And the main paragraph starts here.
 
 Subheads should not include subtitles (e.g., “Subheadings Are Themselves Clarificatory: Further Clarification Becomes Unwieldy.”) We usually do not include subheads in In Focus or Book Review articles.
