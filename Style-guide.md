@@ -17,12 +17,12 @@ Feature articles should be 8,000–12,000 words long, including endnotes and cap
 The In Focus dossier as a whole, as well as individual essays within the dossier, should be titled. This includes the editors' introduction, which may be titled simply, "Introduction." In Focus essays are generally 2,500–3,000 words long, depending on the number of contributors to the dossier. Please check with your In Focus editor for your specific word limit. We usually do not include subheads in InFocus articles. 
 
 ### Subheadings
-If you choose to use subheads, please format them as a separate line, in bold, with a period at the end. That is, one paragraph will end, then you’ll return for an additional blank line, and then the bolded subheading, flush left, and an additional hard return to begin the next paragraph:
+If you choose to use subheads, please format them using headline style capitalization, in bold, and on a separate line. That is, one paragraph will end, then you’ll return for an additional blank line, and then the bolded subheading, flush left, and an additional hard return to begin the next paragraph.
 
-> **Subhead goes here.**   
+> **Subhead goes here**   
 > And the main paragraph starts here.
 
-Subheads should not include subtitles (e.g., “Subheadings Are Themselves Clarificatory: Further Clarification Becomes Unwieldy.”) We usually do not include subheads in In Focus or Book Review articles. 
+Subheads should not include subtitles (e.g., “Subheadings Are Themselves Clarificatory: Further Clarification Becomes Unwieldy.”) We usually do not include subheads in In Focus or Book Review articles.
 
 ### Cinema and Media Titles
 When films are initially cited, provide the director’s first and last name, as well as the release year, in parentheses: e.g, _2 Fast 2 Furious_ (John Singleton, 2003). If the director is unknown, the studio or company name may be substituted. For television or radio series, provide the original channel/network and run dates: e.g, _Terminator: The Sarah Connor Chronicles_ (Fox, 2008–2009). Ongoing comic book series should be cited in-text like TV series: e.g., _Sandman_ (Vertigo, 1989–1996). For video games, cite the company that created the game and the original release year: e.g, _Animal Crossing_ (Nintendo, 2001). Album titles should be followed by the artist and release year: e.g, _Reality_ (David Bowie, 2003).
