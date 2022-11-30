@@ -11,10 +11,12 @@ The entire manuscript should be double-spaced including notes and captions. Use 
 For initial submissions, remove all biographical information from your document. For the final manuscript, at the top of the first page, include the article title, your byline (by Firstname Lastname), your biography (25–40 words), and an abstract (50–100 words), in that order, with line breaks between this information. Any author acknowledgments should be gathered at the end of the article, not included in your endnotes. 
 
 ### Length
-Feature articles should be 8,000–12,000 words long, including endnotes and captions. In Focus and Book Review essays are generally 2,500–3,000 words long.
+Feature articles should be 8,000–10,000 words long, including endnotes and captions. Please note that this reflects a change in the word limit of _JCMS_ articles from the earlier 12,000-word limit. **The 10,000-word limit is effective as of December 1, 2022**. However, the _JCMS_ editorial team recognizes that authors prepare articles well in advance of submission. For this reason, there will be a grace period until March 1, 2023. Articles submitted before March 1, 2023 that exceed 10,000 words (but do not exceed 12,000) will still be considered for review. If you are submitting an article that exceeds 10,000 words between December 1, 2022 and March 1, 2023, please submit your article via the submissions portal and send a separate email to [editors@jcms.org](mailto:editors@jcms.org) letting us know that you are taking advantage of this grace period. Articles submitted prior to December 1, 2022 will be held to the original 12,000-word limit.
+
+Book Review essays are roughly 1,500 words long. The Book Review editor will communicate with you to coordinate a specific word count. For the length of In Focus essays, see below.
 
 ### In Focus
-The In Focus dossier as a whole, as well as individual essays within the dossier, should be titled. This includes the editors' introduction, which may be titled simply, "Introduction." In Focus essays are generally 2,500–3,000 words long, depending on the number of contributors to the dossier. Please check with your In Focus editor for your specific word limit. We usually do not include subheads in InFocus articles. 
+The In Focus dossier as a whole, as well as individual essays within the dossier, should be titled. This includes the editors' introduction, which may be titled simply, "Introduction." In Focus essays are generally 2,500–3,000 words long, depending on the number of contributors to the dossier" to instead read "In Focus essays are generally 2,000-2,500 words long, depending on the number of contributors to the dossier. Please check with your In Focus editor for your specific word limit. We usually do not include subheads in InFocus articles. 
 
 ### Subheadings
 If you choose to use subheads, please format them using headline style capitalization, in bold, and on a separate line. That is, one paragraph will end, then you’ll return for an additional blank line, and then the bolded subheading, flush left, and an additional hard return to begin the next paragraph.
@@ -42,7 +44,7 @@ JCMS asks authors to make every effort to avoid derogatory language. When writin
  
 ## Illustrations
 
-We are able to run three to six illustrations per feature article but do not typically run illustrations with In Focus articles.  In order to make the process go smoothly, please ensure that you’ve formatted your files correctly.
+We are able to run up to six illustrations per feature article. In Focus dossiers may include up to six illustrations in total, which roughly translates to one illustration per article included in the dossier. Please check with your In Focus editor for specific information about illustrations. In order to make the process go smoothly, please ensure that you’ve formatted your files correctly.
 * Images should be a minimum of 1500 pixels wide or tall (or at least 3–4 inches when saved at 300 dpi).
 * Illustrations should be placed only between paragraph breaks, not within a paragraph.
 * Save images as TIFF files. 
@@ -60,6 +62,8 @@ In the first sentence that analyzes or mentions the figure contents, be sure to 
 In addition to a descriptive caption, each image should be provided a credit line. Credit the copyright holder; if it is not clear who that is, credit the film or DVD/BluRay distributor from where the image was pulled. Thus, a title referenced in the text would appear as _Reservoir Dogs_ (Quentin Tarantino, 1992) but an illustration would be credited as _Reservoir Dogs_ (Miramax, 1992). Cite the company “closest” to the image (i.e., Miramax, not Disney). If you’re using an image that required permission, the credit line should follow instructions you received from the rights holder. For comic art, in addition to the publisher and year include the artist(s), series, issue number, and page number.
  
 Screen grabs are a popular choice for article figures, but resolution can be a concern. Your easiest, most basic choice for capturing a screen grab may not provide enough resolution. Using a Blu-ray disc will help (versus DVD), as will using a larger screen when capturing the image. If you have additional questions about how to capture high-resolution images, please email editors@jcmsjournal.org.
+
+As a general policy, _JCMS_ does not run figures that are composed of multiple images, such as two or more stills or screenshots placed side by side and submitted as one image. Some exceptions may be granted for images of interfaces with dimensions that do not match standard media figures, such screenshots of mobile phone content. If you would like to the editors to consider an exception for multi-paneled images, please inquiry at [editors@jcmsjournal.org](mailto:editors@jcmsjournal.org).
 
 ### Tables
 
