@@ -6,7 +6,7 @@ This structured map of the wiki should get you to where you want to go.
     * [[Information for peer reviewers]]
     * [[Information for editors]]
 * Guides
-    * [[Contents of issues]]
+    * [[Standard contents of issues]]
     * [[Editorial process for research articles]] 
     * [[Submission guidelines]]
     * [[Style guide]]
