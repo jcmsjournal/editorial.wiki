@@ -12,10 +12,9 @@ This structured map of the wiki should get you to where you want to go.
     * [[Guidelines for production]]
     * [[Fifth Issue FAQ]]
 * Detailed information
-    * [[The editorial process in detail]]
     * [[Contents of issues]]
 * On process
     * [[Editorial process for research articles]]
-//  * [[Reviewing the editorial process]]
+[//]  * [[Reviewing the editorial process]]
 * [[Contacting us]]
 * [[Wiki map]]
