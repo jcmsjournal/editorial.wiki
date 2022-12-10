@@ -1,4 +1,6 @@
-This overview provides a specification of the various processes and procedures of the _JCMS_ (formerly _Cinema Journal_) editorial process. This document is a working draft.
+This overview provides a summary of the editorial process for peer-reviewed articles submitted to _JCMS_. Please note that elements of this process differ for other types of _JCMS_ content, such as In Focus dossiers, book reviews, Spotlight features, and Teaching Media essays.
+
+If you are working on content other than a full-length, peer-reviewed article and have questions about the editorial process, please contact the editor who is overseeing your writing and/or the masthead member responsible for the relevant section. A list of masthead members can be found on the [[About page]].
 
 # Submission
 After authoring an article and deciding that _JCMS_ is a potential home for their article, the author should
