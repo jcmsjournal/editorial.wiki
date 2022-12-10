@@ -5,20 +5,20 @@ Authors: Please conform all references in your manuscript to the _Chicago Manual
 ## Manuscript Preparation
 
 ### Formatting
-The entire manuscript should be double-spaced including notes and captions. Use size 12, Times New Roman font and avoid special formatting. All text should be flush left (like this page) and not “justified” to the right margin. Block quotations should be indented. For an em dash—one that indicates a break in a sentence like this—use the em dash character, not hyphens (leave no space on either side of the dash). All notes should be formatted as endnotes.
+The entire manuscript should be double-spaced including notes and captions. Use size 12, Times New Roman font and avoid special formatting. All text should be flush left (like this page) and not “justified” to the right margin. Block quotations should be indented. As a general rule, only quotes of 100 words or more should be presented as block quotations. For an em dash—one that indicates a break in a sentence like this—use the em dash character, not hyphens (leave no space on either side of the dash). All notes should be formatted as endnotes.
 
 ### Title and Author Info
 For initial submissions, remove all biographical information from your document. For the final manuscript, at the top of the first page, include the article title, your byline (by Firstname Lastname), your biography (25–40 words), and an abstract (50–100 words), in that order, with line breaks between this information. Any author acknowledgments should be gathered at the end of the article, not included in your endnotes. 
 
 ### Length
-Feature articles should be 8,000–10,000 words long, including endnotes and captions.
+Feature articles should be 8,000–10,000 words long, including endnotes and captions. This does not include the abstract, keywords, or author information (in the final manuscript).
 
 Please note that this reflects a change in the word limit of _JCMS_ articles from the earlier 12,000-word limit. **The 10,000-word limit is effective as of December 1, 2022**. However, the _JCMS_ editorial team recognizes that authors prepare articles well in advance of submission. For this reason, there will be a grace period until March 1, 2023. Articles submitted before March 1, 2023 that exceed 10,000 words (but do not exceed 12,000) will still be considered for review. If you are submitting an article that exceeds 10,000 words between December 1, 2022 and March 1, 2023, please submit your article via the submissions portal and send a separate email to [editors@jcms.org](mailto:editors@jcms.org) letting us know that you are taking advantage of this grace period. Articles submitted prior to December 1, 2022 will be held to the original 12,000-word limit.
 
 Book Review essays are roughly 1,500 words long. The Book Review editor will communicate with you to coordinate a specific word count. For the length of In Focus essays, see below.
 
 ### In Focus
-The In Focus dossier as a whole, as well as individual essays within the dossier, should be titled. This includes the editors' introduction, which may be titled simply, "Introduction." In Focus essays are generally 2,000-2,500 words long, depending on the number of contributors to the dossier. Please check with your In Focus editor for your specific word limit. We usually do not include subheads in InFocus articles. 
+The In Focus dossier as a whole, as well as individual essays within the dossier, should be titled. This includes the editors' introduction, which may be titled simply, "Introduction." In Focus essays are generally 2,000-2,500 words long, depending on the number of contributors to the dossier. Please check with your In Focus editor for your specific word limit. We usually do not include subheads in In Focus articles. 
 
 ### Subheadings
 If you choose to use subheads, please format them using headline style capitalization, in bold, and on a separate line. That is, one paragraph will end, then you’ll return for an additional blank line, and then the bolded subheading, flush left, and an additional hard return to begin the next paragraph.
@@ -29,7 +29,14 @@ If you choose to use subheads, please format them using headline style capitaliz
 Subheads should not include subtitles (e.g., “Subheadings Are Themselves Clarificatory: Further Clarification Becomes Unwieldy.”) We usually do not include subheads in In Focus or Book Review articles.
 
 ### Cinema and Media Titles
-When films are initially cited, provide the director’s first and last name, as well as the release year, in parentheses: e.g, _2 Fast 2 Furious_ (John Singleton, 2003). If the director is unknown, the studio or company name may be substituted. For television or radio series, provide the original channel/network and run dates: e.g, _Terminator: The Sarah Connor Chronicles_ (Fox, 2008–2009). Ongoing comic book series should be cited in-text like TV series: e.g., _Sandman_ (Vertigo, 1989–1996). For video games, cite the company that created the game and the original release year: e.g, _Animal Crossing_ (Nintendo, 2001). Album titles should be followed by the artist and release year: e.g, _Reality_ (David Bowie, 2003).
+When discrete media texts are first mentioned, please provide the following information.:
+ 
+* For films, provide the director’s first and last name, as well as the release year, in parentheses: e.g, _2 Fast 2 Furious_ (John Singleton, 2003). If the director is unknown, the studio or company name may be substituted.
+* For television or radio series, please provide the original channel/network/streaming service and run dates: e.g, _Terminator: The Sarah Connor Chronicles_ (Fox, 2008–2009).
+* Podcasts should be cited with the original distributor and run dates: e.g., _The Drop Out_ (ABC News, 2019).
+* Ongoing comic book series should be cited with the publisher and inclusive run dates in-text like TV series: e.g., _Sandman_ (Vertigo, 1989–1996).
+* For video games, cite the company that created the game and the original release year: e.g, _Animal Crossing_ (Nintendo, 2001).
+* Album titles should be followed by the artist and release year: e.g, _Reality_ (David Bowie, 2003).
 
 ### Translations
 For film and media titles, the original language of the title should always come first (transliterated if necessary), followed by the title translated into English. If the film has been released in English, the translated title should be italicized and in title case: e.g., _Les quatre cents coups_ (_The 400 Blows_, Francois Truffaut, 1959). If the film has not been released in English, the translated title should not be italicized and it should be formatted in sentence case: e.g., _Ithu Kathirvelan Kadhal_ (This is Kathirvelan’s love, S. R. Prabharkaran, 2014). Thereafter, refer to the film by its original title. 
@@ -45,8 +52,8 @@ Biased language distracts many readers and makes the work less credible to them.
 JCMS asks authors to make every effort to avoid derogatory language. When writing about uses of derogatory language by others, please use dashes after the first letter of the offensive term (e.g., b---- in lieu of the derogatory word used to describe women), and include a footnote to indicate usage throughout the manuscript. In instances where a derogatory term has been reclaimed by a particular community but may still be offensive to some readers, please be aware that the editors may ask for evidence of widespread community use or may ask that a sigil still be used in place of the term itself. 
  
 ## Illustrations
-
 We are able to run up to six illustrations per feature article. In Focus dossiers may include up to six illustrations in total, which roughly translates to one illustration per article included in the dossier. Please check with your In Focus editor for specific information about illustrations. In order to make the process go smoothly, please ensure that you’ve formatted your files correctly.
+
 * Images should be a minimum of 1500 pixels wide or tall (or at least 3–4 inches when saved at 300 dpi).
 * Illustrations should be placed only between paragraph breaks, not within a paragraph.
 * Save images as TIFF files. 
@@ -54,7 +61,6 @@ We are able to run up to six illustrations per feature article. In Focus dossier
 * Name each image file with your last name and the figure number: Lastname_Figure01.
 * _For initial review_, please embed the images in the Word Document for readers’ easy reference. 
 * _For the final manuscript_, remove all images from the Word Document and send separately, using a Drive, Box, or Dropbox link.
-
 
 In the first sentence that analyzes or mentions the figure contents, be sure to include the figure number in parentheses at the end of the sentence: e.g., (see Figure 1). When removing embedded images from your submission draft for your final manuscript, include curly-bracketed all-caps callouts in between paragraphs in your manuscript to indicate where figures should be placed. Place a brief caption (less than 50 words) in the line below the callout. For example:
 
@@ -65,7 +71,7 @@ In addition to a descriptive caption, each image should be provided a credit lin
  
 Screen grabs are a popular choice for article figures, but resolution can be a concern. Your easiest, most basic choice for capturing a screen grab may not provide enough resolution. Using a Blu-ray disc will help (versus DVD), as will using a larger screen when capturing the image. If you have additional questions about how to capture high-resolution images, please email editors@jcmsjournal.org.
 
-As a general policy, _JCMS_ does not run figures that are composed of multiple images, such as two or more stills or screenshots placed side by side and submitted as one image. Some exceptions may be granted for images of interfaces with dimensions that do not match standard media figures, such screenshots of mobile phone content. If you would like to the editors to consider an exception for multi-paneled images, please inquiry at [editors@jcmsjournal.org](mailto:editors@jcmsjournal.org).
+As a general policy, _JCMS_ does not run figures that are composed of multiple images, such as two or more stills or screenshots placed side by side and submitted as one image. Some exceptions may be granted for images of interfaces with dimensions that do not match standard media figures, such screenshots of mobile phone content, or for original, creative, or transformative images. If you would like to the editors to consider an exception for multi-paneled images, please inquiry at [editors@jcmsjournal.org](mailto:editors@jcmsjournal.org).
 
 ### Tables
 
