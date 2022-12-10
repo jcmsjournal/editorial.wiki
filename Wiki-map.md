@@ -15,6 +15,6 @@ This structured map of the wiki should get you to where you want to go.
     * [[Contents of issues]]
 * On process
     * [[Editorial process for research articles]]
-[//]  * [[Reviewing the editorial process]]
+[comment]:  * [[Reviewing the editorial process]]
 * [[Contacting us]]
 * [[Wiki map]]
