@@ -9,9 +9,9 @@ This structured map of the wiki should get you to where you want to go.
     * [[Editorial process for research articles]] 
     * [[Submission guidelines]]
     * [[Style guide]]
+    * [[Fifth Issue FAQ]]
 <!--- * [[Guidelines for revision and resubmission]] --->
 <!--- * [[Guidelines for production]] --->
-    * [[Fifth Issue FAQ]]
 * Detailed information
     * [[Contents of issues]]
 <!--- * [[Reviewing the editorial process]] --->
