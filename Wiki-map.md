@@ -6,15 +6,15 @@ This structured map of the wiki should get you to where you want to go.
     * [[Information for peer reviewers]]
     * [[Information for editors]]
 * Guides
+    * [[Contents of issues]]
     * [[Editorial process for research articles]] 
     * [[Submission guidelines]]
     * [[Style guide]]
     * [[Fifth Issue FAQ]]
-* Detailed information
-    * [[Contents of issues]]
 * [[Contacting us]]
 * [[Wiki map]]
 
+<!--- * Detailed information --->
 <!--- * [[Guidelines for revision and resubmission]] --->
 <!--- * [[Guidelines for production]] --->
 <!--- * [[Reviewing the editorial process]] --->
