@@ -11,6 +11,7 @@ This structured map of the wiki should get you to where you want to go.
     * [[Submission guidelines]]
     * [[Style guide]]
     * [[Fifth Issue FAQ]]
+    * [[Academic Integrity Policy]]
 * [[Contacting us]]
 * [[Wiki map]]
 
