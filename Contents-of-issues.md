@@ -6,7 +6,7 @@ Each issue of the journal contains the following sections:
     * Publication information
 * Articles
     * Each issue contains 5 articles
-    * Articles are between 8,000 and 12,000 words (including notes)
+    * Articles are between 8,000 and 10,000 words (including notes)
     * Once per year, one of the articles is an original translation
     * Once per year, one of the articles is the winning student essay in the SCMS essay contest
 * In Focus
