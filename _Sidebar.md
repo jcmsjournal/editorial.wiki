@@ -3,7 +3,7 @@
     * [[Information for authors]]
     * [[Information for peer reviewers]]
     * [[Information for editors]]
-* [[Overview of the editorial process]]
+* [[Editorial process for research articles]]
 * [[Wiki map]]
 * [[Contacting us]]
 * [[Academic Integrity Policy]]
