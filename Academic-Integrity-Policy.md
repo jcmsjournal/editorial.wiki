@@ -1,7 +1,8 @@
 _JCMS: Journal of Cinema and Media Studies_ is one of the flagship journals in the fields of film and media studies and takes academic integrity very seriously. Academic integrity is at the core of what we do as a scholarly publication.
 
-## Academic dishonesty in manuscript submissions.
-_JCMS_ operates in an atmosphere of trust: we trust our authors. This is a matter of principle as well as of necessity. We do not conduct systematic review of manuscripts for plagiarism or other academic dishonesty. That said, we do conduct rigorous double-blind peer review of manuscripts, and such review does, on occasion, uncover instances of academic dishonesty.
+## Academic dishonesty in manuscript submissions
+_JCMS_ operates in an atmosphere of trust: we trust our authors. This is a matter of principle as well as of necessity. We do not conduct systematic review of manuscripts for plagiarism or other academic dishonesty. That said, we do conduct rigorous double anonymous peer review of manuscripts, and such review does, on occasion, uncover instances of academic dishonesty.
+
 Authors submitting to _JCMS_ will be asked to agree to the terms of this document when they submit. SCMS Student Writing Prize Winners will be asked to agree to the terms of this document upon submitting their final draft to the Editor. In Focus editors will be responsible for collecting written consent to these terms (via email) when the Editor alerts them that their proposal has been accepted.
 
 When editors, editorial board members, or peer reviewers uncover suspected instances of academic dishonesty, the _JCMS_ editorial team is compelled to act. We will act according to the following principles, protocols, and procedures:
@@ -24,7 +25,7 @@ When editors, editorial board members, or peer reviewers uncover suspected insta
 
 * **Anonymity of reporting:** The identity of the editors, editorial board members, or peer reviewers who lodge an initial complaint will be kept strictly confidential by the Editor. Likewise, any Committee members must not disclose any potentially identifying information. The Editor’s Report will contain no potentially identifying information. This is to protect those reporting infractions from reprisal, especially in light of the fact that all parties involved are obliged to report any suspected infraction.
 
-## Academic dishonesty in previously published work.
+## Academic dishonesty in previously published work
 The Editor may receive notice of academic dishonesty that has made it through the peer review process. The subsequent process will be identical to the one detailed above, with the following differences:
 
 * A finding of “Minor infraction” will not require revision, but will lead to a correction published in the subsequent issue of _JCMS_ detailing correct attribution (or similar).
@@ -33,7 +34,7 @@ The Editor may receive notice of academic dishonesty that has made it through th
 
 * A finding of a “Severe infraction” that stands after rebuttal will lead to the retraction of the essay, a published notice in the following issue of _JCMS_, and notification of the appropriate administrator at the author’s main institution, as above.
 
-## Other kinds of academic dishonesty.
+## Other kinds of academic dishonesty
 _JCMS_ works with a number of authors and editors in a number of contexts: In Focus dossiers, book reviews, affiliated publications, and so on. A reasonable policy on academic dishonesty cannot cover all eventualities. That said, the following principles obtain when circumstances are not obviously covered by the procedures above:
 
 * Any person who, in the course of their writing or editing for _JCMS_, discovers or suspects academic dishonesty is obliged to report it to the Editor.
