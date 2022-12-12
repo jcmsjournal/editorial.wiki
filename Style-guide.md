@@ -15,7 +15,9 @@ Feature articles should be 8,000–10,000 words long, including endnotes and cap
 
 Please note that this reflects a change in the word limit of _JCMS_ articles from the earlier 12,000-word limit. **The 10,000-word limit is effective as of December 1, 2022**. However, the _JCMS_ editorial team recognizes that authors prepare articles well in advance of submission. For this reason, there will be a grace period until March 1, 2023. Articles submitted before March 1, 2023 that exceed 10,000 words (but do not exceed 12,000) will still be considered for review. If you are submitting an article that exceeds 10,000 words between December 1, 2022 and March 1, 2023, please submit your article via the submissions portal and send a separate email to [editors@jcms.org](mailto:editors@jcms.org) letting us know that you are taking advantage of this grace period. Articles submitted prior to December 1, 2022 will be held to the original 12,000-word limit.
 
-Book Review essays are roughly 1,500 words long. The Book Review editor will communicate with you to coordinate a specific word count. For the length of In Focus essays, see below.
+Book Review essays are 1,500-2,000 words long. The Book Review editor will communicate with you to coordinate a specific word count.
+
+For the length of In Focus essays, see below.
 
 ### In Focus
 The In Focus dossier as a whole, as well as individual essays within the dossier, should be titled. This includes the editors' introduction, which may be titled simply, "Introduction." In Focus essays are generally 2,000-2,500 words long, depending on the number of contributors to the dossier. Please check with your In Focus editor for your specific word limit. We usually do not include subheads in In Focus articles. 
