@@ -1,4 +1,4 @@
-Each article that is submitted to JCMS undergoes a series of review and editorial processes. The first process is **desk review**. Desk review is an initial read-through of a submission to determine whether the piece is a suitable fit for the journal, complies with the journal’s [submission guidelines](https://quod.lib.umich.edu/j/jcms/submit), and currently meets enough of the criteria listed below to undergo peer review, given the many labor demands already placed on peer reviewers. 
+Each article that is submitted to JCMS undergoes a series of review and editorial processes. The first process is **desk review**. Desk review is an initial read-through of a submission to determine whether the piece is a suitable fit for the journal, complies with the journal’s [submission guidelines], and currently meets enough of the criteria listed below to undergo peer review, given the many labor demands already placed on peer reviewers. 
 
 As a result of desk review, articles can be either **forwarded to peer review** or **declined**. Authors receive email notifications regarding the results of desk review. Email notifications about the results of desk review are generally sent within two weeks of receipt of an article. If you submitted an article one month ago or longer and have not yet received an email about the results of desk review, please feel free to contact the Managing Editor (editors@jcmsjournal.org).
 
@@ -10,7 +10,7 @@ The JCMS editorial team takes many factors into consideration when deciding the 
 
 * **Length**: The article falls within the required word count range for JCMS, which is 8,000 - 10,000 words inclusive of notes but exclusive of abstract and keywords. (Please see the [submissions page](https://quod.lib.umich.edu/j/jcms/submit) of the JCMS website for information about the change from the previous 12,000-word limit.)
 
-* **File components and formatting**: The piece demonstrates a reasonable attempt to conform to the [submission instructions](https://quod.lib.umich.edu/j/jcms/submit) and [style guide](https://github.com/jcmsjournal/editorial/wiki/Style-guide).
+* **File components and formatting**: The piece demonstrates a reasonable attempt to conform to the [submission guidelines] and [style guide](https://github.com/jcmsjournal/editorial/wiki/Style-guide).
 
 * **Document genre**: The submission should be presented as a journal article, not as a graduate seminar paper, master’s thesis, or chapter from a dissertation. While it is fine for submissions to have been adapted from papers or chapters into articles, this adaptation effort also should be concerted and thorough prior to submission.
 
