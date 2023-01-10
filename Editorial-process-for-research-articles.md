@@ -16,6 +16,8 @@ Upon submission, a new manuscript is assigned to the Assistant Editors, who chec
 
 If the submission meets these standards, the Assistant Editors  send it to an Editor who will initiate the process of peer review If the submission does not meet these standards, it is declined. Once desk review is complete, authors receive an email from AirTable notifying them whether their article will or will not move into peer review. Authors can expect to hear about the results of desk review within roughly two weeks of submission.
 
+More detailed information about the Desk Review process is available here.
+
 # Peer review
 A submission that is passed through desk review moves on to the peer review stage. From this point, the submission is anonymized; the Editor does not know who the author of the submission is when they select peer reviewers, and reviewers do not know the author of the submission. To begin, an Editor reads the submission with the goal of drawing up a list of potential peer reviewers.
 
