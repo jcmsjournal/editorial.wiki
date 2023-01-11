@@ -4,6 +4,7 @@
     * [[Information for peer reviewers]]
     * [[Information for editors]]
 * [[Editorial process for research articles]]
+    * [[Desk review process and criteria]]
 * [[Submission guidelines]]
 * [[Style guide]]
 * [[Fifth Issue FAQ]]
