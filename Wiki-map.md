@@ -8,6 +8,7 @@ This structured map of the wiki should get you to where you want to go.
 * Guides
     * [[Standard contents of issues]]
     * [[Editorial process for research articles]] 
+    * [[Desk review process and criteria]]
     * [[Submission guidelines]]
     * [[Style guide]]
     * [[Fifth Issue FAQ]]
