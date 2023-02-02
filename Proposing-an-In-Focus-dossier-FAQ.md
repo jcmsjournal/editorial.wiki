@@ -4,7 +4,7 @@ Please consult the following information if you are interested in **proposing a 
 
 If you have additional questions about proposing an IF dossier after reviewing this document, please feel free to contact Co-Editors Liz Ellcessor ([liz@jcmsjournal.org](mailto:liz@jcmsjournal.org)) and Bo Ruberg ([bo@jcmsjournal.org](mailto:bo@jcmsjournal.org)) and/or Managing Editor Raphael Rosalen ([editors@jcmsjournal.org](mailto:editors@jcmsjournal.org)).
 
-* [What is a _JCMS_ In Focus (IF) dossier?]
+* [What is a _JCMS_ In Focus (IF) dossier?](#q-what-is-a-jcms-in-focus-if-dossier)
 *
 *
 
