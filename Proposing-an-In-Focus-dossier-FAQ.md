@@ -37,7 +37,7 @@ With that said, it has been the experience of the journal that a graduate studen
 ### Q: How do I/we begin the process of proposing an IF dossier?
 **A:** If you are interested in editing an IF dossier,  the **first step is to send a brief query** to the _JCMS_ Co-Editors Liz Ellcessor ([liz@jcmsjournal.org](mailto:liz@jcmsjournal.org)) and Bo Ruberg ([bo@jcmsjournal.org](mailto:bo@jcmsjournal.org)). In your email, you should introduce yourself and briefly describe your envisioned topic. While you do not need to write this query in a formal, structured way, a good rule of thumb is to include a topic description of roughly 200 words. It is most common for prospective IF editors to include the contents of their query in the body of their email but you are also welcome to send your query text in the form of a Word document or PDF.
 
-This description should touch on the elements outlined below in the section labeled “What does _JCMS_ look for in a successful IF query?” It is okay if your query does not address every point; queries are simply a starting point and a chance for us to help guide you as you develop your IF topic idea.
+This description should touch on the elements outlined below in the section labeled "[What does JCMS look for in a successful IF query?](#q-what-does-jcms-look-for-in-a-successful-if-query)" It is okay if your query does not address every point; queries are simply a starting point and a chance for us to help guide you as you develop your IF topic idea.
 
 Before inquiring, we encourage you to [review past IF dossiers](https://quod.lib.umich.edu/j/jcms/infocus-past) to familiarize yourself with the format and to avoid proposing a dossier topic that closely overlaps with a recently published In Focus.
 
