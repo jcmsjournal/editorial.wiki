@@ -5,11 +5,13 @@ Please consult the following information if you are interested in **proposing a 
 If you have additional questions about proposing an IF dossier after reviewing this document, please feel free to contact Co-Editors Liz Ellcessor ([liz@jcmsjournal.org](mailto:liz@jcmsjournal.org)) and Bo Ruberg ([bo@jcmsjournal.org](mailto:bo@jcmsjournal.org)) and/or Managing Editor Raphael Rosalen ([editors@jcmsjournal.org](mailto:editors@jcmsjournal.org)).
 
 * [What is a _JCMS_ In Focus (IF) dossier?](#q-what-is-a-jcms-in-focus-if-dossier)
-*
-*
-
-
-
+* [Who can propose an IF dossier?](#q-who-can-propose-an-if-dossier)
+* [How do I/we begin the process of proposing an IF dossier?](#q-how-do-iwe-begin-the-process-of-proposing-an-if-dossier)
+* [What does JCMS look for in a successful IF query?](#q-what-does-jcms-look-for-in-a-successful-if-query)
+* [What happens after I/we are invited to submit a formal IF proposal?](#q-what-happens-after-iwe-are-invited-to-submit-a-formal-if-proposal)
+* [What does JCMS look for in a successful IF proposal?](#q-what-does-jcms-look-for-in-a-successful-if-proposal)
+* [How are authors for IF dossiers selected?](#q-how-are-authors-for-if-dossiers-selected?)
+* [How do I decide if editing an IF dossier is a good fit for me?](#q-how-do-i-decide-if-editing-an-if-dossier-is-a-good-fit-for-me?
 
 ### Q: What is a _JCMS_ In Focus (IF) dossier?
 **A:** In Focus dossiers are collections of short essays on specific, timely topics relevant to film and media studies, broadly defined. The dossiers are edited by a guest editor or editors who propose their own original topics, in the manner of a special issue. IF dossiers should make a clear intervention in the field and/or offer an important new area of consideration for media studies scholars. IF essays and dossiers may be more polemical or exploratory than traditional academic articles. However, they should still meet the same standards of writing and argumentation as other material published in _JCMS_. 
