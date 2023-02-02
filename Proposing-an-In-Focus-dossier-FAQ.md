@@ -10,7 +10,7 @@ If you have additional questions about proposing an IF dossier after reviewing t
 * [What does JCMS look for in a successful IF query?](#q-what-does-jcms-look-for-in-a-successful-if-query)
 * [What happens after I/we are invited to submit a formal IF proposal?](#q-what-happens-after-iwe-are-invited-to-submit-a-formal-if-proposal)
 * [What does JCMS look for in a successful IF proposal?](#q-what-does-jcms-look-for-in-a-successful-if-proposal)
-* [How are authors for IF dossiers selected?](#q-how-are-authors-for-if-dossiers-selected?)
+* [How are authors for IF dossiers selected?](#q-how-are-authors-for-if-dossiers-selected)
 * [How do I decide if editing an IF dossier is a good fit for me?](#q-how-do-i-decide-if-editing-an-if-dossier-is-a-good-fit-for-me)
 
 ### Q: What is a _JCMS_ In Focus (IF) dossier?
