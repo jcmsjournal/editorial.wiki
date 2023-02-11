@@ -53,11 +53,11 @@ Biased language distracts many readers and makes the work less credible to them.
 
 JCMS asks authors to make every effort to avoid derogatory language. When writing about uses of derogatory language by others, please use dashes after the first letter of the offensive term (e.g., b---- in lieu of the derogatory word used to describe women), and include a footnote to indicate usage throughout the manuscript. In instances where a derogatory term has been reclaimed by a particular community but may still be offensive to some readers, please be aware that the editors may ask for evidence of widespread community use or may ask that a sigil still be used in place of the term itself. 
  
-## Illustrations
-We are able to run up to six illustrations per feature article. In Focus dossiers may include up to six illustrations in total, which roughly translates to one illustration per article included in the dossier. Please check with your In Focus editor for specific information about illustrations. In order to make the process go smoothly, please ensure that you’ve formatted your files correctly.
+## Images
+We are able to run up to six images per feature article. In Focus dossiers may include up to six images in total, which roughly translates to one image per article included in the dossier. Please check with your In Focus editor for specific information about images. In order to make the process go smoothly, please ensure that you’ve formatted your files correctly.
 
 * Images should be a minimum of 1500 pixels wide or tall (or at least 3–4 inches when saved at 300 dpi).
-* Illustrations should be placed only between paragraph breaks, not within a paragraph.
+* Images should be placed only between paragraph breaks, not within a paragraph.
 * Save images as TIFF files. 
 * Please communicate with editorial staff in advance if you have a chart, graph, or table. 
 * Name each image file with your last name and the figure number: Lastname_Figure01.
@@ -69,7 +69,7 @@ In the first sentence that analyzes or mentions the figure contents, be sure to 
 > {PLACE FIGURE 1 ABOUT HERE}
 > Figure 1. Miss World (Carole Laure) performs for the camera at a commercial shoot in _Sweet Movie_ (Maran Films, 1974).
 
-In addition to a descriptive caption, each image should be provided a credit line. Credit the copyright holder; if it is not clear who that is, credit the film or DVD/BluRay distributor from where the image was pulled. Thus, a title referenced in the text would appear as _Reservoir Dogs_ (Quentin Tarantino, 1992) but an illustration would be credited as _Reservoir Dogs_ (Miramax, 1992). Cite the company “closest” to the image (i.e., Miramax, not Disney). If you’re using an image that required permission, the credit line should follow instructions you received from the rights holder. For comic art, in addition to the publisher and year include the artist(s), series, issue number, and page number.
+In addition to a descriptive caption, each image should be provided a credit line. Credit the copyright holder; if it is not clear who that is, credit the film or DVD/BluRay distributor from where the image was pulled. Thus, a title referenced in the text would appear as _Reservoir Dogs_ (Quentin Tarantino, 1992) but an image would be credited as _Reservoir Dogs_ (Miramax, 1992). Cite the company “closest” to the image (i.e., Miramax, not Disney). If you’re using an image that required permission, the credit line should follow instructions you received from the rights holder. For comic art, in addition to the publisher and year include the artist(s), series, issue number, and page number.
  
 Screen grabs are a popular choice for article figures, but resolution can be a concern. Your easiest, most basic choice for capturing a screen grab may not provide enough resolution. Using a Blu-ray disc will help (versus DVD), as will using a larger screen when capturing the image. If you have additional questions about how to capture high-resolution images, please email editors@jcmsjournal.org.
 
@@ -197,7 +197,7 @@ If two or more contributions to the same multiauthor book (chapters of an edited
 
 * All notes are formatted as endnotes.
 
-* Illustrations are embedded in the Word Document. 
+* Images are embedded in the Word Document. 
 
 
 ## Checklist for Final Manuscripts
