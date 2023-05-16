@@ -1,6 +1,6 @@
-This overview provides a summary of the editorial process for peer-reviewed articles submitted to _JCMS_. Please note that elements of this process differ for other types of _JCMS_ content, such as In Focus dossiers, book reviews, Spotlight features, and Teaching Media essays. You can also consult [an abbreviated graphic of this process](https://github.com/jcmsjournal/editorial/blob/master/JCMS_editorial_process.pdf).
+This overview provides a summary of the editorial process for peer-reviewed articles submitted to _JCMS_. You can also consult [an abbreviated graphic of this process](https://github.com/jcmsjournal/editorial/blob/master/JCMS_editorial_process.pdf).
 
-If you are working on content other than a full-length, peer-reviewed article and have questions about the editorial process, please contact the editor who is overseeing your writing and/or the masthead member responsible for the relevant section. A list of masthead members can be found on the [About page](https://quod.lib.umich.edu/j/jcms/) for the _JCMS_ official website.
+Please note that elements of this process differ for other types of _JCMS_ content, such as In Focus dossiers, book reviews, Spotlight features, and Teaching Media essays. If you are working on content other than a full-length, peer-reviewed article and have questions about the editorial process, please contact the editor who is overseeing your writing and/or the masthead member responsible for the relevant section. A list of masthead members can be found on the [About page](https://quod.lib.umich.edu/j/jcms/) for the _JCMS_ official website.
 
 # Submission
 After authoring an article and deciding that _JCMS_ is a potential home for their article, the author should:
