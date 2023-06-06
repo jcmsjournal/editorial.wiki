@@ -2,7 +2,7 @@ _This information is intended for guest editors of In Focus (IF) dossiers whose 
 
 # Information below:
 
-* [Role of the IF guest editors](#the-role-of-the-if-guest-editors)
+* [The role of IF guest editors](#the-role-of-if-guest-editors)
 * [Overview of IF editing process](#overview-of-if-editing-process)
 * Sample timeline for editing an IF dossier
 * Information to communicate to authors
