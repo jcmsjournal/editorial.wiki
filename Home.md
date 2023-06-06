@@ -4,7 +4,7 @@ This wiki contains submission guidelines and process documentation for authors a
 The [[Wiki map]] contains a (lightly) structured map of all pages in the wiki.
 
 ### Where to start
-For general information, you should consult the general [[Editorial process for research articles]].
+For general information regarding research articles, you should consult the general [[Editorial process for research articles]].
 
 If you're looking for information relevant to you, please consult:
 * [[Information for authors]]
