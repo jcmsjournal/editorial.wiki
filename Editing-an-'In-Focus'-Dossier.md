@@ -1,35 +1,30 @@
 # EDITING AN ‘IN FOCUS’ DOSSIER
 
-_This information is intended for guest editors of In Focus (IF) dossiers whose proposals have already been formally approved by the JCMS co-editors-in-chief or the journal’s In Focus Editor. If you are looking for general information about In Focus dossiers or you are interested in proposing an In Focus, please visit the [“Proposing an In Focus dossier FAQ”](https://github.com/jcmsjournal/editorial/wiki/Proposing-an-In-Focus-dossier-FAQ#q-what-does-jcms-look-for-in-a-successful-if-query) page._
+_This information is intended for guest editors of In Focus (IF) dossiers whose proposals have already been formally approved by the _JCMS_ co-editors-in-chief or the journal’s In Focus Editor. If you are looking for general information about In Focus dossiers or you are interested in proposing an In Focus, please visit the [“Proposing an In Focus dossier FAQ”](https://github.com/jcmsjournal/editorial/wiki/Proposing-an-In-Focus-dossier-FAQ#q-what-does-jcms-look-for-in-a-successful-if-query) page._
 
-Information below:
+## Information below:
 
-Role of the IF guest editors
-Overview of IF editing process
-Sample timeline for editing an IF dossier
-Information to communicate to authors
+* Role of the IF guest editors
+* Overview of IF editing process
+* Sample timeline for editing an IF dossier
+* Information to communicate to authors
 
-The role of IF guest editors:
+## The role of IF guest editors:
 
-IF guest editors serve a role similar to special issue guest editors for other journals. They are the main point of contact and information for the contributors to the IF. This means that they are responsible for communicating logistical information to their contributors, such as information about next steps, upcoming deadlines, and the [journal’s guidelines](https://github.com/jcmsjournal/editorial/wiki/Style-guide) for citations and images. They are also responsible for ensuring that authors stay on track with planned timelines and submit work that complies with the journal’s guidelines.
+IF guest editors serve a role similar to special issue guest editors for other journals. They are the **main point of contact** and information for the contributors to the IF. This means that they are responsible for communicating logistical information to their contributors, such as information about next steps, upcoming deadlines, and the [journal’s guidelines](https://github.com/jcmsjournal/editorial/wiki/Style-guide) for citations and images. They are also responsible for ensuring that authors stay on track with planned timelines and submit work that complies with the journal’s guidelines.
 
-Beyond this administrative work, IF guest editors are the leaders of the editorial vision for the IF dossier. The JCMS editorial team will provide guidance throughout the process, and when requested. However, the IF guest editors should have a clear, specific idea of the dossier they want to produce, which includes its contributions and its interventions. 
+Beyond this administrative work, IF guest editors are the leaders of the **editorial vision** for the IF dossier. The _JCMS_ editorial team will provide guidance throughout the process, and when requested. However, the IF guest editors should have a clear, specific idea of the dossier they want to produce, which includes its contributions and its interventions. 
 
-As part of leading the dossier, the guest editors should work closely with authors on at least one (more, if needed) round of meaningful revisions prior to submitting the dossier to the JCMS editorial team. This first round of revisions should be substantive, and should address both the conceptual and structural aspects of the essays. At later stages, the JCMS editorial team will provide feedback toward a second round of revisions and then provide finer grain developmental edits to help clarify and strengthen writing. However, it is important that the IF essays are already strong in their writing, focus, and argumentation before being submitted to JCMS so that the editorial and publishing processes can proceed on schedule.
+As part of leading the dossier, the guest editors should work closely with authors on at least one (more, if needed) round of **meaningful revisions prior to submitting the dossier** to the _JCMS_ editorial team. This first round of revisions should be substantive, and should address both the conceptual and structural aspects of the essays. At later stages, the _JCMS_ editorial team will provide feedback toward a second round of revisions and then provide finer grain developmental edits to help clarify and strengthen writing. However, it is important that the IF essays are already strong in their writing, focus, and argumentation before being submitted to _JCMS_ so that the editorial and publishing processes can proceed on schedule.
 
-Overview of IF editing process:
+## Overview of IF editing process:
 
-Step 1. In Focus proposal formally accepted; guest editors notify authors, provide author deadlines, and communicate information below; authors begin work on essay drafts
-
-Step 2. Authors submit essay drafts to guest editors; guest editors provide feedback for a first round of revisions; guest editors’ feedback should solidify the intervention of the dossier and result in substantive revisions
-
-Step 3. Authors submit revised essays to guest editors; guest editors check that drafts comply with JCMS guidelines; guest editors write their introduction, giving a holistic vision of the dossier; guest editors submit full dossier to JCMS by deadline agreed up with JCMS editors
-
-Step 4. JCMS editors provide feedback on essays and introduction; authors complete second round of substantive revisions; guest editors read revisions and re-submit revised dossier, once again checking that essays comply with JCMS guidelines. IF editors also compile and submit 1) a list of bios for each author (25-40 words each) and 2) a list with email address and mailing address for each author (for complimentary physical copy of the issue).
-
-Step 5. Dossier contents enter developmental edits; JCMS editors provide fine-grained suggestions to authors for improving clarity of writing; authors return finalized essays.
-
-Step 6. Dossier contents enter production; Michigan Publishing works directly with guest editors and authors on copy edits and proofs leading up to publication.
+* **Step 1.** In Focus proposal formally accepted; guest editors notify authors, provide author deadlines, and communicate information below; authors begin work on essay drafts
+* **Step 2.** Authors submit essay drafts to guest editors; guest editors provide feedback for a first round of revisions; guest editors’ feedback should solidify the intervention of the dossier and result in substantive revisions
+* **Step 3.** Authors submit revised essays to guest editors; guest editors check that drafts comply with _JCMS_ guidelines; guest editors write their introduction, giving a holistic vision of the dossier; guest editors submit full dossier to _JCMS_ by deadline agreed up with _JCMS_ editors
+* **Step 4.** _JCMS_ editors provide feedback on essays and introduction; authors complete second round of substantive revisions; guest editors read revisions and re-submit revised dossier, once again checking that essays comply with _JCMS_ guidelines. IF editors also compile and submit 1) a list of bios for each author (25-40 words each) and 2) a list with email address and mailing address for each author (for complimentary physical copy of the issue).
+* **Step 5.** Dossier contents enter developmental edits; _JCMS_ editors provide fine-grained suggestions to authors for improving clarity of writing; authors return finalized essays.
+* **Step 6.** Dossier contents enter production; Michigan Publishing works directly with guest editors and authors on copy edits and proofs leading up to publication.
 
 Sample timeline for editing an IF dossier:
 
