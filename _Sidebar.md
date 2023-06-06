@@ -5,6 +5,7 @@
     * [[Information for editors]]
 * [[Editorial process for research articles]]
     * [[Desk review process and criteria]]
+* [[Editing an 'In Focus' Dossier]]
 * [[Fifth Issue FAQ]]
 * [[Proposing an In Focus dossier FAQ]]
 * [[Submission guidelines]]
