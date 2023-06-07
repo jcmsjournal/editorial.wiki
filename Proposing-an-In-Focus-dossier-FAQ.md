@@ -2,7 +2,7 @@
 
 Please consult the following information if you are interested in **proposing a _JCMS_ In Focus (IF) dossier**. General information about IF dossiers is also available on the [“Submit” page](https://quod.lib.umich.edu/j/jcms/submit#infocus) of the _JCMS_ website. We encourage prospective editors to explore the [list of recent IF dossiers](https://quod.lib.umich.edu/j/jcms/infocus-past), which are available open access. 
 
-If you have additional questions about proposing an IF dossier after reviewing this document, please feel free to contact Co-Editors Liz Ellcessor ([liz@jcmsjournal.org](mailto:liz@jcmsjournal.org)) and Bo Ruberg ([bo@jcmsjournal.org](mailto:bo@jcmsjournal.org)) and/or Managing Editor Raphael Rosalen ([editors@jcmsjournal.org](mailto:editors@jcmsjournal.org)).
+If you have additional questions about proposing an IF dossier after reviewing this document, please feel free to contact IF Editor [Cait McKinney](mailto:cait_mckinney@sfu.ca).
 
 * [What is a _JCMS_ In Focus (IF) dossier?](#q-what-is-a-jcms-in-focus-if-dossier)
 * [Who can propose an IF dossier?](#q-who-can-propose-an-if-dossier)
@@ -35,7 +35,7 @@ IF dossiers can be proposed and editied by a single editor or pair of editors. W
 With that said, it has been the experience of the journal that a graduate student interested in editing an IF dossier often benefits from working with a co-editor who has completed their PhD or holds a different scholarly position. This is because some graduate students understandably feel that certain IF editor responsibilities–such as enforcing author deadlines and/or requesting revisions from authors–can be challenging when working with contributions from more senior scholars. However, it is not a requirement that graduate students propose to work with a non-graduate-student co-editor.
 
 ### Q: How do I/we begin the process of proposing an IF dossier?
-**A:** If you are interested in editing an IF dossier,  the **first step is to send a brief query** to the _JCMS_ Co-Editors Liz Ellcessor ([liz@jcmsjournal.org](mailto:liz@jcmsjournal.org)) and Bo Ruberg ([bo@jcmsjournal.org](mailto:bo@jcmsjournal.org)). In your email, you should introduce yourself and briefly describe your envisioned topic. While you do not need to write this query in a formal, structured way, a good rule of thumb is to include a topic description of roughly 200 words. It is most common for prospective IF editors to include the contents of their query in the body of their email but you are also welcome to send your query text in the form of a Word document or PDF.
+**A:** If you are interested in editing an IF dossier,  the **first step is to send a brief query** to the _JCMS_ IF Editor [Cait McKinney](mailto:cait_mckinney@sfu.ca). In your email, you should introduce yourself and briefly describe your envisioned topic. While you do not need to write this query in a formal, structured way, a good rule of thumb is to include a topic description of roughly 200 words. It is most common for prospective IF editors to include the contents of their query in the body of their email but you are also welcome to send your query text in the form of a Word document or PDF.
 
 This description should touch on the elements outlined below in the section labeled "[What does JCMS look for in a successful IF query?](#q-what-does-jcms-look-for-in-a-successful-if-query)" It is okay if your query does not address every point; queries are simply a starting point and a chance for us to help guide you as you develop your IF topic idea.
 
@@ -64,7 +64,7 @@ Note that emails sent notifying prospective editors of the journal’s official 
 * Have the prospective editors edited a previous IF dossier? Individuals who have edited past IF dossiers are welcome to send queries for new dossiers. However, please be aware that priority may be given to prospective editors who have not yet had the opportunity to edit an IF dossier.
 
 ### Q: What happens after I/we are invited to submit a formal IF proposal?
-**A:** Following the query stage, the **second step is to submit a formal proposal**. Formal proposals should only be submitted if you have received an email in response to your query inviting you to submit a formal proposal. Proposals for IF dossiers should be sent via email to Editors Liz Ellcessor ([liz@jcmsjournal.org](mailto:liz@jcmsjournal.org)) and Bo Ruberg ([bo@jcmsjournal.org](mailto:bo@jcmsjournal.org)) as a Word doc or PDF attachment. 
+**A:** Following the query stage, the **second step is to submit a formal proposal**. Formal proposals should only be submitted if you have received an email in response to your query inviting you to submit a formal proposal. Proposals for IF dossiers should be sent via email to IF Editor [Cait McKinney](mailto:cait_mckinney@sfu.ca) as a Word doc or PDF attachment. 
 
 Note that, while prospective editors do not need to know the specific contributors to their envisioned IF at the time of their initial query, they do need to have a full list of confirmed interested contributors and abstracts for their proposed essay when the editors submit their proposal. More information about the process of selecting IF authors can be found below.
 
