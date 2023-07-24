@@ -5,7 +5,7 @@ As you prepare your manuscript for submission, you'll want to consult the [[Subm
 You can also review the _JCMS_ [[Academic Integrity Policy]].
 
 ### Special Issue CFPs
-_JCMS_ special issues bring together articles addressing a specific topic or thematic of broad relevance and importance to the field of cinema and media studies. You can review the current and archived _JCMS_ [[Special Issues CFPs]].
+_JCMS_ special issues bring together articles addressing a specific topic or thematic of broad relevance and importance to the field of cinema and media studies. You can review the current and archived _JCMS_ [[Special Issue CFPs]].
 
 ### In Focus Dossiers:
 Please consult the [[Proposing an In Focus dossier FAQ]] page to learn more about the entire In Focus process.
