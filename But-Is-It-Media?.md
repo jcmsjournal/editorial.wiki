@@ -1,9 +1,9 @@
 # Call for Papers (CFP) - Journal of Cinema and Media Studies
 ## Special issue: “But Is It Media?”
 
-Abstracts (500 words) due: **September 6, 2023**
-Full article drafts (8,000 - 10,000 words) due: January 15, 2024
-Anticipated publication: fall 2025, volume 65, issue 1
+* Abstracts (500 words) due: **September 6, 2023**
+* Full article drafts (8,000 - 10,000 words) due: January 15, 2024
+* Anticipated publication: fall 2025, volume 65, issue 1
 
 To submit, email the JCMS managing editor: [editors@jcmsjournal.org](mailto:editors@jcmsjournal.org)
 With questions, email the JCMS co-editors-in-chief: [liz@jcmsjournal.org](mailto:liz@jcmsjournal.org) and bo@jcmsjournal.org 
