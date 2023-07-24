@@ -1,4 +1,4 @@
-# Call for Papers (CFP) - Journal of Cinema and Media Studies
+# Call for Papers (CFP) - _Journal of Cinema and Media Studies_
 ## Special issue: “But Is It Media?”
 
 * Abstracts (500 words) due: **September 6, 2023**
@@ -36,7 +36,7 @@ From this pool of abstract submissions, the special issue co-editors (for the in
 
 All full articles submitted for the special issue will pass through full anonymous peer review. Please note that only articles that are accepted through peer review will be included in the issue. Authors should anticipate engaging closely with revision feedback from both the _JCMS_ editors and the peer reviewers. The anticipated publication date of the special issue is fall 2025 (volume 65, issue 1).
 
-### About JCMS special issues:
+### About _JCMS_ special issues:
 
 The _JCMS_ editorial team and its supporting editorial board ([listed here](https://quod.lib.umich.edu/j/jcms/about)) are excited to undertake the journal’s first special issue. While _JCMS_ does publish In Focus dossiers, collections of short essays grouped around a specific theme or sub-field, the journal has not previously published full special issues. _JCMS_ is now exploring publishing one special issue annually. The first of these special issues will be edited by co-editors-in-chief Elizabeth Ellcessor and Bo Ruberg. In the future, members of the _JCMS_ community will have the opportunity to propose and edit special issues.
 
