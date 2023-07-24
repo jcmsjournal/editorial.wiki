@@ -5,8 +5,9 @@
 * Full article drafts (8,000 - 10,000 words) due: January 15, 2024
 * Anticipated publication: fall 2025, volume 65, issue 1
 
-To submit, email the JCMS managing editor: [editors@jcmsjournal.org](mailto:editors@jcmsjournal.org)
-With questions, email the JCMS co-editors-in-chief: [liz@jcmsjournal.org](mailto:liz@jcmsjournal.org) and bo@jcmsjournal.org 
+To submit, email the _JCMS_ managing editor: [editors@jcmsjournal.org](mailto:editors@jcmsjournal.org)
+
+With questions, email the _JCMS_ co-editors-in-chief: [liz@jcmsjournal.org](mailto:liz@jcmsjournal.org) and bo@jcmsjournal.org 
 
 ### About the topic: “But Is it Media?”
 
