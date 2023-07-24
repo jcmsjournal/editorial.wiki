@@ -8,7 +8,7 @@ You can also review the _JCMS_ [[Academic Integrity Policy]].
 Each _JCMS_ special issue will focus on one timely, field-level question that applies to and/or challenges media studies across its various forms. In contrast to In Focus, _JCMS_ special issues will address the field broadly, while also encouraging authors to remain rooted in the analysis of specific objects, archives, experiences, systems, and/or histories. You can review the current and archived _JCMS_ [[Special Issue CFPs]].
 
 ### In Focus Dossiers:
-Please consult the [[Proposing an In Focus dossier FAQ]] page to learn more about the entire In Focus process.
+In Focus dossiers are collections of short essays grouped around a specific theme or sub-field of media studies. Please consult the [[Proposing an In Focus dossier FAQ]] page to learn more about the entire In Focus process.
 
 ## After submission
 Research Articles:
