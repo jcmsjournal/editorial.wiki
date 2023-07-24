@@ -5,7 +5,7 @@ As you prepare your manuscript for submission, you'll want to consult the [[Subm
 You can also review the _JCMS_ [[Academic Integrity Policy]].
 
 ### Special Issue CFPs
-_JCMS_ special issues bring together articles addressing a specific topic or thematic of broad relevance and importance to the field of cinema and media studies. You can review the current and archived _JCMS_ [[Special Issue CFPs]].
+Each _JCMS_ special issue will focus on one timely, field-level question that applies to and/or challenges media studies across its various forms. In contrast to In Focus, _JCMS_ special issues will address the field broadly, while also encouraging authors to remain rooted in the analysis of specific objects, archives, experiences, systems, and/or histories. You can review the current and archived _JCMS_ [[Special Issue CFPs]].
 
 ### In Focus Dossiers:
 Please consult the [[Proposing an In Focus dossier FAQ]] page to learn more about the entire In Focus process.
