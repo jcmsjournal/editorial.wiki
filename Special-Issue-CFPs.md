@@ -5,4 +5,4 @@ Please feel free to contact _JCMS_ co-editors-in-chief Elizabeth Ellcessor ([liz
 You can review the current and archived JCMS Special Issue CFPs below.
 
 # Current CFP
-## [[But Is It Media?]]
+## [[CFP: But Is It Media?]]
