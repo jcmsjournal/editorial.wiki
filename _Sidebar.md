@@ -8,6 +8,7 @@
 * [[Editing an 'In Focus' Dossier]]
     * [[Proposing an In Focus dossier FAQ]]
 * [[Fifth Issue FAQ]]
+* [[Special Issue CFPs]]
 * [[Submission guidelines]]
 * [[Style guide]]
 * [[Wiki map]]
