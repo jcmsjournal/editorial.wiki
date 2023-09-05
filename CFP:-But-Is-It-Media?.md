@@ -1,7 +1,7 @@
 # Call for Papers (CFP) - _Journal of Cinema and Media Studies_
 ## Special issue: “But Is It Media?”
 
-* Abstracts (500 words) due: **September 6, 2023**
+* Abstracts (500 words) due: **extended to September 11, 2023** (originally September 6, 2023)
 * Full article drafts (8,000 - 10,000 words) due: January 15, 2024
 * Anticipated publication: fall 2025, volume 65, issue 1
 
@@ -30,7 +30,7 @@ This is not a comprehensive list and prospective authors should feel welcome to 
 
 Selection for the special issue will take place in two rounds. First, all interested prospective authors should submit **an abstract** for their proposed article. Abstracts should be approximately **500 words** in length, not including references or bios. Abstracts should clearly state the topic and argument of the proposed piece, its object of analysis, its broader claims and stakes for the field of media studies, and its relationship to the issue topic “But Is it Media?”
 
-To submit your abstract, please send a Word document with the title “LASTNAME JCMS special issue abstract” to the _JCMS_ managing editor at [editors@jcmsjournal.org](mailto:editors@jcmsjournal.org). The Word document should include your abstract, any relevant references, and a short bio for all authors (50 to 100 words per bio). The deadline to submit abstracts is **September 6, 2023**. Authors can expect to hear back in response to their abstract submission by approximately September 15, 2023. Abstracts will be assessed based on the strength of their proposed arguments and analysis, their contribution to the breadth and diversity of the issue, and their fit to the issue theme.
+To submit your abstract, please send a Word document with the title “LASTNAME JCMS special issue abstract” to the _JCMS_ managing editor at [editors@jcmsjournal.org](mailto:editors@jcmsjournal.org). The Word document should include your abstract, any relevant references, and a short bio for all authors (50 to 100 words per bio). The deadline to submit abstracts is **September 11, 2023**. Authors can expect to hear back in response to their abstract submission by approximately September 15, 2023. Abstracts will be assessed based on the strength of their proposed arguments and analysis, their contribution to the breadth and diversity of the issue, and their fit to the issue theme.
 
 From this pool of abstract submissions, the special issue co-editors (for the inaugural issue, they are _JCMS_ co-editors-in-chief Elizabeth Ellcessor and Bo Ruberg) will select a number of abstracts and invite their authors to submit full drafts of their proposed articles. Full articles should be between 8,000 and 10,000 words and should comply with general [style guidelines](https://github.com/jcmsjournal/editorial/wiki/Style-guide) for _JCMS_ articles. Full articles will be due January 15, 2024.
 
