@@ -13,7 +13,7 @@ For initial submissions, remove all biographical information from your document.
 ### Length
 Feature articles should be 8,000–10,000 words long, including endnotes and captions. This does not include the abstract, keywords, or author information (in the final manuscript).
 
-To be considered for review, manuscripts should be **at least 8,000 words long and no longer than 10,000 words**. This word count includes end notes but does not include abstract. Please note that this word count reflects a change in the word limit of JCMS articles, which went into effect on December 1, 2022. Articles submitted prior to December 1, 2022 will still be held to the original 12,000-word limit for revisions and developmental editing.
+To be considered for review, manuscripts should be **at least 8,000 words long and no longer than 10,000 words**. This word count includes end notes but does not include abstract.
 
 Book Review essays are 1,500-2,000 words long. The Book Review editor will communicate with you to coordinate a specific word count.
 
