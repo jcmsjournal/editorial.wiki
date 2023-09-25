@@ -8,7 +8,7 @@ The _JCMS_ editorial team takes many factors into consideration when deciding th
 
 **An article that successfully passes** through desk review should meet the following criteria:
 
-* **Length**: To be considered for review, manuscripts should be **at least 8,000 words long and no longer than 10,000 words**. This word count includes end notes but does not include abstract. Please note that this word count reflects a change in the word limit of JCMS articles, which went into effect on December 1, 2022. Articles submitted prior to December 1, 2022 will still be held to the original 12,000-word limit for revisions and developmental editing.
+* **Length**: To be considered for review, manuscripts should be **at least 8,000 words long and no longer than 10,000 words**. This word count includes end notes but does not include abstract.
 
 * **File components and formatting**: The piece demonstrates a reasonable attempt to conform to the [submission guidelines](https://github.com/jcmsjournal/editorial/wiki/Submission-guidelines) and [style guide](https://github.com/jcmsjournal/editorial/wiki/Style-guide).
 
