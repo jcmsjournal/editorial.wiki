@@ -2,7 +2,7 @@ Pay careful attention to the following guidelines. Those submissions that do not
 
 * Submitted manuscripts must **not be previously published or be already under consideration elsewhere, and may not be simultaneously submitted to another journal while under consideration at _JCMS_**. Discovery of such simultaneous submission will result in the submission being removed from consideration. In some cases, work submitted to _JCMS_ may later be submitted to publishers as part of a book manuscript, as authors retain copyright for use in their own monographs. Should your book be published prior to an accepted article's publication in _JCMS_, we will request acknowledgements in both the book and article indicating this relationship.
 
-* To be considered for review, manuscripts should be **at least 8,000 words long and no longer than 10,000 words**. This word count includes end notes but does not include abstract. Please note that this word count reflects a change in the word limit of _JCMS_ articles, which went into effect on December 1, 2022. Articles submitted prior to December 1, 2022 will still be held to the original 12,000-word limit for revisions and developmental editing.
+* To be considered for review, manuscripts should be **at least 8,000 words long and no longer than 10,000 words**. This word count includes end notes but does not include abstract.
 
 * Submissions must include **an abstract of approximately 100 words and approximately six keywords or terms** (such as African Cinema, audience, Adorno) that will help us to ensure they are reviewed by an expert in the appropriate area. Abstract and keywords do not contribute to the article's maximum word limit.
 
