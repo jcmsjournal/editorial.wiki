@@ -1,14 +1,5 @@
 # Frequently Asked Questions: Proposing an In Focus dossier for _JCMS_
 
-
-***
-
-> ##  **NOTICE: Due to a backlog of forthcoming In Focus dossiers, JCMS is taking a six-month pause on accepting new In Focus queries or proposals. This is to ensure a reasonable time period between the proposal and publication stages. We will resume accepting queries and proposals on June 15, 2024 and look forward to hearing from you then.**
-
-
-***
-
-
 Please consult the following information if you are interested in **proposing a _JCMS_ In Focus (IF) dossier**. General information about IF dossiers is also available on the [“Submit” page](https://quod.lib.umich.edu/j/jcms/submit#infocus) of the _JCMS_ website. We encourage prospective editors to explore the [list of recent IF dossiers](https://quod.lib.umich.edu/j/jcms/infocus-past), which are available open access. 
 
 If you have additional questions about proposing an IF dossier after reviewing this document, please feel free to contact IF Editor [Cait McKinney](mailto:cait_mckinney@sfu.ca).
