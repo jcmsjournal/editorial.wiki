@@ -1,6 +1,6 @@
 # JCMS: Call for Assistant Editors
 
-[PDF of Call](https://github.com/jcmsjournal/jcmsjournal/blob/master/Call%20for%20JCMS%20Assistant%20Editors%20-%20Fall%202024.pdf)
+[PDF of Call](https://github.com/jcmsjournal/jcmsjournal/blob/master/Call-for-JCMS-Assistant-Editors-Fall-2024.pdf)
 
 Application deadline: **October 9, 2024**
 
