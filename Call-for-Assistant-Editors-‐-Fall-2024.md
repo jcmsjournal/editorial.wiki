@@ -6,6 +6,7 @@ Position period: January, 2025 - June 2026 (with possibility to extend)
 
 Direct questions to: Raphael Rosalen, Managing Editor, [editors@jcmsjournal.org](mailto:editors@jcmsjournal.org) 
 
+***
 
 The _Journal of Cinema and Media Studies_ (_JCMS_) invites applications from current doctoral students working in the field of humanistic media studies, broadly defined, for two open positions in the role of Assistant Editor. Assistant Editors are part of the _JCMS_ masthead and work closely with the co-editors-in-chief, as well as other members of the editorial team.
 
