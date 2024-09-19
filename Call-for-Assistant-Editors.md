@@ -1,4 +1,4 @@
-# JCMS: Call for Assistant Editors
+# JCMS: Call for Assistant Editors - Fall 2024
 
 [PDF of Call](https://github.com/jcmsjournal/jcmsjournal/blob/master/Call-for-JCMS-Assistant-Editors-Fall-2024.pdf)
 
