@@ -1,6 +1,5 @@
 # JCMS: Call for Assistant Editors
 
-
 Application deadline: **October 9, 2024**
 
 Position period: January, 2025 - June 2026 (with possibility to extend)
