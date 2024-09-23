@@ -2,7 +2,7 @@
 
 [PDF of Call](https://github.com/jcmsjournal/jcmsjournal/blob/master/Call-for-JCMS-Assistant-Editors-Fall-2024.pdf)
 
-Application deadline: **October 9, 2024**
+Application deadline: **October 11, 2024**
 
 Position period: January, 2025 - June 2026 (with possibility to extend)
 
