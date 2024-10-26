@@ -9,7 +9,7 @@
     * [[Proposing an In Focus dossier FAQ]]
 * [[Fifth Issue FAQ]]
 * [[Special Issue CFPs]]
-* [[Book Review guidelines]]
+* [[Book Reviews guidelines]]
 * [[Submission guidelines]]
 * [[Style guide]]
 * [[Wiki map]]
