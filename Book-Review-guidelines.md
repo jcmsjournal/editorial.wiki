@@ -6,7 +6,7 @@ Reviews should move beyond a summary of the book to locating the book within the
 
 Please do not send unsolicited manuscripts or multiple emails about the same book. All reviews must be assigned, commissioned, and deadlines discussed before reviewers begin work. Due to a very large volume of emails, responses usually take a few weeks.
 
-In terms of conflict of interest, reviewers and authors cannot be former mentors/mentees, colleagues in the same department, research collaborators, or co-authors, or anyone who wrote a backcover blurb for the book.
+In terms of conflict of interest, reviewers and authors cannot be former mentors/mentees, colleagues in the same department, research collaborators, or co-authors, or anyone who wrote a cover blurb for the book.
 
 All reviews must follow the [JCMS Style Guide](https://github.com/jcmsjournal/editorial/wiki/Style-guide). Those that do not follow the guidelines or have citations missing will be sent back to the author for corrections before they can be considered for publication. This usually adds unnecessary delays to the timeline and date of publication.
 
