@@ -26,7 +26,7 @@ The _JCMS_ editorial team takes many factors into consideration when deciding th
 
 * **Methods**: The piece’s methods are humanistic, broadly defined, i.e. qualitative, interpretative, critical, and/or creative. Pieces that use other methods can still be considered if they contextualize the value of their methods for a humanistic readership.
 
-* **Citations**: While being original, the piece also provides sufficient citations to support stated information and to demonstrate an awareness of existing related scholarship. Citations should be formatted following the Chicago Manual of Style 17th’s edition guidelines.
+* **Citations**: While being original, the piece also provides sufficient citations to support stated information and to demonstrate an awareness of existing related scholarship. Citations should be formatted following the Chicago Manual of Style 18th’s edition guidelines.
 
 * **Engagement with scholarly community**: The piece meaningfully cites and/or engages in dialogue with relevant contemporary scholarship from the field of media studies published within the last 10 years.
 
