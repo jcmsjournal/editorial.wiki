@@ -1,6 +1,6 @@
 # House Style Guide
 
-Authors: Please conform all references in your manuscript to the _Chicago Manual of Style, 17th edition_ ([http://www.chicagomanualofstyle.org](http://www.chicagomanualofstyle.org)). Below are specific, additional instructions for _JCMS_ (formerly _Cinema Journal_). 
+Authors: Please conform all references in your manuscript to the _Chicago Manual of Style, 18th edition_ ([http://www.chicagomanualofstyle.org](http://www.chicagomanualofstyle.org)). Below are specific, additional instructions for _JCMS_ (formerly _Cinema Journal_). 
 
 ## Manuscript Preparation
 
@@ -99,7 +99,7 @@ Should you have further questions, we advise you to consult the copyright specia
 
 Films and media should be cited parenthetically in the text (see “Cinema and Media Titles” above). Cite all other secondary sources—epigraphs, journal issues, books, DVD commentaries and extras, etc.—in endnotes. 
 
-* Check all of your notes against _Chicago Manual of Style, 17th edition_.
+* Check all of your notes against _Chicago Manual of Style, 18th edition_.
 * Use Word’s endnote function, rather than manually entering them.
 * Add endnotes at the end of the sentence in which the work is cited, never in the middle. If a sentence contains multiple references, combine them into a single endnote (or break up the sentence).
 * In keeping with the new _Chicago Manual of Style_ guidelines, use shortened citations instead of ibid. To avoid repetition, the title of a work just cited may be omitted. 
@@ -111,19 +111,19 @@ Films and media should be cited parenthetically in the text (see “Cinema and M
 
 ## Endnote citations 
 
-The following are examples of note citations. For instructions and context for shortened notes, please scroll to the bottom. See _Chicago Manual of Style_, 17th edition, Chapter 14 for additional information. 
+The following are examples of note citations. For instructions and context for shortened notes, please scroll to the bottom. See _Chicago Manual of Style_, 18th edition, Chapter 14 for additional information. 
 
 ### Book
-> 1. John David Rhodes, _Spectacle of Property: The House in American Film_ (Minneapolis: University of Minnesota Press, 2017). 
+> 1. John David Rhodes, _Spectacle of Property: The House in American Film_ (University of Minnesota Press, 2017). 
 
 ### Book Chapter
-> 2. Wendy Haslem, "Hallucinatory Framing and Kaleidoscopic Vision," in _From Méliès to New Media: Spectral Projections_ (Chicago: Intellect, 2019).
+> 2. Wendy Haslem, "Hallucinatory Framing and Kaleidoscopic Vision," in _From Méliès to New Media: Spectral Projections_ (Intellect, 2019).
 
 ### Book with editor or translator
-> 3. Leo Braudy and Marshall Cohen, eds., _Film Theory and Criticism_, 8th ed. (New York: Oxford University Press 2016).
+> 3. Leo Braudy and Marshall Cohen, eds., _Film Theory and Criticism_, 8th ed. (Oxford University Press 2016).
 
 ### E-book
-> 4. Mattias Frey and Cecilia Sayad, eds. _Film Criticism in the Digital Age_. (New Brunswick, NJ: Rutgers University Press, 2015), ProQuest Ebook Central.
+> 4. Mattias Frey and Cecilia Sayad, eds. _Film Criticism in the Digital Age_. (Rutgers University Press, 2015), ProQuest Ebook Central.
 
 ### Journal article
 > 5. Dawn Dietrich, “'For America to Rise It’s a Matter of Black Lives / And We Gonna Free Them, So We Can Free Us': 13th and Social Justice Documentaries in the Age of 'Fake News',” Pacific Coast Philology 54, no. 2 (2019): 220-251, https://doi.org/10.5325/pacicoasphil.54.2.0220.
@@ -172,22 +172,22 @@ Short citations are used on subsequent citations of sources already provided in 
 
 Here is an example with an initial citation (with DOI-based URL) and a subsequent short citation:
 
-> 1. Charlotte E. Howell, “Symbolic Capital and the Production Discourse of _The American Music Show_: A Microhistory of Atlanta Cable Access,” _Cinema Journal_ 57, no. 1 (Fall 2017): 1–24, https://doi.org/10.1353.cj.2017.0053.
+> 1. Charlotte E. Howell, “Symbolic Capital and the Production Discourse of _The American Music Show_: A Microhistory of Atlanta Cable Access,” _Cinema Journal_ 57, no. 1 (2017): 1–24, https://doi.org/10.1353.cj.2017.0053.
 > 2. Howell, _Symbolic Capital_, 17.
 
 ## Frequent Note Questions
 
 Endnotes with multiple citations and commentary should include the commentary before the source the commentary is related to:
 
-> 1. For example, journalist Rosie DiManno described the attacks as “pointless, fanatical, and cowardly” and as the consequence of “the whims of madmen.” Quoted in Elaine Tyler May, “Echoes of the Cold War: The Aftermath of September 11 at Home,” in _September 11 in History: A Watershed Moment?_ ed. Mary L. Dudziak (Durham, NC: Duke University Press, 2003), 36–37.
+> 1. For example, journalist Rosie DiManno described the attacks as “pointless, fanatical, and cowardly” and as the consequence of “the whims of madmen.” Quoted in Elaine Tyler May, “Echoes of the Cold War: The Aftermath of September 11 at Home,” in _September 11 in History: A Watershed Moment?_ ed. Mary L. Dudziak (Duke University Press, 2003), 36–37.
 
 Multiple citations in a note should not be lumped together at the end (as this makes it difficult to determine what the commentary is referring to):
 
-> 2. For example, Will Brooker argues that in his promotion of _Batman Begins_, Christopher Nolan brought Joel Schumacher’s two films into view in order to disavow them. See Brooker, _Hunting the Dark Knight_ (London: I. B. Tauris, 2012), 92. For further discussion of Joel Schumacher’s Batman films, see Brooker, _Batman Unmasked_ (London: Continuum, 2000), 171. 
+> 2. For example, Will Brooker argues that in his promotion of _Batman Begins_, Christopher Nolan brought Joel Schumacher’s two films into view in order to disavow them. See Brooker, _Hunting the Dark Knight_ (I. B. Tauris, 2012), 92. For further discussion of Joel Schumacher’s Batman films, see Brooker, _Batman Unmasked_ (Continuum, 2000), 171. 
 
 If two or more contributions to the same multiauthor book (chapters of an edited collection) are cited, details of the book may be given the first time it is mentioned, with subsequent references in shortened form:
 
-> 3. Kristen J. Warner, "ABC's _Scandal_ and Black Women's Fandom," in _Cupcakes, Pinterest, and Ladyporn: Feminized Popular Culture in the Early Twenty-First Century_, ed. Elana Levine (Urbana: University of Illinois Press, 2015), 35–40.
+> 3. Kristen J. Warner, "ABC's _Scandal_ and Black Women's Fandom," in _Cupcakes, Pinterest, and Ladyporn: Feminized Popular Culture in the Early Twenty-First Century_, ed. Elana Levine (University of Illinois Press, 2015), 35–40.
 
 > 4. Jillian Báez, "Television for _All_ Women? Watching Lifetime's _Devious Maids_," in Levine, _Cupcakes, Pinterest, and Ladyporn_, 51–53.
 
@@ -214,7 +214,7 @@ If two or more contributions to the same multiauthor book (chapters of an edited
 
 * All necessary permissions are attached with the manuscript and image files.
 
-* All notes are formatted as endnotes, note numbers come at the end of the sentence, and citations follow _Chicago Manual of Style, 17th edition_. (See “Documentation.”)
+* All notes are formatted as endnotes, note numbers come at the end of the sentence, and citations follow _Chicago Manual of Style, 18th edition_. (See “Documentation.”)
 
 * If you use a citation management add-in for Word, such as Zotero, make sure to clear field codes in your manuscript's endnotes by selecting-all and hitting ctrl + shift + F9 (command + shift + fn + F9 on Mac).
 
