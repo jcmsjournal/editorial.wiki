@@ -5,4 +5,6 @@ Please feel free to contact _JCMS_ co-editors-in-chief Elizabeth Ellcessor ([liz
 You can review the current and archived JCMS Special Issue CFPs below.
 
 # Current Call for Papers
+
+# Past Call for Papers
 ## [[CFP: But Is It Media?]]
