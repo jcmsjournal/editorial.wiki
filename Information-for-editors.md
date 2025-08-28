@@ -76,7 +76,7 @@ The cover letter that accompanies article files might read as follows, with more
 
 > Tracked changes are locked in the file, but this should not prevent you from adding or deleting text and adding comments. (You may find that it temporarily affects the numbering of notes; don’t worry about that, it’s an easy fix on our end.) If you rely on a word processor other than Microsoft Word, such as Google Docs or Scrivener, we ask that you take special care to **ensure that tracked changes remain on and comments and formatting are intact** when you return the manuscript to us.
 
-> Please let me know as soon as possible if you encounter any issues with the file. As you review and revise, please adhere carefully to the JCMS Style Guide: [https://github.com/jcmsjournal/editorial/wiki/Style-guide](https://github.com/jcmsjournal/editorial/wiki/Style-guide). All citations and stylistic formatting should conform to the Chicago Manual of Style, 17th ed.
+> Please let me know as soon as possible if you encounter any issues with the file. As you review and revise, please adhere carefully to the JCMS Style Guide: [https://github.com/jcmsjournal/editorial/wiki/Style-guide](https://github.com/jcmsjournal/editorial/wiki/Style-guide). All citations and stylistic formatting should conform to the Chicago Manual of Style, 18th ed.
 
 > Note that this is your last opportunity to make substantive changes before we transmit the file to Michigan Publishing for copyediting, typesetting, and proofreading. (You will, of course, have an opportunity to review final proofs of your article prior to publication.)
 
