@@ -8,7 +8,7 @@ Please do not send unsolicited manuscripts or multiple emails about the same boo
 
 In terms of conflict of interest, reviewers and authors cannot be former mentors/mentees, colleagues in the same department, research collaborators, or co-authors, or anyone who wrote a cover blurb for the book.
 
-All book review submissions are expected to be original works of scholarly evaluation. _JCMS_ and Michigan Publishing follow the [COPE guidelines](https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools) regarding use of AI and AI authorship in scholarly work. Use of AI is discouraged, and must be disclosed to the review editor via email when submitting a review. If AI use is not disclosed and discovered later, or if AI use exceeds reasonable expectations, JCMS will consult with the author and may decline to publish.
+All book review submissions are expected to be original works of scholarly evaluation. _JCMS_ and Michigan Publishing follow the [COPE guidelines](https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools) regarding use of AI and AI authorship in scholarly work. Use of AI is discouraged, and must be disclosed to the review editor via email when submitting a review. If AI use is not disclosed and discovered later, or if AI use exceeds reasonable expectations, _JCMS_ will consult with the author and may decline to publish.
 
 All reviews must follow the [JCMS Style Guide](https://github.com/jcmsjournal/editorial/wiki/Style-guide). Those that do not follow the guidelines or have citations missing will be sent back to the author for corrections before they can be considered for publication. This usually adds unnecessary delays to the timeline and date of publication.
 
