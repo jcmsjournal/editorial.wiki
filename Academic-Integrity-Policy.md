@@ -1,7 +1,7 @@
 _JCMS: Journal of Cinema and Media Studies_ is one of the flagship journals in the fields of film and media studies and takes academic integrity very seriously. Academic integrity is at the core of what we do as a scholarly publication.
 
 ## Academic dishonesty in manuscript submissions
-_JCMS_ operates in an atmosphere of trust: we trust our authors. This is a matter of principle as well as of necessity. We do not conduct systematic review of manuscripts for plagiarism or other academic dishonesty. That said, we do conduct rigorous double anonymous peer review of manuscripts, and such review does, on occasion, uncover instances of academic dishonesty.
+_JCMS_ operates in an atmosphere of trust: we trust our authors. This is a matter of principle as well as of necessity. We do not conduct systematic review of manuscripts for plagiarism or other academic dishonesty. That said, we do conduct rigorous double anonymous peer review of manuscripts, and such review does, on occasion, uncover instances of academic dishonesty. Additionally, undisclosed or excessive use of AI tools may constitute academic dishonesty.
 
 Authors submitting to _JCMS_ will be asked to agree to the terms of this document when they submit. SCMS Student Writing Prize Winners will be asked to agree to the terms of this document upon submitting their final draft to the Editor. In Focus editors will be responsible for collecting written consent to these terms (via email) when the Editor alerts them that their proposal has been accepted.
 
