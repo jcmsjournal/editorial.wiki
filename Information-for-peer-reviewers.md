@@ -11,6 +11,8 @@ even when they do not recommend publication.
 We understand that you have numerous commitments in addition to the manuscript that you have volunteered to review for _JCMS_. Additionally, we aim to provide a publication decision to authors within two to three months of manuscript submission. Please keep this in mind as you accept a deadline for completing your peer review, which in general is between four to six weeks. Should for some reason you become delayed, please communicate this as soon as you are able to the editorial team.
 
 ## Instructions for completing a review
+Peer review draws on your expertise and your scholarly evaluation of new research. It is central to the academic enterprise and reflective of our shared investment in furthering the intellectual life of our field. We thus discourage use of AI in conducting peer review. If you use AI tools, we ask that you state this in your review for the benefit of the editors and the author/s.
+
 We encourage you to respond to the manuscript in whatever way you find most appropriate but you may find the following questions helpful to consider:
 
 * **Purpose:** What are the author’s goals? What else do they need to do to achieve them?
