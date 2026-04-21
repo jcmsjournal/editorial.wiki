@@ -197,7 +197,7 @@ If two or more contributions to the same multiauthor book (chapters of an edited
 
 * Any identifying information has been redacted from your submission, including a byline, biography, acknowledgments, and file names.
 
-* You have followed _Chicago Manual of Style, 17th edition_.
+* You have followed _Chicago Manual of Style, 18th edition_.
 
 * All notes are formatted as endnotes.
 
