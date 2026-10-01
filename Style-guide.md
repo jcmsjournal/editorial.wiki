@@ -75,9 +75,11 @@ In addition to a descriptive caption, each image should be provided a credit lin
  
 **Authors must also include alternative text (alt-text) for every image, submitted as a separate Word document listing each figure number and description.** Alt-text is used by screen readers and other assistive technologies to convey the content of an image to readers, which is important for supporting increased accessibility. It should do more than describe what is shown—briefly explain how the image supports or relates to your argument. For additional guidance, see [Michigan's "Describing Visual Resources Toolkit"](https://describingvisualresources.org/) or [Harvard’s "Write Helpful Alt Text to Describe Images" page](https://accessibility.huit.harvard.edu/describe-content-images) for more examples.
 
-Screen grabs are a popular choice for article figures, but resolution can be a concern. Your easiest, most basic choice for capturing a screen grab may not provide enough resolution. Using a Blu-ray disc will help (versus DVD), as will using a larger screen when capturing the image. If you have additional questions about how to capture high-resolution images, please email editors@jcmsjournal.org.
+Screen grabs are a popular choice for article figures, but resolution can be a concern. Your easiest, most basic choice for capturing a screen grab may not provide enough resolution. Using a Blu-ray disc will help (versus DVD), as will using a larger screen when capturing the image. If you have additional questions about how to capture high-resolution images, please email [editors@jcmsjournal.org](mailto:editors@jcmsjournal.org).
 
 As a general policy, _JCMS_ does not run figures that are composed of multiple images, such as two or more stills or screenshots placed side by side and submitted as one image. Some exceptions may be granted for images of interfaces with dimensions that do not match standard media figures, such screenshots of mobile phone content, or for original, creative, or transformative images. If you would like to the editors to consider an exception for multi-paneled images, please inquiry at [editors@jcmsjournal.org](mailto:editors@jcmsjournal.org).
+
+While manuscript submissions for desk and peer review (manuscript and any accompanying images and files) should be less than 25MB total, accepted authors will be able to submit high quality/resolution versions of their manuscript and any accompanying images and files without the 25MB size limit during production.
 
 ### Tables
 
